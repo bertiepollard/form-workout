@@ -22,7 +22,7 @@ const icon = (n) => '<i data-lucide="' + n + '"></i>',
 const btn = (label, action, c = "") =>
   `<button class="${c}" onclick="${action}">${label}</button>`;
 const select = (id, opts, v, action = "") =>
-  `<select id="${id}" onchange="${action}">${opts.map((o) => `<option ${o == v ? "selected" : ""}>${o}</option>`).join("")}</select>`;
+  `<select id="${id}" onchange="${action}">${opts.map((o) => `<option ${o == v ? "selected" : ""}>${esc(o)}</option>`).join("")}</select>`;
 const tabs = ["Today", "Exercises", "Workout", "Routines", "History"],
   icons = ["house", "dumbbell", "activity", "calendar-days", "history"];
 const goals = ["General fitness", "Strength", "Endurance", "Mobility"];
@@ -331,17 +331,32 @@ const kitChoices = [
 let mine = false,
   videosOnly = false;
 function createExercise() {
+  const options = muscleChoices.filter((m) => m !== "other");
+
   popup(
     "Create exercise",
     `<form id="newMove">
  <label>Exercise name<input id="customName" required maxlength=70 placeholder="e.g. Pause squat"></label>
- <label>Dominant muscle${select("primary", muscleChoices, "quadriceps")}</label>
- <details class="multi"><summary>Helping muscles (optional)</summary>${checks(muscleChoices, "helpers")}</details>
+ <label>Dominant muscle${select("primary", [...options, "Other"], "quadriceps")}</label>
+ <div id="customPrimary" hidden><label>Dominant muscle name<input id="primaryText" maxlength="60" placeholder="e.g. Soleus"></label></div>
+ <details class="multi"><summary>Helping muscles (optional)</summary><label><input id="otherHelpers" type="checkbox">Other</label>${checks(options, "helpers")}</details>
+ <div id="customHelpers" hidden><label>Other helping muscles<input id="helperText" maxlength="180" placeholder="e.g. Gastrocnemius, tibialis posterior"></label><p>Separate names with commas.</p></div>
  <details class="multi"><summary>Equipment · leave blank for none</summary>${checks(kitChoices, "tools")}</details>
  <label>Track${select("track", ["Weight and reps", "Reps", "Duration", "Distance and duration", "Weight and duration"], "Weight and reps")}</label>
  <label>Instructions (optional)<textarea id="notes" maxlength=800 rows=3></textarea></label>
  <p>Saved in FORM on this device only.</p><button class="lime full">Save exercise</button></form>`,
   );
+  $("#primary").onchange = () => {
+    $("#customPrimary").hidden = $("#primary").value !== "Other";
+    if (!$("#customPrimary").hidden) $("#primaryText").focus();
+  };
+  $("#otherHelpers").onchange = () => {
+    $("#customHelpers").hidden = !$("#otherHelpers").checked;
+    if ($("#otherHelpers").checked) {
+      $("#otherHelpers").closest("details").open = false;
+      $("#helperText").focus();
+    }
+  };
   $("#newMove").onsubmit = (event) => {
     event.preventDefault();
     const title = $("#customName").value.trim();
@@ -351,15 +366,39 @@ function createExercise() {
     )
       return alert("Enter a unique exercise name.");
     const form = new FormData(event.target),
-      primary = $("#primary").value,
+      primary =
+        $("#primary").value === "Other"
+          ? $("#primaryText").value.trim()
+          : $("#primary").value,
       kit = form.getAll("tools");
+    if (!primary) {
+      $("#primaryText").focus();
+      return alert("Enter the dominant muscle name.");
+    }
+    const extra = $("#otherHelpers").checked
+      ? $("#helperText")
+          .value.split(",")
+          .map((m) => m.trim())
+          .filter(Boolean)
+      : [];
+    if ($("#otherHelpers").checked && !extra.length) {
+      $("#helperText").focus();
+      return alert("Enter a helping muscle name.");
+    }
+    const seen = new Set([primary.toLowerCase()]);
+    const helpers = [...form.getAll("helpers"), ...extra].filter((m) => {
+      const key = m.toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
     const row = [
       title,
       primary,
       kit.join(" ") || "none",
       $("#notes").value.trim().split("\n").filter(Boolean),
       [primary],
-      form.getAll("helpers").filter((m) => m !== primary),
+      helpers,
       [
         "weight_reps",
         "reps_only",
@@ -586,7 +625,7 @@ function cards(ids) {
             "</span>" +
             esc(moves[i][0]) +
             "<small>" +
-            moves[i][1] +
+            esc(moves[i][1]) +
             " · " +
             needed([i]) +
             "</small>",
@@ -604,7 +643,7 @@ function muscleSummary(i) {
     items
       .map((word, i) => (i ? word : word[0].toUpperCase() + word.slice(1)))
       .join(", ");
-  return `<div class="muscleSummary"><p><b>Dominant muscles</b>${list(mainMuscles)}</p>${helpers.length ? `<p><b>Helping muscles</b>${list(helpers)}</p>` : ""}</div>`;
+  return `<div class="muscleSummary"><p><b>Dominant muscles</b>${esc(list(mainMuscles))}</p>${helpers.length ? `<p><b>Helping muscles</b>${esc(list(helpers))}</p>` : ""}</div>`;
 }
 function preview(i) {
   const [name, , , steps] = moves[i];
@@ -645,13 +684,19 @@ function filter() {
             : equipment === "No equipment"
               ? !requirements[i].length
               : requirements[i].includes(equipment))) &&
-        (muscle == "All muscles" || moves[i][1] == muscle) &&
+        (muscle == "All muscles" ||
+          moves[i][1] == muscle ||
+          (i >= firstCustom && moves[i][5].includes(muscle))) &&
         query
           .trim()
           .split(/\s+/)
           .every((term) =>
             norm(
-              [...moves[i].slice(0, 3), ...requirements[i]].join(" "),
+              [
+                ...moves[i].slice(0, 3),
+                ...moves[i][5],
+                ...requirements[i],
+              ].join(" "),
             ).includes(norm(term)),
           ),
     );
@@ -661,7 +706,7 @@ function filter() {
   paint();
 }
 function library() {
-  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair>${btn("+ Create exercise", "createExercise()", "lime")}${btn(mine ? "All exercises" : "My exercises (" + state.custom.length + ")", "videosOnly=false;mine=!mine;query='';muscle='All muscles';equipment='All equipment';render()")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...muscleChoices], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...kitChoices], equipment, "equipment=this.value;filter()")}</label>${mine ? "" : `<label class="videoOnly"><input type="checkbox" ${videosOnly ? "checked" : ""} onchange="videosOnly=this.checked;filter()">Videos only</label>`}<div id=results></div>`;
+  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair>${btn("+ Create exercise", "createExercise()", "lime")}${btn(mine ? "All exercises" : "My exercises (" + state.custom.length + ")", "videosOnly=false;mine=!mine;query='';muscle='All muscles';equipment='All equipment';render()")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set([...muscleChoices, ...state.custom.flatMap(({ row }) => [row[1], ...row[5]])])], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...kitChoices], equipment, "equipment=this.value;filter()")}</label>${mine ? "" : `<label class="videoOnly"><input type="checkbox" ${videosOnly ? "checked" : ""} onchange="videosOnly=this.checked;filter()">Videos only</label>`}<div id=results></div>`;
 }
 function makeItem(id) {
   return { id, sets: [{ reps: "", weight: "", done: false }] };
