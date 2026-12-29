@@ -7,7 +7,6 @@ const state = JSON.parse(localStorage.formTracker || "null") || {
   goal: "",
   gear: "Gym",
   unit: "kg",
-  count: 4,
 };
 const save = () => {
   if (!state.work || !parseInt(state.rest)) state.until = 0;
@@ -58,27 +57,25 @@ function popup(title, html) {
 }
 function personal() {
   popup(
-    "Your training goals",
+    "Settings",
     `<p>Choose your focus for suggested workouts. Your profile and logs stay in this browser.</p>
  <label>Appearance${select("theme", ["Light", "Dark"], state.theme)}</label>
  <label>Rest after each set${select("rest", ["Off", "30 seconds", "60 seconds", "90 seconds", "120 seconds", "180 seconds"], state.rest)}</label>
  <label>Goal${select("goal", goals, state.goal)}</label>
  <label>Training location${select("gear", ["Gym", "Home · bodyweight", "Home · dumbbells"], state.gear)}</label>
- <label>Exercises per session${select("count", [3, 4, 5, 6], state.count)}</label>
  <label>Weight unit for new workouts${select("unit", ["kg", "lb"], state.unit)}</label>
- ${btn("Save preferences", "prefs()", "full lime")}${btn(icon("sparkles") + " Prepare ChatGPT prompt", "promptPlan()", "full")}`,
+ ${btn("Save preferences", "prefs()", "full lime")}`,
   );
 }
 function prefs() {
-  for (let k of ["goal", "gear", "count", "unit", "theme", "rest"])
+  for (let k of ["goal", "gear", "unit", "theme", "rest"])
     state[k] = $("#" + k).value;
   save();
   modal.close();
   render();
 }
 function promptPlan() {
-  prefs();
-  const s = `Suggest a beginner-friendly ${state.goal.toLowerCase()} session for a teen at ${state.gear}. Choose ${state.count} exercises from this list: ${pool()
+  const s = `Suggest a beginner-friendly ${state.goal.toLowerCase()} session for a teen at ${state.gear}. Choose suitable exercises from this list: ${pool()
     .map((i) => moves[i][0])
     .join(
       ", ",
@@ -115,7 +112,7 @@ function suggestion() {
   let ids = pool(),
     offset =
       state.logs.filter((x) => x.goal === state.goal).length % ids.length;
-  return [...ids, ...ids].slice(offset, offset + Number(state.count));
+  return [...ids, ...ids].slice(offset, offset + 4);
 }
 const dateKey = (d) => d.toDateString();
 function due(p, d) {
@@ -274,6 +271,7 @@ function workout() {
       "<h1>Workout</h1><section><h2>Build your workout</h2><p>Preview an exercise to add it to your session.</p>" +
       btn("Browse exercises", "go(1)", "full lime") +
       btn("Use suggested workout", "startSuggested()", "full") +
+      btn("Get a prompt to copy into ChatGPT", "promptPlan()", "full link") +
       "</section>"
     );
   return `<div class=row><h1>Workout</h1>${btn("Discard", "if(confirm('Discard your workout?')){state.work=null;save();go(0)}")}</div>
@@ -409,7 +407,7 @@ function render() {
     )
     .join("");
   $("#profile").innerHTML =
-    icon("sliders-horizontal") + (state.goal || "Preferences");
+    icon("settings") + "Settings";
   main.innerHTML = [home, library, workout, routines, historyView][tab]();
   if (tab == 1) filter();
   paint();
