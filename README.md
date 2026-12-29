@@ -9,3 +9,8 @@ No accounts or cloud sync. The goal picker opens on first use. Preferences, draf
 
 ## Credits
 Exercise data and photos from https://github.com/yuhonas/free-exercise-db (public domain), with custom labels, display filters and movement diagrams. Gym photo from https://images.unsplash.com/photo-1534438327276-14e5300c3a48 under the Unsplash license. Lucide icons 0.468.0, see LICENSE-icons.
+
+## Android installation
+Open the deployed HTTPS address in Chrome while online. Choose Install FORM when offered or use Chrome’s menu → Add to Home screen → Install. Allow the first download to complete before going offline. Exercise previews, tracking and routines work offline. ChatGPT requires internet access.
+
+For updates increment the cache version in sw.js and keep its file list current. Close all FORM windows after an update downloads to activate it.
