@@ -570,3 +570,56 @@ textarea {
   filter: none;
   background: white;
 }
+.tile {
+  position: relative;
+}
+.playMark {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #19261e;
+  color: #bcfa61;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  padding-left: 2px;
+  z-index: 1;
+}
+.videoOnly {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.videoOnly input {
+  width: 20px;
+  height: 20px;
+  accent-color: #4f8c31;
+}
+.demo:has(video) {
+  aspect-ratio: 1.1;
+  background: white;
+}
+.demo video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.imageNotice:not([hidden]) {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.5;
+  background: #eee;
+  color: #444;
+  border-radius: 12px;
+}
+.playMark::after {
+  content: "";
+  border-left: 9px solid currentColor;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+}

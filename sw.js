@@ -1,10 +1,10 @@
-const version = "form-offline-10";
+const version = "form-offline-11";
 const files = [
   "index.html",
   "style.css",
   "app.js",
-  "figures.js",
-  "anatomy.png",
+  "clips.js",
+  "sports.png",
   "data.js",
   "catalog.js",
   "icons.js",
@@ -14,10 +14,6 @@ const files = [
   "512.png",
   "install.js",
 ];
-for (let i = 0; i < 350; i++) {
-  if (i < 15 || i > 17)
-    files.push("moves/" + i + "-0.jpg", "moves/" + i + "-1.jpg");
-}
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches

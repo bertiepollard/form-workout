@@ -34,21 +34,6 @@ moves[2][0] = "Bent-Over Dumbbell Row";
 moves[8][0] = "Glute Bridge";
 moves[3][0] = "Push-Up";
 for (const m of moves) if (m[2] == "body only") m[2] = "Bodyweight";
-function art(i, j = 0) {
-  // Match the photo order to the corresponding diagram positions.
-  if ([0, 31, 75, 109, 160, 224, 260, 274, 319].includes(i)) j = 1 - j;
-  if (i < 15 || i > 17)
-    return `<img loading="lazy" src="moves/${i}-${j}.jpg" alt="${moves[i][0]} position ${j + 1}">`;
-  const poses = [
-    [
-      "M25 19L12 37M25 19L38 37M25 37L21 60M25 37L29 60",
-      "M25 19L6 4M25 19L44 4M25 37L9 59M25 37L41 59",
-    ],
-    ["M25 19L14 26L21 36M25 19L35 29L45 17M25 37L25 60M25 37L41 35L41 50"],
-    ["M25 19L14 26L21 36M25 19L35 29L45 17M25 37L25 60M25 37L20 51L7 39"],
-  ];
-  return `<svg viewBox="0 0 50 65" style="max-height:140px" aria-label="${moves[i][0]}"><g transform="${j && i != 15 ? "translate(50 0) scale(-1 1)" : ""}" stroke="#243b32" stroke-width="5" stroke-linecap="round" fill="none"><circle cx="25" cy="8" r="4"/><path d="${poses[i - 15][j] || poses[i - 15][0]}"/><path stroke="#89b937" stroke-width="10" d="M25 19V36"/></g></svg>`;
-}
 function popup(title, html) {
   modal.innerHTML =
     `<div class=row><h2>${title}</h2>${btn(icon("x"), "modal.close()", "icon")}</div>` +
@@ -266,6 +251,8 @@ const match = {
 };
 function equipmentFor(title, type) {
   const special = {
+    Climbing: "Climbing wall and safety gear",
+    Snowboarding: "Snowboard, boots, bindings and helmet",
     "Ab Wheel": "Ab wheel",
     "Walking Lunge (Sandbag)": "Sandbag",
     "Ball Slams": "Medicine ball",
@@ -341,7 +328,8 @@ const muscleChoices = [...new Set(catalog.map((r) => r[1]))].sort();
 const kitChoices = [
   ...new Set([...choices, ...active.flatMap((i) => requirements[i])]),
 ].sort();
-let mine = false;
+let mine = false,
+  videosOnly = false;
 function createExercise() {
   popup(
     "Create exercise",
@@ -386,6 +374,7 @@ function createExercise() {
     query = "";
     muscle = "All muscles";
     equipment = "All equipment";
+    videosOnly = false;
     mine = true;
     modal.close();
     go(1);
@@ -413,14 +402,51 @@ function fields(i, unit) {
     }[moves[i][6]] || ["Reps", unit]
   );
 }
-function media(i) {
-  const src = legacyMedia.get(i) ?? i;
-  if (src < 2 || i < 350) return figure(src, 1) || art(src, 1);
-  const url = moves[i][7];
-  return url
-    ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'placeholder',textContent:'${moves[i][1]}'}))">`
-    : `<span class=placeholder>${icon("dumbbell")}</span>`;
+// Only use catalog imagery, including for matched entries from older saved routines.
+function displayId(i) {
+  return i < 350
+    ? ([...legacyMedia].find(([, old]) => old === i)?.[0] ?? i)
+    : i;
 }
+function clip(i) {
+  return clips[moves[displayId(i)][8]];
+}
+function media(i) {
+  const [name, , , , , , , url, key] = moves[displayId(i)];
+  if (key === "E23F1F2B" || key === "911A58D3") {
+    return `<svg viewBox="0 0 100 100" role="img" aria-label="${esc(name)}" style="background:white"><svg width="100" height="100" overflow="hidden"><image href="sports.png" x="${key === "E23F1F2B" ? 0 : -100}" width="200" height="100"/></svg></svg>`;
+  }
+  if (!url) return `<span class=placeholder>${icon("dumbbell")}</span>`;
+  return `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="${esc(name)}" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden class="imageNotice">Image unavailable</span>`;
+}
+function playDemo(i) {
+  const stage = modal.querySelector(".demo");
+  const video = document.createElement("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.loop = true;
+  video.muted = true;
+  video.setAttribute("aria-label", moves[i][0] + " demonstration");
+  video.onloadedmetadata = () => {
+    video.defaultMuted = true;
+  };
+  video.onerror = () => {
+    if (!video.isConnected) return;
+    modal.querySelector(".playDemo").onclick = () => playDemo(i);
+    stage.innerHTML = media(i);
+    modal.querySelector(".playDemo").textContent = "Retry video";
+    modal.querySelector(".clipMessage").textContent =
+      "Video unavailable. Check your connection or try again later.";
+  };
+  video.src = clip(i);
+  stage.replaceChildren(video);
+  modal.querySelector(".clipMessage").textContent = "";
+  modal.querySelector(".playDemo").textContent = "Show illustration";
+  modal.querySelector(".playDemo").onclick = () => preview(i);
+
+  video.play().catch(() => {});
+}
+modal.addEventListener("close", () => modal.querySelector("video")?.pause());
 function pool() {
   const base = [
     "Squat (Bodyweight)",
@@ -551,7 +577,10 @@ function cards(ids) {
     ids
       .map((i) =>
         btn(
-          media(i) +
+          (clip(i)
+            ? '<span class="playMark" aria-label="Video available"></span>'
+            : "") +
+            media(i) +
             "<span class=plus>" +
             icon("plus") +
             "</span>" +
@@ -577,41 +606,27 @@ function muscleSummary(i) {
       .join(", ");
   return `<div class="muscleSummary"><p><b>Dominant muscles</b>${list(mainMuscles)}</p>${helpers.length ? `<p><b>Helping muscles</b>${list(helpers)}</p>` : ""}</div>`;
 }
-function preview(i, phase = 0, photo = false) {
-  const src = legacyMedia.get(i) ?? i;
-  const [f1, f2] = fields(i, state.unit);
-  if (src >= 350) {
-    const [name, , , steps] = moves[i];
-    return popup(
-      esc(name),
-      `<p>Equipment · ${needed([i])}</p>${moves[i][7] ? '<div class="demo">' + media(i) + "</div>" : ""}${muscleSummary(i)}<p>Track · ${[f1, f2].filter(Boolean).join(" + ")}</p>${btn("+ Add to workout", "add(" + i + ")", "lime full")}${steps.map((s) => "<p>" + esc(s) + "</p>").join("")}`,
-    );
-  }
-  const diagram = src < 2 || i < 350 ? figure(src, phase) : media(i);
-  const visual = (!photo && diagram) || art(src, phase);
-  const controls = [0, 1]
-    .map((n) =>
-      btn(
-        "Position " + (n + 1),
-        "preview(" + i + "," + n + "," + photo + ")",
-        phase === n ? "active" : "",
-      ),
-    )
-    .join("");
-  const toggle = diagram
-    ? btn(
-        photo ? "Diagram" : "Photo",
-        "preview(" + i + "," + phase + "," + !photo + ")",
-      )
-    : "";
-
-  let [name, m, e, steps] = moves[i];
+function preview(i) {
+  const [name, , , steps] = moves[i];
+  const tracking = fields(i, state.unit).filter(Boolean).join(" + ");
+  const hasImage = !!moves[displayId(i)][8];
   popup(
-    name,
-    `<p><b>Equipment</b> · ${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${src >= 2 && i >= 350 && !photo ? "" : controls}${toggle}</div>${muscleSummary(i)}${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
-      .filter((s) => !s.includes("calories"))
-      .map((s) => "<li>" + esc(s) + "</li>")
-      .join("")}</ol>`,
+    esc(name),
+    `<p>Equipment · ${needed([i])}</p>
+ ${hasImage ? '<div class="demo">' + media(i) + "</div>" : ""}
+ ${clip(i) ? btn(icon("play") + " Play demonstration", "playDemo(" + i + ")", "playDemo full black") + '<p class="clipMessage" role="status"></p>' : ""}
+ ${muscleSummary(i)}<p>Track · ${tracking}</p>
+ ${btn("+ Add to workout", "add(" + i + ")", "lime full")}
+ ${
+   steps.length
+     ? "<ol>" +
+       steps
+         .filter((s) => !s.includes("calories"))
+         .map((s) => "<li>" + esc(s) + "</li>")
+         .join("") +
+       "</ol>"
+     : ""
+ }`,
   );
 }
 function filter() {
@@ -621,7 +636,7 @@ function filter() {
       .replace(/[^a-z0-9]/g, "")
       .replace(/s$/, "");
   let ids = active
-    .filter((i) => !mine || i >= firstCustom)
+    .filter((i) => (!mine || i >= firstCustom) && (!videosOnly || clip(i)))
     .filter(
       (i) =>
         (equipment === "All equipment" ||
@@ -646,7 +661,7 @@ function filter() {
   paint();
 }
 function library() {
-  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair>${btn("+ Create exercise", "createExercise()", "lime")}${btn(mine ? "All exercises" : "My exercises (" + state.custom.length + ")", "mine=!mine;query='';muscle='All muscles';equipment='All equipment';render()")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...muscleChoices], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...kitChoices], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
+  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair>${btn("+ Create exercise", "createExercise()", "lime")}${btn(mine ? "All exercises" : "My exercises (" + state.custom.length + ")", "videosOnly=false;mine=!mine;query='';muscle='All muscles';equipment='All equipment';render()")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...muscleChoices], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...kitChoices], equipment, "equipment=this.value;filter()")}</label>${mine ? "" : `<label class="videoOnly"><input type="checkbox" ${videosOnly ? "checked" : ""} onchange="videosOnly=this.checked;filter()">Videos only</label>`}<div id=results></div>`;
 }
 function makeItem(id) {
   return { id, sets: [{ reps: "", weight: "", done: false }] };

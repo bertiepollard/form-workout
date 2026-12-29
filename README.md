@@ -24,3 +24,6 @@ For 694 image files use GitHub Desktop instead of browser upload. Create a new r
 catalog.js contains a snapshot of 451 non-custom templates returned by Hevy exercise search. The connector does not expose a full count. Titles, tracking types, muscle groups and thumbnail links come from the search results. Linked thumbnails load from Hevy's image host and may be unavailable offline. Labels for equipment and some muscle details are supplemented by FORM. No account credentials or personal Hevy templates are included.
 
 Keep the order of catalog.js stable and append future additions. Internal indices 0–349 are reserved for older logs, routines and demonstrations. Custom exercises are stored in the local profile starting at ID 10000. No changes are sent to Hevy.
+
+## Demonstrations
+The video filter uses a list of 244 remote MP4 links matched to the exercise template IDs in clips.js. Media loads from a third-party host on demand. The browser needs internet access for these illustrations and videos. If playback fails, the preview returns to the still illustration. Climbing and snowboarding use original artwork. Existing local history and routines retain their original identifiers.
