@@ -9,7 +9,10 @@ const state = JSON.parse(localStorage.formTracker || "null") || {
   unit: "kg",
   count: 4,
 };
-const save = () => (localStorage.formTracker = JSON.stringify(state));
+const save = () => {
+  if (!state.work || !parseInt(state.rest)) state.until = 0;
+  localStorage.formTracker = JSON.stringify(state);
+};
 const esc = (s) =>
   String(s)
     .replaceAll("&", "&amp;")
@@ -24,6 +27,7 @@ const select = (id, opts, v, action = "") =>
 const tabs = ["Today", "Exercises", "Workout", "Routines", "History"],
   icons = ["house", "dumbbell", "activity", "calendar-days", "history"];
 const goals = ["General fitness", "Strength", "Endurance", "Mobility"];
+let equipment = "All equipment";
 let tab = 0,
   query = "",
   muscle = "All muscles";
@@ -33,7 +37,7 @@ moves[3][0] = "Push-Up";
 for (const m of moves) if (m[2] == "body only") m[2] = "Bodyweight";
 function art(i, j = 0) {
   if (i < 15 || i > 17)
-    return `<img src="moves/${i}-${j}.jpg" alt="${moves[i][0]} position ${j + 1}">`;
+    return `<img loading="lazy" src="moves/${i}-${j}.jpg" alt="${moves[i][0]} position ${j + 1}">`;
   const poses = [
     [
       "M25 19L12 37M25 19L38 37M25 37L21 60M25 37L29 60",
@@ -56,6 +60,8 @@ function personal() {
   popup(
     "Your training goals",
     `<p>Choose your focus for suggested workouts. Your profile and logs stay in this browser.</p>
+ <label>Appearance${select("theme", ["Light", "Dark"], state.theme)}</label>
+ <label>Rest after each set${select("rest", ["Off", "30 seconds", "60 seconds", "90 seconds", "120 seconds", "180 seconds"], state.rest)}</label>
  <label>Goal${select("goal", goals, state.goal)}</label>
  <label>Training location${select("gear", ["Gym", "Home · bodyweight", "Home · dumbbells"], state.gear)}</label>
  <label>Exercises per session${select("count", [3, 4, 5, 6], state.count)}</label>
@@ -64,7 +70,8 @@ function personal() {
   );
 }
 function prefs() {
-  for (let k of ["goal", "gear", "count", "unit"]) state[k] = $("#" + k).value;
+  for (let k of ["goal", "gear", "count", "unit", "theme", "rest"])
+    state[k] = $("#" + k).value;
   save();
   modal.close();
   render();
@@ -210,16 +217,17 @@ function filter() {
     .map((_, i) => i)
     .filter(
       (i) =>
+        (equipment === "All equipment" || moves[i][2] === equipment) &&
         (muscle == "All muscles" || moves[i][1] == muscle) &&
         moves[i].slice(0, 3).some((v) => norm(v).includes(norm(query))),
     );
   $("#results").innerHTML = ids.length
-    ? cards(ids)
+    ? "<p>" + ids.length + " exercises</p>" + cards(ids)
     : "<p>No matches. Try another muscle or search term.</p>";
   paint();
 }
 function library() {
-  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set(moves.map((x) => x[1]).sort())], muscle, "muscle=this.value;filter()")}</div><div id=results></div>`;
+  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set(moves.map((x) => x[1]).sort())], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", ...new Set(moves.map((x) => x[2]).sort())], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
 }
 function makeItem(id) {
   return { id, sets: [{ reps: "", weight: "", done: false }] };
@@ -302,6 +310,10 @@ function check(i, j) {
   if (!(s.reps > 0 && Number.isInteger(+s.reps) && s.weight >= 0))
     return alert("Enter a positive whole rep count and a nonnegative weight.");
   s.done = !s.done;
+  state.until =
+    s.done && parseInt(state.rest)
+      ? Date.now() + parseInt(state.rest) * 1000
+      : 0;
   save();
   render();
 }
@@ -371,6 +383,7 @@ function routines() {
 function historyView() {
   return (
     "<h1>History</h1>" +
+    progressPanel() +
     (state.logs.length
       ? state.logs
           .map(
@@ -387,6 +400,9 @@ function go(i) {
   scrollTo(0, 0);
 }
 function render() {
+  document.documentElement.classList.toggle("dark", state.theme === "Dark");
+  if (!state.work || !parseInt(state.rest)) state.until = 0;
+  tick();
   $("nav").innerHTML = tabs
     .map((t, i) =>
       btn(icon(icons[i]) + t, "go(" + i + ")", i == tab ? "active" : ""),
@@ -397,6 +413,70 @@ function render() {
   main.innerHTML = [home, library, workout, routines, historyView][tab]();
   if (tab == 1) filter();
   paint();
+}
+const timer = document.createElement("aside");
+timer.id = "timer";
+document.body.append(timer);
+function tick() {
+  if (!state.until) {
+    timer.hidden = true;
+    return;
+  }
+  timer.hidden = false;
+  const left = Math.max(0, Math.ceil((state.until - Date.now()) / 1000));
+  const label = left
+    ? "Rest · " +
+      Math.floor(left / 60) +
+      ":" +
+      String(left % 60).padStart(2, "0")
+    : "Rest complete";
+  if (!timer.firstChild)
+    timer.innerHTML =
+      '<b role="timer"></b>' + btn("Dismiss", "state.until=0;save();tick()");
+  timer.firstChild.textContent = label;
+}
+setInterval(tick, 500);
+let chartId;
+function progressPanel() {
+  const ids = [...new Set(state.logs.flatMap((l) => l.items.map((x) => x.id)))];
+  if (!ids.length)
+    return "<section><h2>Strength progress</h2><p>Log an exercise in two sessions to see how your weight and reps change.</p></section>";
+  if (!ids.includes(chartId)) chartId = ids[0];
+  const points = [];
+  for (const l of [...state.logs].reverse()) {
+    const sets = l.items.filter((x) => x.id === chartId).flatMap((x) => x.sets);
+    if (!sets.length) continue;
+    const factor =
+      l.unit === state.unit ? 1 : l.unit === "lb" ? 0.45359237 : 1 / 0.45359237;
+    points.push({
+      date: new Date(l.time).toLocaleDateString(undefined, {
+        month: "short",
+        day: "numeric",
+      }),
+      weight: Math.max(...sets.map((s) => Number(s.weight) * factor)),
+      reps: Math.max(...sets.map((s) => Number(s.reps))),
+    });
+  }
+  const recent = points.slice(-10);
+  function graph(key, title) {
+    const vals = recent.map((p) => p[key]),
+      max = Math.max(1, ...vals);
+    const xy = vals.map((v, i) => [
+      24 + (i * 312) / Math.max(1, vals.length - 1),
+      110 - (v / max) * 76,
+    ]);
+    const fmt = (v) => Number(v.toFixed(2));
+    const diff = fmt(vals.at(-1) - vals[0]);
+    return `<div class="plot"><h3>${title}</h3><p>${vals.length === 1 ? "First session" : (diff > 0 ? "+" : "") + diff + " since " + recent[0].date}</p>
+  <svg viewBox="0 0 360 142" role="img" aria-label="${title}: ${vals.map(fmt).join(", ")}">
+  <path d="M24 110H336 M24 72H336 M24 34H336" stroke="currentColor" opacity=".15"/>
+  <polyline points="${xy.join(" ")}" fill="none" stroke="#80ad38" stroke-width="3"/>
+  ${xy.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="4" fill="#80ad38"/><text x="${x}" y="${y - 10}">${fmt(vals[i])}</text>`).join("")}
+  <text x="24" y="134">${recent[0].date}</text><text x="336" y="134">${vals.length > 1 ? recent.at(-1).date : ""}</text></svg></div>`;
+  }
+  return `<section><h2>Strength progress</h2><label>Exercise<select onchange="chartId=Number(this.value);render()">${ids.map((i) => `<option value="${i}" ${i === chartId ? "selected" : ""}>${esc(moves[i][0])}</option>`).join("")}</select></label>
+ <p>Last ${recent.length} sessions · Best values per session, possibly from different sets. Blank weights count as zero.</p>
+ <div class="graphs">${recent.some((p) => p.weight) ? graph("weight", "Heaviest set (" + state.unit + ")") : ""}${graph("reps", "Most reps in one set")}</div></section>`;
 }
 render();
 if (!state.goal) {

@@ -345,3 +345,71 @@ summary {
     margin-top: 22px;
   }
 }
+.dark {
+  color-scheme: dark;
+}
+.dark body {
+  background: #101512;
+  color: #f2f7ed;
+}
+.dark
+  :is(
+    header,
+    nav,
+    section,
+    article:not(.hero),
+    dialog,
+    button:not(.lime, .done, .active, .black),
+    input,
+    select
+  ) {
+  background: #1d2621;
+  color: #f2f7ed;
+  border-color: #38463c;
+}
+.dark :is(p, small, label, .week div:not(.today), .week div:not(.today) b) {
+  color: #bccbbf;
+}
+.dark :is(em, .plus, .done, .active, .black) {
+  background: #bef857;
+  color: #142217;
+}
+.dark button:hover {
+  outline: 1px solid #bef857;
+}
+#timer:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #bef857;
+  color: #142217;
+  white-space: nowrap;
+  border-radius: 16px;
+  padding: 8px 12px;
+  box-shadow: 0 6px 25px #0003;
+  z-index: 5;
+}
+.graphs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.plot svg {
+  width: 100%;
+  max-width: 550px;
+  display: block;
+}
+.plot text {
+  font: 12px Arial;
+  text-anchor: middle;
+  fill: currentColor;
+}
+.tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

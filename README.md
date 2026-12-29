@@ -14,3 +14,8 @@ Exercise data and photos from https://github.com/yuhonas/free-exercise-db (publi
 Open the deployed HTTPS address in Chrome while online. Choose Install FORM when offered or use Chrome’s menu → Add to Home screen → Install. Allow the first download to complete before going offline. Exercise previews, tracking and routines work offline. ChatGPT requires internet access.
 
 For updates increment the cache version in sw.js and keep its file list current. Close all FORM windows after an update downloads to activate it.
+
+## Preferences and progress
+Choose Light or Dark and an optional rest interval in the top-right preferences menu. Checking a set starts the timer. History charts the last ten sessions for each exercise and converts weights to your preferred unit. No sample history is added.
+
+For 694 image files use GitHub Desktop instead of browser upload. Create a new repository, copy all extracted contents into the repository folder, commit to main and publish the repository. Import it into Vercel with the Other preset.
