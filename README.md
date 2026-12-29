@@ -1,0 +1,11 @@
+# Form
+Static workout tracker. Run python3 -m http.server 8080 and visit http://localhost:8080.
+
+## GitHub and Vercel
+Extract the ZIP. Upload the contents (including moves/) to a new GitHub repository with index.html at its root. In Vercel choose Add New → Project, import the repository, select Other, leave the build command empty and deploy from the root. On Android open the production URL in Chrome and choose Add to Home screen.
+
+## Privacy and behavior
+No accounts or cloud sync. The goal picker opens on first use. Preferences, draft, routines and logs live in localStorage for this browser and origin. Clearing site data deletes them. Use the same production URL each time. Routines repeat exercise lists from a start date according to the device calendar. No notifications. Suggestions rotate a local list based on goal, equipment and completed sessions. The optional ChatGPT prompt requires manual copy and paste. No API key needed.
+
+## Credits
+Exercise data and photos from https://github.com/yuhonas/free-exercise-db (public domain), with custom labels, display filters and movement diagrams. Gym photo from https://images.unsplash.com/photo-1534438327276-14e5300c3a48 under the Unsplash license. Lucide icons 0.468.0, see LICENSE-icons.
