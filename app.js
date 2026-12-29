@@ -176,7 +176,7 @@ function cards(ids) {
     ids
       .map((i) =>
         btn(
-          art(i, 1) +
+          (figure(i, 1) || art(i, 1)) +
             "<span class=plus>" +
             icon("plus") +
             "</span>" +
@@ -194,11 +194,29 @@ function cards(ids) {
     "</div>"
   );
 }
-function preview(i) {
+function preview(i, phase = 0, photo = false) {
+  const diagram = figure(i, phase);
+  const visual = (!photo && diagram) || art(i, phase);
+  const controls = [0, 1]
+    .map((n) =>
+      btn(
+        "Position " + (n + 1),
+        "preview(" + i + "," + n + "," + photo + ")",
+        phase === n ? "active" : "",
+      ),
+    )
+    .join("");
+  const toggle = diagram
+    ? btn(
+        photo ? "Diagram" : "Photo",
+        "preview(" + i + "," + phase + "," + !photo + ")",
+      )
+    : "";
+
   let [name, m, e, steps] = moves[i];
   popup(
     name,
-    `<p>${m} · ${e}</p><div class=pair>${art(i)}${art(i, 1)}</div>${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
+    `<p>${m} · ${e}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
       .filter((s) => !s.includes("calories"))
       .map((s) => "<li>" + esc(s) + "</li>")
       .join("")}</ol>`,
@@ -406,8 +424,7 @@ function render() {
       btn(icon(icons[i]) + t, "go(" + i + ")", i == tab ? "active" : ""),
     )
     .join("");
-  $("#profile").innerHTML =
-    icon("settings") + "Settings";
+  $("#profile").innerHTML = icon("settings") + "Settings";
   main.innerHTML = [home, library, workout, routines, historyView][tab]();
   if (tab == 1) filter();
   paint();
