@@ -329,6 +329,14 @@ function cards(ids) {
     "</div>"
   );
 }
+function muscleSummary(i) {
+  const [, , , , mainMuscles, helpers] = moves[i];
+  const list = (items) =>
+    items
+      .map((word, i) => (i ? word : word[0].toUpperCase() + word.slice(1)))
+      .join(", ");
+  return `<div class="muscleSummary"><p><b>Dominant muscles</b>${list(mainMuscles)}</p>${helpers.length ? `<p><b>Helping muscles</b>${list(helpers)}</p>` : ""}</div>`;
+}
 function preview(i, phase = 0, photo = false) {
   const diagram = figure(i, phase);
   const visual = (!photo && diagram) || art(i, phase);
@@ -351,7 +359,7 @@ function preview(i, phase = 0, photo = false) {
   let [name, m, e, steps] = moves[i];
   popup(
     name,
-    `<p>${m}</p><p><b>Equipment needed</b><br>${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
+    `<p><b>Equipment</b> · ${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${muscleSummary(i)}${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
       .filter((s) => !s.includes("calories"))
       .map((s) => "<li>" + esc(s) + "</li>")
       .join("")}</ol>`,

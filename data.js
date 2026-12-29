@@ -9,6 +9,15 @@ const moves = [
       "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. The dumbbells should be just to the sides of your chest, with your upper arm and forearm creating a 90 degree angle. Be sure to maintain full control of the dumbbells at all times. This will be your starting position.",
       "Then, as you breathe out, use your chest to push the dumbbells up. Lock your arms at the top of the lift and squeeze your chest, hold for a second and then begin coming down slowly. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
       "Repeat the movement for the prescribed amount of repetitions of your training program."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "front shoulders",
+      "triceps",
+      "forearms (grip)",
+      "rotator cuff"
     ]
   ],
   [
@@ -16,9 +25,19 @@ const moves = [
     "quadriceps",
     "body only",
     [
-      "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+      "Stand with your feet shoulder width apart. Extend your arms forward for balance. This will be your starting position.",
       "Begin the movement by flexing your knees and hips, sitting back with your hips.",
-      "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+      "Lower only as far as is comfortable,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+    ],
+    [
+      "quadriceps",
+      "glutes"
+    ],
+    [
+      "inner thighs",
+      "hamstrings",
+      "core",
+      "calves"
     ]
   ],
   [
@@ -30,6 +49,14 @@ const moves = [
       "While keeping the torso stationary, lift the dumbbells to your side (as you breathe out), keeping the elbows close to the body (do not exert any force with the forearm other than holding the weights). On the top contracted position, squeeze the back muscles and hold for a second.",
       "Slowly lower the weight again to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -41,6 +68,13 @@ const moves = [
       "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
       "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
       "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -55,7 +89,11 @@ const moves = [
       "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
       "Stay tight and return the working leg to the starting position.",
       "Repeat on the opposite side, alternating until the set is complete."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Dumbbell Bicep Curl",
@@ -66,6 +104,12 @@ const moves = [
       "Now, keeping the upper arms stationary, exhale and curl the weights while contracting your biceps. Continue to raise the weights until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a brief pause as you squeeze your biceps.",
       "Then, inhale and slowly begin to lower the dumbbells back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -78,6 +122,15 @@ const moves = [
       "Begin to slowly lower your torso by bending the knees as you maintain a straight posture with the head up. Continue down until your thighs are parallel to the floor. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
       "Begin to raise your torso as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -89,6 +142,14 @@ const moves = [
       "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
       "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
       "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -99,6 +160,12 @@ const moves = [
       "Lie flat on the floor on your back with the hands by your side and your knees bent. Your feet should be placed around shoulder width. This will be your starting position.",
       "Pushing mainly with your heels, lift your hips off the floor while keeping your back straight. Breathe out as you perform this part of the motion and hold at the top for a second.",
       "Slowly go back to the starting position as you breathe in."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings"
     ]
   ],
   [
@@ -110,6 +177,14 @@ const moves = [
       "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
       "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
       "Step forward with your rear foot, repeating the lunge on the opposite leg."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -122,7 +197,11 @@ const moves = [
       "Now, while holding your upper arm stationary, exhale and curl the weight forward while contracting the biceps. Continue to raise the weight until the biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a brief moment as you squeeze the biceps. Tip: Focus on keeping the elbow stationary and only moving your forearm.",
       "After the brief pause, inhale and slowly begin the lower the dumbbells back down to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Dumbbell Flyes",
@@ -134,7 +213,11 @@ const moves = [
       "With a slight bend on your elbows in order to prevent stress at the biceps tendon, lower your arms out at both sides in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms should remain stationary; the movement should only occur at the shoulder joint.",
       "Return your arms back to the starting position as you squeeze your chest muscles and breathe out. Tip: Make sure to use the same arc of motion used to lower the weights.",
       "Hold for a second at the contracted position and repeat the movement for the prescribed amount of repetitions."
-    ]
+    ],
+    [
+      "chest"
+    ],
+    []
   ],
   [
     "Crunches",
@@ -147,7 +230,11 @@ const moves = [
       "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
       "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Incline Push-Up",
@@ -157,6 +244,13 @@ const moves = [
       "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
       "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
       "Push body up until arms are extended. Repeat."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -166,6 +260,14 @@ const moves = [
     [
       "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
       "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "chest",
+      "hamstrings",
+      "shoulders"
     ]
   ],
   [
@@ -176,6 +278,13 @@ const moves = [
       "Stand upright with your feet together and arms at your sides. Jump your feet out to the sides while simultaneously raising your arms overhead.",
       "Jump again to bring your feet back together and your arms back down to your sides, landing softly on the balls of your feet. Repeat at a steady, rhythmic pace.",
       "Jumping jacks are a simple, equipment-free way to raise your heart rate. A 150 lb person will burn about 300 calories doing jumping jacks continuously for 30 minutes."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "shoulders"
     ]
   ],
   [
@@ -186,6 +295,14 @@ const moves = [
       "Stand upright with your feet hip-width apart. Run in place, driving one knee up toward your chest as high as possible while pumping the opposite arm.",
       "Quickly alternate legs, landing on the balls of your feet each time and keeping your torso upright and core engaged throughout.",
       "High knees raise the heart rate quickly and reinforce running mechanics. A 150 lb person will burn around 350 calories doing high knees for 30 minutes."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "hamstrings",
+      "calves",
+      "abdominals"
     ]
   ],
   [
@@ -196,6 +313,13 @@ const moves = [
       "Stand upright with your feet hip-width apart. Jog in place while kicking your heels back to touch or come close to your glutes on each stride.",
       "Keep your knees pointed toward the ground rather than driving them forward, and pump your arms naturally as you maintain a quick cadence.",
       "Butt kicks are a common warm-up and cardio drill that emphasize hamstring flexion. A 150 lb person will burn around 300 calories doing butt kicks for 30 minutes."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "quadriceps",
+      "calves"
     ]
   ],
   [
@@ -206,6 +330,12 @@ const moves = [
       "Stand up and extend your arms straight out by the sides. The arms should be parallel to the floor and perpendicular (90-degree angle) to your torso. This will be your starting position.",
       "Slowly start to make circles of about 1 foot in diameter with each outstretched arm. Breathe normally as you perform the movement.",
       "Continue the circular motion of the outstretched arms for about ten seconds. Then reverse the movement, going the opposite direction."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "traps"
     ]
   ],
   [
@@ -216,6 +346,13 @@ const moves = [
       "Position yourself on the floor on your hands and knees.",
       "Pull your belly in and round your spine, lower back, shoulders, and neck, letting your head drop.",
       "Hold for 15 seconds."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "middle back",
+      "traps"
     ]
   ],
   [
@@ -226,6 +363,12 @@ const moves = [
       "Position yourself on your hands and knees on the ground. Maintaining good posture, raise one bent knee off of the ground. This will be your starting position.",
       "Keeping the knee in a bent position, rotate the femur in an arc, attempting to make a big circle with your knee.",
       "Perform this slowly for a number of repetitions, and repeat on the other side."
+    ],
+    [
+      "abductors"
+    ],
+    [
+      "adductors"
     ]
   ],
   [
@@ -235,6 +378,12 @@ const moves = [
     [
       "Stand with your hands together, arms extended directly in front of you. This will be your starting position.",
       "Keeping your arms straight, quickly move your arms back as far as possible and back in again, similar to an exaggerated clapping motion. Repeat 5-10 times, increasing speed as you do so."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "middle back"
     ]
   ],
   [
@@ -245,7 +394,11 @@ const moves = [
       "Use a sturdy object like a squat rack to hold yourself.",
       "Lift the right leg in the air (just around 2 inches from the floor) and perform a circular motion with the big toe. Pretend that you are drawing a big circle with it. Tip: One circle equals 1 repetition. Breathe normally as you perform the movement.",
       "When you are done with the right foot, then repeat with the left leg."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Dynamic Back Stretch",
@@ -254,7 +407,11 @@ const moves = [
     [
       "Stand with your feet shoulder width apart. This will be your starting position.",
       "Keeping your arms straight, swing them straight up in front of you 5-10 times, increasing the range of motion each time until your arms are above your head."
-    ]
+    ],
+    [
+      "lats"
+    ],
+    []
   ],
   [
     "Front Dumbbell Raise",
@@ -265,7 +422,11 @@ const moves = [
       "While maintaining the torso stationary (no swinging), lift the left dumbbell to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top. Inhale after the second pause.",
       "Now lower the dumbbell back down slowly to the starting position as you simultaneously lift the right dumbbell.",
       "Continue alternating in this fashion until all of the recommended amount of repetitions have been performed for each arm."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Dumbbell Shrug",
@@ -276,7 +437,11 @@ const moves = [
       "Lift the dumbbells by elevating the shoulders as high as possible while you exhale. Hold the contraction at the top for a second. Tip: The arms should remain extended at all times. Refrain from using the biceps to help lift the dumbbells. Only the shoulders should be moving up and down.",
       "Lower the dumbbells back to the original position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "traps"
+    ],
+    []
   ],
   [
     "Glute Kickback",
@@ -287,6 +452,12 @@ const moves = [
       "As you exhale, lift up your right leg until the hamstrings are in line with the back while maintaining the 90-degree angle bend. Contract the glutes throughout this movement and hold the contraction at the top for a second. Tip: At the end of the movement the upper leg should be parallel to the floor while the calf should be perpendicular to it.",
       "Go back to the initial position as you inhale and now repeat with the left leg.",
       "Continue to alternate legs until all of the recommended repetitions have been performed."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings"
     ]
   ],
   [
@@ -299,7 +470,11 @@ const moves = [
       "Now go back slowly to the starting position as you inhale.",
       "Now crunch over your torso forward and up around 3-4 inches to the left side and touch your left heel as you hold the contraction for a second. Exhale while performing this movement and then go back to the starting position as you inhale. Now that both heels have been touched, that is considered 1 repetition.",
       "Continue alternating sides in this manner until all prescribed repetitions are done."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Flutter Kicks",
@@ -311,6 +486,12 @@ const moves = [
       "Start the movement by lifting the left leg higher than the right leg.",
       "Then lower the left leg as you lift the right leg.",
       "Continue alternating in this manner (as though you are doing a flutter kick in water) until you have done the recommended amount of repetitions for each leg. Make sure that you keep a controlled movement at all times. Tip: You will breathe normally as you perform this movement."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings"
     ]
   ],
   [
@@ -322,7 +503,11 @@ const moves = [
       "While keeping your back straight and your head up, bend only at the waist to the right as far as possible. Breathe in as you bend to the side. Then hold for a second and come back up to the starting position as you exhale. Tip: Keep the rest of the body stationary.",
       "Now repeat the movement but bending to the left instead. Hold for a second and come back to the starting position.",
       "Repeat for the recommended amount of repetitions and then change hands."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Leg Press",
@@ -334,6 +519,14 @@ const moves = [
       "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
       "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
       "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -346,6 +539,13 @@ const moves = [
       "After a brief pause, push the bar back to the starting position as you breathe out. Focus on pushing the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position at the top of the motion, hold for a second and then start coming down slowly again. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the bar back in the rack."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -358,6 +558,14 @@ const moves = [
       "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
       "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -369,7 +577,11 @@ const moves = [
       "Using your quadriceps, extend your legs to the maximum as you exhale. Ensure that the rest of the body remains stationary on the seat. Pause a second on the contracted position.",
       "Slowly lower the weight back to the original position as you inhale, ensuring that you do not go past the 90-degree angle limit.",
       "Repeat for the recommended amount of times."
-    ]
+    ],
+    [
+      "quadriceps"
+    ],
+    []
   ],
   [
     "Lying Leg Curls",
@@ -380,7 +592,11 @@ const moves = [
       "Keeping the torso flat on the bench, ensure your legs are fully stretched and grab the side handles of the machine. Position your toes straight (or you can also use any of the other two stances described on the foot positioning section). This will be your starting position.",
       "As you exhale, curl your legs up as far as possible without lifting the upper legs from the pad. Once you hit the fully contracted position, hold it for a second.",
       "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "hamstrings"
+    ],
+    []
   ],
   [
     "Clean and Press",
@@ -394,6 +610,21 @@ const moves = [
       "As the bar hits terminal height, rotate your elbows around and under the bar. Rack the bar across the front of the shoulders while keeping the torso erect and flexing the hips and knees to absorb the weight of the bar.",
       "Stand to full height, holding the bar in the clean position.",
       "Without moving your feet, press the bar overhead as you exhale. Lower the bar under control ."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "abdominals",
+      "calves",
+      "glutes",
+      "hamstrings",
+      "lower back",
+      "middle back",
+      "quadriceps",
+      "shoulders",
+      "traps",
+      "triceps"
     ]
   ],
   [
@@ -404,7 +635,11 @@ const moves = [
       "Lie down with your feet on the floor, heels directly under your knees.",
       "Lift only your tailbone to the ceiling to stretch your lower back. (Don't lift the entire spine yet.) Pull in your stomach.",
       "To go into a bridge, lift the entire spine except the neck."
-    ]
+    ],
+    [
+      "lower back"
+    ],
+    []
   ],
   [
     "Cable Russian Twists",
@@ -418,7 +653,11 @@ const moves = [
       "Pause for a moment and in a slow and controlled manner reset to the starting position. You should still have side tension on the cable in the resting position.",
       "Repeat the same movement to failure.",
       "Then, reposition and repeat the same series of movements on the opposite side."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Close-Grip Dumbbell Press",
@@ -430,6 +669,13 @@ const moves = [
       "Grasp the dumbbell with both hands and hold it straight over your chest at arm's length. Both palms should be pressing against the underside of the sides of the dumbbell. This will be your starting position.",
       "Initiate the movement by lowering the dumbbell to your chest.",
       "Return to the starting position by extending the elbows."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -441,6 +687,12 @@ const moves = [
       "Use your side shoulders to lift the cable bar as you exhale. The bar should be close to the body as you move it up. Continue to lift it until it nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the bar, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
       "Lower the bar back down slowly to the starting position. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -451,6 +703,15 @@ const moves = [
       "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
       "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.",
       "Return the weight to the pins and repeat."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "forearms",
+      "glutes",
+      "hamstrings",
+      "traps"
     ]
   ],
   [
@@ -460,6 +721,12 @@ const moves = [
     [
       "Start off by rolling your torso forward onto the ball so your hips rest on top of the ball and become the highest point of your body.",
       "Rest your hands and feet on the floor. Your arms and legs can be slightly bent or straight, depending on the size of the ball, your flexibility, and the length of your limbs. This also helps develop stabilizing strength in your torso and shoulders."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -470,6 +737,14 @@ const moves = [
       "Begin in a kneeling position holding the medicine ball with both hands tightly into the chest.",
       "Execute the pass by exploding forward and outward with the hips while pushing the ball as far as possible.",
       "Follow through by falling forward, catching yourself with your hands."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -483,7 +758,11 @@ const moves = [
       "With your hands behind your head, bring your knees inward to your torso and elevate your hips off the floor.",
       "Pause for a moment and in a slow and controlled manner drop your hips and bring your legs back to the starting 90-degree angle. You should still have tension on your abs in the resting position.",
       "Repeat the same movement to failure."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Palms-Up Barbell Wrist Curl Over A Bench",
@@ -497,7 +776,11 @@ const moves = [
       "Slowly lower your wrists back down to the starting position while inhaling.",
       "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Incline Inner Biceps Curl",
@@ -509,7 +792,11 @@ const moves = [
       "Now as you exhale curl the weight outward and up while keeping your forearms in line with your side deltoids. Continue the curl until the dumbbells are at shoulder height and to the sides of your deltoids. Tip: The end of the movement should look similar to a double biceps pose.",
       "After a second contraction at the top of the movement, start to inhale and slowly lower the weights back to the starting position using the same path used to bring them up.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
@@ -521,7 +808,11 @@ const moves = [
       "Raise the dumbbells in a semicircular motion to arm's length overhead as you exhale.",
       "Slowly return to the starting position using the same path as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Glute Ham Raise",
@@ -531,6 +822,13 @@ const moves = [
       "Begin by adjusting the equipment to fit your body. Place your feet against the footplate in between the rollers as you lie facedown. Your knees should be just behind the pad.",
       "Start from the bottom of the movement. Keep your back arched as you begin the movement by flexing the knees. Drive your toes into the foot plate as you do so. Keep your upper body straight, and continue until your body is upright.",
       "Return to the starting position, keeping your descent under control."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes"
     ]
   ],
   [
@@ -542,6 +840,13 @@ const moves = [
       "Begin to squat by flexing your hips and knees, lowering your hips between your legs. Maintain an upright, straight back as you descend as low as you can.",
       "At the bottom, reverse direction and squat by extending your knees and hips, driving through your heels. As you do so, press both kettlebells overhead by extending your arms straight up, using the momentum from the squat to help drive the weights upward.",
       "As you begin the next repetition, return the weights to the shoulders."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "quadriceps",
+      "triceps"
     ]
   ],
   [
@@ -554,6 +859,15 @@ const moves = [
       "Slowly bend the knees and lower your legs until your thighs are parallel to the floor. Make sure to inhale as this is the eccentric part of the exercise.",
       "Press mainly with the heel of the foot to bring the body back to the starting position while exhaling.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abdominals",
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -565,6 +879,12 @@ const moves = [
       "Place the lower forearm on the floor with the elbow beneath the shoulder.",
       "Lift the hips until the body forms a straight line, then hold without letting the hips sag or the trunk rotate.",
       "Lower the hips with control and repeat on the other side."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -576,6 +896,13 @@ const moves = [
       "Initiate the movement by performing a reverse fly motion, moving your hands out laterally to your sides.",
       "Keep your elbows extended as you perform the movement, bringing the band to your chest. Ensure that you keep your shoulders back during the exercise.",
       "Pause as you complete the movement, returning to the starting position under control."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "middle back",
+      "traps"
     ]
   ],
   [
@@ -590,7 +917,11 @@ const moves = [
       "Slowly lower your wrists back down to the starting position while inhaling.",
       "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Incline Push-Up Wide",
@@ -602,6 +933,14 @@ const moves = [
       "Position your feet back from the bar with arms and body straight. Your arms should be perpendicular to the body. This will be your starting position.",
       "Keeping your body straight, lower your chest to the bar by bending the arms.",
       "Return to the starting position by extending the elbows, pressing yourself back up."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -611,6 +950,12 @@ const moves = [
     [
       "Stand with some space in front and behind you.",
       "Bend at the waist, keeping your legs straight, until you can relax and let your upper body hang down in front of you. Let your arms and hands hang down naturally. Hold for 10 to 20 seconds."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves"
     ]
   ],
   [
@@ -623,7 +968,11 @@ const moves = [
       "Lean forward and place your forearms on top of your upper thighs with your palms up. Tip: Make sure that the front of the wrists lay on top of your knees. This will be your starting position.",
       "Lower the bar as far as possible while inhaling and keeping a tight grip.",
       "Now curl bar up as high as possible while flexing the forearms and exhaling. Hold the contraction at the top for a second and Tip: Only the wrist should move."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Push Up to Side Plank",
@@ -635,6 +984,14 @@ const moves = [
       "Do one pushup and as you come up, shift your weight on the left side of the body, twist to the side while bringing the right arm up towards the ceiling in a side plank.",
       "Lower the arm back to the floor for another pushup and then twist to the other side.",
       "Repeat the series, alternating each side, for 10 or more reps."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -646,6 +1003,18 @@ const moves = [
       "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
       "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
       "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abductors",
+      "adductors",
+      "calves",
+      "forearms",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -658,6 +1027,13 @@ const moves = [
       "Now lower the bar down to your lower chest as you breathe in. Keep the elbows in as you perform this movement.",
       "Using the triceps to push the bar back up, press it back to the starting position by extending the elbows as you exhale.",
       "Repeat."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -670,7 +1046,11 @@ const moves = [
       "With your upper arm in position, your elbow should be flexed to 90 degrees with your hand reaching away from your torso. This will be your starting position.",
       "Execute the movement by rotating your arm in a forehand motion, keeping your elbow in place.",
       "Continue as far as you are able, pause, and then return to the starting position."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Leg Pull-In",
@@ -681,7 +1061,11 @@ const moves = [
       "Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue the motion until your knees are around chest level. Contract your abs as you execute this movement and hold for a second at the top. Tip: As you perform the motion, the lower legs (calves) should always remain parallel to the floor.",
       "Return to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Runner's Stretch",
@@ -691,6 +1075,12 @@ const moves = [
       "It's easiest to get into this stretch if you start standing up, put one leg behind you, and slowly lower your torso down to the floor.",
       "Keep the front heel on the floor (if it lifts up, scoot your other leg further back).",
       "Place your hands on either side of your front leg. To get more out of this stretch, push your butt up toward the ceiling, and then gradually lower it back toward the floor. You'll Stretch the hip flexor of the back leg and the hamstring and buttocks of the front."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves"
     ]
   ],
   [
@@ -703,6 +1093,12 @@ const moves = [
       "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -713,6 +1109,13 @@ const moves = [
       "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so.",
       "Looking straight ahead at all times, squat as low as you can and pause at the bottom. As you squat down, push your knees out. You should squat between your legs, keeping an upright torso, with your head and chest up.",
       "Rise back up by driving through your heels and repeat."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes"
     ]
   ],
   [
@@ -725,6 +1128,18 @@ const moves = [
       "To initiate the movement, violently jump upward by extending the hips, knees, and ankles to accelerate the weights upward. Maintaining a neutral grip on the dumbbells, keep the arms straight until full extension is reached.",
       "After full extension, rebend the hips and knees to receive the weight in a squat position. Allow the arms to bend, guiding the dumbbells to your shoulders.",
       "Upon receiving the weight in the squat position, extend the hips and knees to finish in a standing position with the weights on your shoulders."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "forearms",
+      "glutes",
+      "lower back",
+      "quadriceps",
+      "shoulders",
+      "traps"
     ]
   ],
   [
@@ -737,7 +1152,11 @@ const moves = [
       "Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue this movement until your knees are near your chest. Hold the contracted position for a second.",
       "As you breathe in, slowly return to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "One Knee To Chest",
@@ -748,6 +1167,13 @@ const moves = [
       "Extend one leg straight and pull the other knee to your chest. Hold under the knee joint to protect the kneecap.",
       "Gently tug that knee toward your nose.",
       "Switch sides. This stretches the buttocks and lower back of the bent leg and the hip flexor of the straight leg."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -762,7 +1188,11 @@ const moves = [
       "Move the cuffed leg across the front of the standing leg by drawing it toward the body's midline with the inner thigh muscles. Breathe out during this movement.",
       "Slowly return to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions and then repeat the same movement with the opposite leg."
-    ]
+    ],
+    [
+      "adductors"
+    ],
+    []
   ],
   [
     "Barbell Seated Calf Raise",
@@ -775,7 +1205,11 @@ const moves = [
       "Raise up on your toes as high as possible as you squeeze the calves and as you breathe out.",
       "After a second contraction, slowly go back to the starting position. Tip: To get maximum benefit stretch your calves as far as you can.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Rear Leg Raises",
@@ -784,7 +1218,11 @@ const moves = [
     [
       "Place yourself on your hands knees on an exercise mat. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.",
       "Extend one leg up and behind you. The knee and hip should both extend. Repeat for 5-10 repetitions, and then switch sides."
-    ]
+    ],
+    [
+      "quadriceps"
+    ],
+    []
   ],
   [
     "Exercise Ball Crunch",
@@ -796,7 +1234,11 @@ const moves = [
       "With the hips stationary, flex the waist by contracting the abdominals and curl the shoulders and trunk upward until you feel a nice contraction on your abdominals. The arms should simply slide up the side of your legs if you have them at the side or just stay on top of your chest if you have them crossed. The lower back should always stay in contact with the ball. Exhale as you perform this movement and hold the contraction for a second.",
       "As you inhale, go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Full Range-Of-Motion Lat Pulldown",
@@ -805,6 +1247,14 @@ const moves = [
     [
       "Either standing or seated on a high bench, grasp two stirrup cables that are attached to the high pulleys. Grab with the opposing hand so your arms are crisscrossed about you and your palms are facing forward.",
       "Keeping your chest up and maintaining a slight arch in your lower back, pull the handles down as if you were doing a regular pulldown. The range of motion will be more of an arc. During the movement, rotate your hands so that in the bottom position your palms face each other rather than forward. Return slowly to the starting position and repeat."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back",
+      "shoulders"
     ]
   ],
   [
@@ -819,6 +1269,13 @@ const moves = [
       "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the dumbbells back in your thighs and then on the floor. This is the safest manner to dispose of the dumbbells."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -829,6 +1286,12 @@ const moves = [
       "Clean two kettlebells two your shoulders.",
       "Press one kettlebell.",
       "Lower the kettlebell and immediately press the other kettlebell. Make sure to do the same amount of reps on both sides."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -840,6 +1303,14 @@ const moves = [
       "Now, while keeping the torso stationary, breathe out and lift the barbell to you. Keep the elbows close to the body and only use the forearms to hold the weight. At the top contracted position, squeeze the back muscles and hold for a brief pause.",
       "Then inhale and slowly lower the barbell back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -850,6 +1321,17 @@ const moves = [
       "Begin by having a platform or weight plates that you can stand on, usually 1-3 inches in height. Approach the bar so that it is centered over your feet. You feet should be about hip width apart. Bend at the hip to grip the bar at shoulder width, allowing your shoulder blades to protract. Typically, you would use an overhand grip or an over/under grip on heavier sets.",
       "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
       "Lower the bar by bending at the hips and guiding it to the floor."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "forearms",
+      "glutes",
+      "hamstrings",
+      "middle back",
+      "quadriceps",
+      "traps"
     ]
   ],
   [
@@ -863,6 +1345,12 @@ const moves = [
       "Now, exhale and push the dumbbells upward until they touch at the top.",
       "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -874,6 +1362,14 @@ const moves = [
       "Execute the pass by exploding forward and outward with the hips while pushing the ball as hard as possible.",
       "Follow through by falling forward, catching yourself with your hands.",
       "Immediately return to an upright position. Repeat for the desired number of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -888,7 +1384,11 @@ const moves = [
       "Slowly lower your wrists back down to the starting position while inhaling. Make sure to inhale during this part of the exercise. Tip: Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
       "Repeat for the recommended amount of repetitions.",
       "When finished, simply lower the dumbbells to the floor."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Dumbbell Tricep Extension -Pronated Grip",
@@ -899,7 +1399,11 @@ const moves = [
       "The palms of your hands should be facing forward, and your elbows should be tucked in. This will be your starting position.",
       "Now, inhale and slowly lower the dumbbells until they are near your ears. Be sure to keep your upper arms stationary and your elbows tucked in.",
       "Then, exhale and use your triceps to return the weight to the starting position."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Good Morning",
@@ -909,6 +1413,14 @@ const moves = [
       "Begin with a bar on a rack at shoulder height. Rack the bar across the rear of your shoulders as you would a power squat, not on top of your shoulders. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Step back from the rack.",
       "Begin by bending at the hips, moving them back as you bend over to near parallel. Keep your back arched and your cervical spine in proper alignment.",
       "Reverse the motion by extending through the hips with your glutes and hamstrings. Continue until you have returned to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "abdominals",
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -919,6 +1431,12 @@ const moves = [
       "Lay down on a flat bench holding a dumbbell in each hand with the palms of the hands facing towards the ceiling. Tip: Your arms should be parallel to the floor and next to your thighs. To avoid injury, make sure that you keep your elbows slightly bent. This will be your starting position.",
       "Now move the dumbbells by creating a semi-circle as you displace them from the initial position to over the head. All of the movement should happen with the arms parallel to the floor at all times. Breathe in as you perform this portion of the movement.",
       "Reverse the movement to return the weight to the starting position as you exhale."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -932,6 +1450,12 @@ const moves = [
       "Lower the bar down to the collarbone slowly as you inhale.",
       "Lift the bar back up to the starting position as you exhale.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -941,7 +1465,11 @@ const moves = [
     [
       "Stand upright holding an exercise ball with both hands. Extend your arms so the ball is straight out in front of you. This will be your starting position.",
       "Rotate your torso to one side, keeping your eyes on the ball as you move. Now, rotate back to the opposite direction. Repeat for 10-20 repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Kneeling Arm Drill",
@@ -952,6 +1480,12 @@ const moves = [
       "Begin by blocking the arms in long, pendulum like swings. Close the arm angle, blocking with the arms as you would when jogging, progressing to a run and finally a sprint.",
       "As soon as your hands pass the hip, accelerate them forward during the sprinting motion to move them as quickly as possible.",
       "Switch knees and repeat."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "abdominals"
     ]
   ],
   [
@@ -964,7 +1498,11 @@ const moves = [
       "Continue to raise the weight until your biceps are fully contracted and the bar is at shoulder level. Hold the top contracted position for a moment and squeeze the biceps.",
       "Then inhale and slowly lower the bar back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Barbell Shoulder Press",
@@ -976,6 +1514,13 @@ const moves = [
       "Lower the bar down to the shoulders slowly as you inhale.",
       "Lift the bar back up to the starting position as you exhale.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "chest",
+      "triceps"
     ]
   ],
   [
@@ -987,6 +1532,14 @@ const moves = [
       "Hold the ball with both hands, extending the arms fully behind your head. This will be your starting position.",
       "Initiate the movement at the shoulder, throwing the ball directly forward of you as you sit up, attempting to go for maximum distance.",
       "The ball can be thrown to a partner or bounced off of a wall."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "chest",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -999,7 +1552,11 @@ const moves = [
       "As you breathe in and you keep the upper arms stationary (and elbows in), bring the dumbbells down slowly by moving your forearms in a semicircular motion towards you until your thumbs are next to your ears. Breathe in as you perform this portion of the movement.",
       "Lift the dumbbells back to the starting position by contracting the triceps and exhaling.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Shotgun Row",
@@ -1010,6 +1567,13 @@ const moves = [
       "After selecting the correct weight, stand a couple feet back with a wide-split stance. Your arm should be extended and your shoulder forward. This will be your starting position.",
       "Perform the movement by retracting the shoulder and flexing the elbow. As you pull, supinate the wrist, turning the palm upward as you go.",
       "After a brief pause, return to the starting position."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back"
     ]
   ],
   [
@@ -1021,7 +1585,11 @@ const moves = [
       "Initiate the movement by rotating your pelvis, flexing your spine to raise your hips off of the bench. Maintain a slight bend in the knees throughout the motion.",
       "After a brief pause, return the hips to the bench.",
       "Repeat for the desired number of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Kneeling High Pulley Row",
@@ -1031,6 +1599,13 @@ const moves = [
       "Select the appropriate weight using a pulley that is above your head. Attach a rope to the cable and kneel a couple of feet away, holding the rope out in front of you with both arms extended. This will be your starting position.",
       "Initiate the movement by flexing the elbows and fully retracting your shoulders, pulling the rope toward your upper chest with your elbows out.",
       "After pausing briefly, slowly return to the starting position."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back"
     ]
   ],
   [
@@ -1042,6 +1617,13 @@ const moves = [
       "Use your side shoulders to lift the dumbbells as you exhale. The dumbbells should be close to the body as you move it up and the elbows should drive the motion. Continue to lift them until they nearly touch your chin. Tip: Your elbows should drive the motion. As you lift the dumbbells, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
       "Lower the dumbbells back down slowly to the starting position. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "biceps",
+      "shoulders"
     ]
   ],
   [
@@ -1053,6 +1635,15 @@ const moves = [
       "Take a dumbbell in each hand with a neutral grip, beginning with the arms straight. This will be your starting position.",
       "Retract the shoulder blades and flex the elbows to row the dumbbells to your side.",
       "Pause at the top of the motion, and then return to the starting position."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "forearms",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -1064,6 +1655,13 @@ const moves = [
       "Lower yourself until your chest almost touches the floor as you inhale.",
       "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
       "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -1074,6 +1672,13 @@ const moves = [
       "Place two kettlebells in front of your feet. Bend your knees slightly and push your butt out as much as possible. As you bend over to get into the starting position grab both kettlebells by the handles.",
       "Pull one kettlebell off of the floor while holding on to the other kettlebell. Retract the shoulder blade of the working side, as you flex the elbow, drawing the kettlebell towards your stomach or rib cage.",
       "Lower the kettlebell in the working arm and repeat with your other arm."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats"
     ]
   ],
   [
@@ -1087,6 +1692,12 @@ const moves = [
       "Elevate the barbell overhead by fully extending your arms while breathing out.",
       "Hold the contraction for a second and lower the barbell back down to the starting position by inhaling.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1098,6 +1709,14 @@ const moves = [
       "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
       "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
       "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1107,6 +1726,16 @@ const moves = [
     [
       "Place a kettlebell on the ground between your feet. Position your feet in a wide stance, and grasp the kettlebell with two hands. Set your hips back as far as possible, with your knees bent. Keep your chest and head up. This will be your starting position.",
       "Begin by extending the hips and knees, simultaneously pulling the kettlebell to your shoulders, raising your elbows as you do so. Reverse the motion to return to the starting position."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "adductors",
+      "glutes",
+      "hamstrings",
+      "quadriceps",
+      "shoulders"
     ]
   ],
   [
@@ -1119,7 +1748,11 @@ const moves = [
       "Pull the single hand cable attachment toward your body by internally rotating your shoulder until your forearm is across your abs. You will be creating an imaginary semi-circle. Tip: The forearm should be perpendicular to your torso at all times.",
       "Slowly go back to the initial position.",
       "Repeat for the recommended amount of repetitions and then repeat the movement with the next arm."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Cable Seated Crunch",
@@ -1131,7 +1764,11 @@ const moves = [
       "With the hips stationary, flex the waist so the elbows travel toward the hips. Breathe out as you perform this step.",
       "As you inhale, go back to the initial position slowly.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Dumbbell Scaption",
@@ -1141,6 +1778,12 @@ const moves = [
       "This corrective exercise strengthens the muscles that stabilize your shoulder blade. Hold a light weight in each hand, hanging at your sides. Your thumbs should pointing up.",
       "Begin the movement raising your arms out in front of you, about 30 degrees off center. Your arms should be fully extended as you perform the movement.",
       "Continue until your arms are parallel to the ground, and then return to the starting position."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "traps"
     ]
   ],
   [
@@ -1156,6 +1799,12 @@ const moves = [
       "Retract your arms and then your body. Return to the neutral position in a slow and controlled manner.",
       "Repeat to failure.",
       "Then, reposition and repeat the same series of movements on the opposite side."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -1169,6 +1818,15 @@ const moves = [
       "Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
       "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -1179,7 +1837,11 @@ const moves = [
       "Get on your hands and knees next to an exercise ball.",
       "Place your elbows on top of the ball, keeping your arm out to your side. This will be your starting position.",
       "Lower your torso towards the floor, keeping your elbow on top of the ball. Hold the stretch for 20-30 seconds, and repeat with the other arm."
-    ]
+    ],
+    [
+      "chest"
+    ],
+    []
   ],
   [
     "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
@@ -1195,7 +1857,11 @@ const moves = [
       "Now curl the bar up as high as possible while contracting the forearms. Tip: Only the wrist should move; not the forearms.",
       "After a second contraction at the top go back to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Calf Stretch Hands Against Wall",
@@ -1205,7 +1871,11 @@ const moves = [
       "Stand facing a wall from several feet away. Stagger your stance, placing one foot forward.",
       "Lean forward and rest your hands on the wall, keeping your heel, hip and head in a straight line.",
       "Attempt to keep your heel on the ground. Hold for 10-20 seconds and then switch sides."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Quadriceps-SMR",
@@ -1214,7 +1884,11 @@ const moves = [
     [
       "Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.",
       "Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides."
-    ]
+    ],
+    [
+      "quadriceps"
+    ],
+    []
   ],
   [
     "Rocket Jump",
@@ -1224,6 +1898,13 @@ const moves = [
       "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
       "To initiate the move, squat down halfway and explode back up as high as possible.",
       "Fully extend your entire body, reaching overhead as far as possible. As you land, absorb your impact through the legs."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "hamstrings"
     ]
   ],
   [
@@ -1236,6 +1917,13 @@ const moves = [
       "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, lock the bar back in the rack."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -1246,6 +1934,12 @@ const moves = [
       "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the shoulders at the beginning of the motion. Your chest and head should be up and handles held with a pronated grip. This will be your starting position.",
       "Press the handles upward by extending through the elbow.",
       "After a brief pause at the top, return the weight to just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1258,7 +1952,11 @@ const moves = [
       "Lower the bar by bending at the elbow while keeping the upper arms stationary and elbows in. Go down until the bar lightly touches your forehead. Breathe in as you perform this portion of the movement.",
       "Flex the triceps as you lift the bar back to its starting position. Exhale as you perform this portion of the movement.",
       "Hold for a second at the contracted position and repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Front Squat (Clean Grip)",
@@ -1269,6 +1967,14 @@ const moves = [
       "Lift the bar off the rack by first pushing with your legs and at the same time straightening your torso. Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head and elbows up at all times. This will be your starting position.",
       "Bend at the knees, sitting down between your legs. Continue down until your hamstrings are on your calves. Keep your knees aligned with your feet by consciously using your abductors to push your knees out as you squat.",
       "Begin to raise the bar as you exhale by pushing the floor mainly with the heel or middle of your foot as you straighten the legs again and return to the starting position."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abdominals",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1279,6 +1985,14 @@ const moves = [
       "Clean two kettlebells to your shoulders.",
       "Squat down a few inches and reverse the motion rapidly. Use the momentum from the legs to drive the kettlebells overhead.",
       "Once the kettlebells are locked out, lower the kettlebells to your shoulders and repeat."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "calves",
+      "quadriceps",
+      "triceps"
     ]
   ],
   [
@@ -1290,6 +2004,15 @@ const moves = [
       "Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement.",
       "You can take a standard bench grip, or shoulder width to focus on the triceps. Pull the bar out of the rack without protracting your shoulders. The bar, wrist, and elbow should stay in line at all times. Focus on squeezing the bar and trying to pull it apart.",
       "Lower the bar to the boards, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "forearms",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -1303,7 +2026,11 @@ const moves = [
       "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps.",
       "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate your arms as you lower the dumbbells so that you can switch back to a neutral grip.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Triceps Pushdown - Rope Attachment",
@@ -1315,7 +2042,11 @@ const moves = [
       "Using the triceps, bring the rope down as you bring each side of the rope to the side of your thighs. At the end of the movement the arms are fully extended and perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
       "After holding for a second, at the contracted position, bring the rope slowly up to the starting point. Breathe in as you perform this step.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Lateral Raise - With Bands",
@@ -1326,7 +2057,11 @@ const moves = [
       "Use your side shoulders to lift the handles to the sides as you exhale. Continue to lift the handles until they are slightly above parallel. Tip: As you lift the handles, slightly tilt the hand as if you were pouring water and keep your arms extended. Also, keep your torso stationary and pause for a second at the top of the movement.",
       "Lower the handles back down slowly to the starting position. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Pull Through",
@@ -1335,6 +2070,13 @@ const moves = [
     [
       "Begin standing a few feet in front of a low pulley with a rope or handle attached. Face away from the machine, straddling the cable, with your feet set wide apart.",
       "Begin the movement by reaching through your legs as far as possible, bending at the hips. Keep your knees slightly bent. Keeping your arms straight, extend through the hip to stand straight up. Avoid pulling upward through the shoulders; all of the motion should originate through the hips."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -1344,7 +2086,11 @@ const moves = [
     [
       "Stand next to a chair or other support, holding on with one hand.",
       "Swing your leg forward, keeping the leg straight. Continue with a downward swing, bringing the leg as far back as your flexibility allows. Repeat 5-10 times, and then switch legs."
-    ]
+    ],
+    [
+      "hamstrings"
+    ],
+    []
   ],
   [
     "Scapular Pull-Up",
@@ -1354,6 +2100,13 @@ const moves = [
       "Take a pronated grip on a pull-up bar.",
       "From a hanging position, raise yourself a few inches without using your arms. Do this by depressing your shoulder girdle in a reverse shrugging motion.",
       "Pause at the completion of the movement, and then slowly return to the starting position before performing more repetitions."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "lats",
+      "middle back"
     ]
   ],
   [
@@ -1365,6 +2118,13 @@ const moves = [
       "Adjust your position so that the band is directly over your hips. Bend your knees and place your feet flat on the floor. Your hands can be on the floor or holding the band in position.",
       "Keeping your shoulders on the ground, drive through your heels to raise your hips, pushing into the band as high as you can.",
       "Pause at the top of the motion, and return to the starting position."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "calves",
+      "hamstrings"
     ]
   ],
   [
@@ -1375,7 +2135,11 @@ const moves = [
       "Stand facing a wall from a couple feet away.",
       "Lean against the wall, placing your weight on your forearms.",
       "Attempt to keep your heels on the ground. Hold for 10-20 seconds. You may move further or closer the wall, making it more or less difficult, respectively."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Front Cable Raise",
@@ -1387,7 +2151,11 @@ const moves = [
       "While maintaining the torso stationary (no swinging), lift the left arm to the front with a slight bend on the elbow and the palms of the hand always faces down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
       "Now as you inhale lower the arm back down slowly to the starting position.",
       "Once all of the recommended amount of repetitions have been performed for this arm, switch arms and perform the exercise with the right one."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Kneeling Single-Arm High Pulley Row",
@@ -1398,6 +2166,13 @@ const moves = [
       "Kneel in front of the cable tower, taking the cable with one hand with your arm extended. This will be your starting position.",
       "Starting with your palm facing forward, pull the weight down to your torso by flexing the elbow and retract the shoulder blade. As you do so, rotate the wrist so that at the completion of the movement, your palm is now facing you.",
       "After a brief pause, return to the starting position."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back"
     ]
   ],
   [
@@ -1410,7 +2185,11 @@ const moves = [
       "Curl your upper body forward and bring your shoulder blades just off the floor. At all times, keep your arms aligned with your head, neck and shoulder. Don't move them forward from that position. Exhale as you perform this portion of the movement and hold the contraction for a second.",
       "Slowly lower down to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "One Arm Pronated Dumbbell Triceps Extension",
@@ -1423,7 +2202,11 @@ const moves = [
       "Then, begin lifting the dumbbell upward as you contract the triceps. Remember to breathe out during the concentric (lifting part of the exercise).",
       "Repeat until you have performed your set repetitions.",
       "Switch arms and repeat the movement."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Chair Squat",
@@ -1436,6 +2219,14 @@ const moves = [
       "Slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper and lower leg breaks 90 degrees.",
       "Begin to raise the bar as you exhale by pushing the floor with the heels of your feet, extending the knees and returning to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1445,6 +2236,12 @@ const moves = [
     [
       "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you swing the kettlebells towards your shoulders. Rotate your wrists as you do so, so that the palms face forward.",
       "Press the kettlebells up and out. As the kettlebells pass your head, lean into the weights so that the kettlebells are racked behind your head. Make sure to contract your lats, butt, and stomach for added stability."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1456,6 +2253,14 @@ const moves = [
       "Dip your body by bending the knees, keeping your torso upright.",
       "Immediately reverse direction, driving through the heels, in essence jumping to create momentum. As you do so, press the kettlebell overhead to lockout by extending the arms, using your body's momentum to move the weight. Receive the weight overhead by returning to a squat position underneath the weight. Keeping the weight overhead, return to a standing position.",
       "Lower the weight to perform the next repetition."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "calves",
+      "quadriceps",
+      "triceps"
     ]
   ],
   [
@@ -1465,6 +2270,13 @@ const moves = [
     [
       "Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.",
       "Return the weight to the starting position."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1476,6 +2288,14 @@ const moves = [
       "Plant your feet firmly on the ground as you lean forward, extending through the hips and knees to jump up and forward.",
       "Land on the box with both feet, absorbing the impact by allowing the hips and knees to bend.",
       "Step down and return to the starting position."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1486,6 +2306,12 @@ const moves = [
       "Sit or stand with your feet slightly apart.",
       "Place your hands on your shoulders with your elbows at shoulder level and pointing out.",
       "Slowly make a circle with your elbows. Breathe out as you start the circle and breathe in as you complete the circle."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "traps"
     ]
   ],
   [
@@ -1500,6 +2326,13 @@ const moves = [
       "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions of your training program.",
       "Switch arms and repeat the movement."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -1512,6 +2345,12 @@ const moves = [
       "While keeping the arms straight and locked, lift the dumbbells by raising the shoulders from the bench as you breathe out.",
       "Bring back the dumbbells to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1523,6 +2362,12 @@ const moves = [
       "Use your side shoulders to lift the dumbbells as you exhale. The dumbbells should be to the side of the body as you move them up. Continue to lift it until the dumbbells are nearly in line with your chin. Tip: Your elbows should drive the motion. As you lift the dumbbell, your elbow should always be higher than your forearm. Also, keep your torso stationary and pause for a second at the top of the movement.",
       "Lower the dumbbells back down slowly to the starting position. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "biceps"
     ]
   ],
   [
@@ -1535,7 +2380,11 @@ const moves = [
       "Keeping the upper arms stationary, lift your arms back in a semi circle until the bar is straight over your head. Breathe in during this portion of the movement.",
       "Slowly go back to the starting position using your lats and hold the contraction once you reach the starting position. Breathe out during the execution of this movement.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "lats"
+    ],
+    []
   ],
   [
     "Standing Hip Flexors",
@@ -1544,7 +2393,11 @@ const moves = [
     [
       "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
       "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
-    ]
+    ],
+    [
+      "quadriceps"
+    ],
+    []
   ],
   [
     "Middle Back Stretch",
@@ -1553,6 +2406,14 @@ const moves = [
     [
       "Stand so your feet are shoulder width apart and your hands are on your hips.",
       "Twist at your waist until you feel a stretch. Hold for 10 to 15 seconds, then twist to the other side."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "abdominals",
+      "lats",
+      "lower back"
     ]
   ],
   [
@@ -1567,7 +2428,11 @@ const moves = [
       "Begin to roll your shoulders off the floor and continue to push down as hard as you can with your lower back. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. Breathe out as you execute this portion of the movement. Squeeze your abdominals hard at the top of the contraction and hold for a second. Tip: Focus on a slow, controlled movement. Refrain from using momentum at any time.",
       "Slowly go back down to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Frog Sit-Ups",
@@ -1581,7 +2446,11 @@ const moves = [
       "As you exhale flatten your lower back to the floor while curling the torso upwards. Tip: This will be like performing the first 1/4 movement of a sit up. Hold at the top position for a second.",
       "As you inhale, slowly lower back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Calf Raises - With Bands",
@@ -1593,7 +2462,11 @@ const moves = [
       "Keeping the hands by your shoulder, stand up on your toes as you exhale and contract the calves hard at the top of the movement.",
       "After a one second contraction, slowly go back down to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Reverse Hyperextension",
@@ -1605,6 +2478,13 @@ const moves = [
       "Reverse the motion by extending the hips, kicking the leg back. It is very important not to over-extend the hip on this movement, stopping short of your full range of motion.",
       "Return by again flexing the hip, pulling the carriage forward as far as you can.",
       "Repeat for the desired number of repetitions."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes"
     ]
   ],
   [
@@ -1616,6 +2496,15 @@ const moves = [
       "To begin, squat down be flexing your hips and knees until you can reach the handles.",
       "After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.",
       "After reaching a full standing position, Return to the starting position and repeat."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "forearms",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -1625,7 +2514,11 @@ const moves = [
     [
       "First lie on your left side, bending your left knee in front of you to stabilize your torso (use your abdominal muscles as well to hold you upright).",
       "Straighten your right leg and rest the right foot on the floor behind your left. Straighten your right arm over your head and gently pull on your right wrist to stretch the entire right side of the body. Switch sides."
-    ]
+    ],
+    [
+      "lats"
+    ],
+    []
   ],
   [
     "Seated One-arm Cable Pulley Rows",
@@ -1638,6 +2531,14 @@ const moves = [
       "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it as you rotate the wrist, so that by the time your hand is by your abdominals it is in a neutral position (palms facing the torso). Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard.",
       "Hold that contraction for a second and slowly go back to the original position while breathing in. Tip: Remember to rotate the wrist as you go back to the starting position so that the palms are facing down again.",
       "Repeat for the recommended amount of repetitions and then perform the same movement with the right hand."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats",
+      "traps"
     ]
   ],
   [
@@ -1649,6 +2550,14 @@ const moves = [
       "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor. Flex the elbows, performing a reverse curl to bring the bar near your chest. This will be your starting position.",
       "To begin, press the barbell out in front of your head by extending your elbows. Keep your arms parallel to the ground throughout the movement.",
       "Return to the starting position and repeat to complete the set."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "middle back",
+      "traps",
+      "triceps"
     ]
   ],
   [
@@ -1662,7 +2571,11 @@ const moves = [
       "As you breathe out, externally rotate your forearm so that the dumbbell is lifted up in a semicircle motion as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is perpendicular to the floor and the torso pointing towards the ceiling. At this point you will hold the contraction for a second.",
       "As you breathe in, slowly go back to the starting position.",
       "Repeat for the recommended amount of repetitions and then switch to the other arm."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Seated Spinal Twist",
@@ -1673,6 +2586,13 @@ const moves = [
       "Cross your right leg over your left, keeping the knee bent. Your left leg is straight and down on the floor.",
       "Place your left arm on your right leg and your right hand on the floor.",
       "Rotate your upper body to the right, and hold for 10-20 seconds. Switch sides."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "abductors",
+      "glutes"
     ]
   ],
   [
@@ -1684,7 +2604,11 @@ const moves = [
       "Place your hands either under your glutes with your palms down or by the sides holding on to the bench. This will be your starting position.",
       "As you keep your legs extended, straight as possible with your knees slightly bent but locked raise your legs until they make a 90-degree angle with the floor. Exhale as you perform this portion of the movement and hold the contraction at the top for a second.",
       "Now, as you inhale, slowly lower your legs back down to the starting position."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Standing Dumbbell Press",
@@ -1694,6 +2618,12 @@ const moves = [
       "Standing with your feet shoulder width apart, take a dumbbell in each hand. Raise the dumbbells to head height, the elbows out and about 90 degrees. This will be your starting position.",
       "Maintaining strict technique with no leg drive or leaning back, extend through the elbow to raise the weights together directly above your head.",
       "Pause, and slowly return the weight to the starting position."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1705,7 +2635,11 @@ const moves = [
       "Curl the handles towards you until they are next to your ears. Make sure that as you do so you flex your biceps and exhale. The upper arms should remain stationary and only the forearms should move. Hold for a second in the contracted position as you squeeze the biceps.",
       "Slowly bring back the arms to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Leverage Shrug",
@@ -1717,6 +2651,12 @@ const moves = [
       "Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position.",
       "Raise the weight by shrugging the shoulders towards your ears, moving straight up and down.",
       "Pause at the top of the motion, and then return the weight to the starting position."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -1728,7 +2668,11 @@ const moves = [
       "In a semicircular motion, pull your hands out to your side and back, contracting your rear delts.",
       "Keep your arms slightly bent throughout the movement, with all of the motion occurring at the shoulder joint.",
       "Pause at the rear of the movement, and slowly return the weight to the starting position."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "JM Press",
@@ -1740,6 +2684,13 @@ const moves = [
       "As you exhale, press the bar back up by using the triceps to perform a close grip bench press.",
       "Now go back to the starting position and start over.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -1751,7 +2702,11 @@ const moves = [
       "Begin standing a few meters in front of your partner, both facing the same direction. Begin holding the ball between your legs.",
       "Squat down and then forcefully reverse direction, coming to full extension and you toss the ball over your head to your partner.",
       "Your partner can then roll the ball back to you. Repeat for the desired number of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Reverse Barbell Curl",
@@ -1762,6 +2717,12 @@ const moves = [
       "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -1772,6 +2733,13 @@ const moves = [
       "Using a 41 inch band, stand on one end, spreading your feet a small amount. Bend at the hips to loop the end of the band behind your neck. This will be your starting position.",
       "Keeping your legs straight, extend through the hips to come to a near vertical position.",
       "Ensure that you do not round your back as you go down back to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -1783,7 +2751,11 @@ const moves = [
       "Grasp the handle with your right hand, and keep your elbow pressed firmly to your side. We recommend you hold a pad or foam roll in place with your elbow to keep it firmly in position.",
       "With your upper arm in position, your elbow should be flexed to 90 degrees with your hand reaching across the front of your torso. This will be your starting position.",
       "Execute the movement by rotating your arm in a backhand motion, keeping your elbow in place."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Walking, Treadmill",
@@ -1792,6 +2764,14 @@ const moves = [
     [
       "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
       "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than walking outside. When walking, you should move at a moderate to fast pace, not a leisurely one. Being an activity of lower intensity, walking doesn't burn as many calories as some other activities, but still provides great benefit. A 150 lb person will burn about 175 calories walking 4 miles per hour for 30 minutes, compared to 450 calories running twice as fast. Maintain proper posture as you walk, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1804,6 +2784,13 @@ const moves = [
       "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your triceps muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the bar back in the rack."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -1816,6 +2803,12 @@ const moves = [
       "Continue lifting the dumbbells until your arms are extended above you in straight arm position. Breathe out as you perform this portion of the movement.",
       "After a second pause at the top, begin to lower the dumbbells to the original position by rotating the palms of your hands towards you. Tip: The left arm will be rotated in a counter clockwise manner while the right one will be rotated clockwise. Breathe in as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -1829,6 +2822,13 @@ const moves = [
       "At the bottom, reverse the motion by pushing yourself up through elbow extension as quickly as possible until you are air borne. Aim to \"jump\" 12-18 inches to one side.",
       "As you accelerate up, move your outside foot away from your direction of travel. Leaving the ground, shift your body about 30 degrees for the next repetition.",
       "Return to the starting position and repeat the exercise, working all the way around until you are back where you started."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -1842,7 +2842,11 @@ const moves = [
       "Slowly lower the dumbbell behind your head as you hold the upper arm stationary. Inhale as you perform this movement and pause when your triceps are fully stretched.",
       "Return to the starting position by flexing your triceps as you breathe out. Tip: It is imperative that only the forearm moves. The upper arm should remain at all times stationary next to your head.",
       "Repeat for the recommended amount of repetitions and switch arms."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Box Squat",
@@ -1853,6 +2857,16 @@ const moves = [
       "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
       "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
       "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "adductors",
+      "calves",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -1862,6 +2876,14 @@ const moves = [
     [
       "Stand with your hands behind your head, and squat down keeping your torso upright and your head up. This will be your starting position.",
       "Jump forward several feet, avoiding jumping unnecessarily high. As your feet contact the ground, absorb the impact through your legs, and jump again. Repeat this action 5-10 times."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -1877,6 +2899,12 @@ const moves = [
       "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
       "Repeat to failure.",
       "Then, reposition and repeat the same series of movements on the opposite side."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -1889,7 +2917,11 @@ const moves = [
       "One isometric contraction is around 20 seconds. During the 20 second hold, try to breathe normally. Then inhale and bring your stomach back to the starting position.",
       "Once you have practiced this exercise, try to perform this exercise for longer than 20 seconds. Tip: You can work your way up to 40-60 seconds.",
       "Repeat for the recommended amount of sets."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Goblet Squat",
@@ -1899,6 +2931,15 @@ const moves = [
       "Stand holding a light kettlebell by the horns close to your chest. This will be your starting position.",
       "Squat down between your legs until your hamstrings are on your calves. Keep your chest and head up and your back straight.",
       "At the bottom position, pause and use your elbows to push your knees out. Return to the starting position, and repeat for 10-20 repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings",
+      "shoulders"
     ]
   ],
   [
@@ -1908,6 +2949,13 @@ const moves = [
     [
       "Extend both hands straight above your head, palms touching.",
       "Slowly push your hands up and back, keeping your back straight."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "chest",
+      "lats"
     ]
   ],
   [
@@ -1919,6 +2967,13 @@ const moves = [
       "Begin on your knees with your upper legs and torso upright. If using a partner, they will firmly hold your feet to keep you in position. This will be your starting position.",
       "Lower yourself by extending at the knee, taking care to NOT flex the hips as you go forward.",
       "Place your hands in front of you as you reach the floor. This movement is very difficult and you may be unable to do it unaided. Use your arms to lightly push off the floor to aid your return to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes"
     ]
   ],
   [
@@ -1933,6 +2988,13 @@ const moves = [
       "Push the handles away from you as you flex your pecs and you breathe out. Hold the contraction for a second before going back to the starting position.",
       "Repeat for the recommended amount of reps.",
       "When finished step on the lever again and slowly get the handles back to their original place."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -1942,6 +3004,12 @@ const moves = [
     [
       "Lay down with your back on the floor. Place a foam roll underneath your upper back, and cross your arms in front of you, protracting your shoulders. This will be your starting position.",
       "Raise your hips off of the ground, placing your weight onto the foam roll. Shift your weight to one side at a time, rolling over your middle and upper back. Pause at points of tension for 10-30 seconds."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "traps"
     ]
   ],
   [
@@ -1956,6 +3024,14 @@ const moves = [
       "As you do so, press the kettlebells overhead to lockout by extending the arms, using your body's momentum to move the weights.",
       "Return your feet to the ground in a split fashion, with one foot forward and one foot back.",
       "Keeping the weights overhead, return to a standing position, bringing your feet together. Lower the weights to perform the next repetition."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "calves",
+      "quadriceps",
+      "triceps"
     ]
   ],
   [
@@ -1969,6 +3045,12 @@ const moves = [
       "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
       "Repeat the movement with the left hand. This equals one repetition.",
       "Continue alternating in this manner for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -1978,6 +3060,12 @@ const moves = [
     [
       "Kneel on a mat and bring your right knee up so the bottom of your foot is on the floor and extend your left leg out behind you so the top of your foot is on the floor.",
       "Shift your weight forward until you feel a stretch in your hip. Hold for 15 seconds, then repeat for your other side."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "quadriceps"
     ]
   ],
   [
@@ -1991,7 +3079,11 @@ const moves = [
       "Go back to the initial position as you breathe in.",
       "Crunch to the opposite side as you cycle your legs and bring closer your left elbow to your right knee and exhale.",
       "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Dumbbell Lying Supination",
@@ -2004,7 +3096,11 @@ const moves = [
       "As you breathe out, externally rotate your forearm so that the dumbbell is lifted up in a semicircle motion as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is perpendicular to the floor and the torso pointing towards the ceiling. At this point you will hold the contraction for a second.",
       "As you breathe in, slowly go back to the starting position.",
       "Repeat for the recommended amount of repetitions and then switch to the other arm."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Standing Bradford Press",
@@ -2017,6 +3113,12 @@ const moves = [
       "Lift the bar back over your head by extending the elbows",
       "Lower the bar down to the starting position.",
       "Alternate in this manner until you complete the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -2028,6 +3130,12 @@ const moves = [
       "While keeping the arms straight, lift the bar by protracting your shoulder blades, raising the shoulders from the bench as you breathe out.",
       "Bring back the bar to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "chest"
     ]
   ],
   [
@@ -2038,6 +3146,12 @@ const moves = [
       "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces inward. This will be your starting position.",
       "Look at the kettlebell and press it up and out until it is locked out overhead.",
       "Lower the kettlebell back to your shoulder under control and repeat. Make sure to contract your lat, butt, and stomach forcefully for added stability and strength."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -2050,7 +3164,11 @@ const moves = [
       "Begin by flexing the elbow, lowering yourself towards the bar.",
       "Pause, and then reverse the motion by extending the elbows.",
       "Progress from bodyweight by adding chains over your shoulders."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Hug Knees To Chest",
@@ -2060,6 +3178,12 @@ const moves = [
       "Lie down on your back and pull both knees up to your chest.",
       "Hold your arms under the knees, not over (that would put to much pressure on your knee joints).",
       "Slowly pull the knees toward your shoulders. This also stretches your buttocks muscles."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "glutes"
     ]
   ],
   [
@@ -2073,7 +3197,11 @@ const moves = [
       "Raise the dumbbells by contracting the biceps until your arms are fully flexed. Exhale as you perform this portion of the movement and ensure that only the forearms move. The upper arms should remain stationary at all times.",
       "Lower the dumbbells until your arms are fully extended.",
       "Repeat for the recommended amount of times."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Smith Machine Bent Over Row",
@@ -2086,6 +3214,14 @@ const moves = [
       "While keeping the torso stationary, lift the barbell as you breathe out, keeping the elbows close to the body and not doing any force with the forearm other than holding the weights. On the top contracted position, squeeze the back muscles and hold for a second.",
       "Slowly lower the weight again to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -2098,6 +3234,12 @@ const moves = [
       "With a slight bend on your elbows in order to prevent stress at the biceps tendon, extend your arms to the side (straight out at both sides) in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms and torso should remain stationary; the movement should only occur at the shoulder joint.",
       "Return your arms back to the starting position as you breathe out. Make sure to use the same arc of motion used to lower the weights.",
       "Hold for a second at the starting position and repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -2109,6 +3251,15 @@ const moves = [
       "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Turn your feet out at a forty-five degree angle from the arm with the locked out kettlebell.",
       "Bending at the hip to one side, sticking your butt out, slowly lean until you can retrieve the kettlebell from the floor. Keep your eyes on the kettlebell that you hold over your head at all times.",
       "Pause for a second after retrieving the kettlebell from the ground and reverse the motion back to the starting position."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "glutes",
+      "hamstrings",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2119,6 +3270,14 @@ const moves = [
       "Begin standing with your feet hip width apart in an athletic stance. Your head and chest should be up, knees and hips slightly bent. This will be your starting position.",
       "Leaning to your right, extend through your hips, knees, and ankles to jump into the air. Block with the arms to lead the movement, jumping as far to your right as you can.",
       "Land facing the same direction with your feet hip width apart, absorbing the impact through your lower body."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -2131,6 +3290,13 @@ const moves = [
       "Now start extending your left arm overhead as you rotate the wrist so that the palm of your hand faces forward as you go up. Your elbows should come out also as you lift the weight. Simultaneously, you will also be bending from your hip to your opposite side. Tip: If you perform the exercise correctly, is should look as if you are trying to reach for something overhead on the right hand side of your body, but with your left arm. Breathe out as you perform this movement.",
       "Once you reach the top position breathe in. Then, with the weight fully extended overhead and you bent over to your right hand side, begin the movement to the left side.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "abdominals",
+      "triceps"
     ]
   ],
   [
@@ -2143,7 +3309,11 @@ const moves = [
       "Keeping your arms straight and the torso stationary, lift the weights out to your sides until they are about shoulder level height while exhaling.",
       "Feel the contraction for a second and begin to lower the weights back down to the starting position while inhaling. Tip: Keep the palms facing down with the little finger slightly higher while lifting and lowering the weights as it will concentrate the stress on your shoulders mainly.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Lying Close-Grip Barbell Triceps Extension Behind The Head",
@@ -2155,7 +3325,11 @@ const moves = [
       "As you inhale, lower the bar by bending at the elbows and while keeping the upper arm stationary. Keep lowering the bar until your forearms are perpendicular to the floor.",
       "As you exhale bring the bar back up to the starting position by pushing the bar up in a semi-circular motion until the lower arms are also parallel to the floor. Contract the triceps hard at the top of the movement for a second. Tip: Again, only the forearms should move. The upper arms should remain stationary at all times.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "T-Bar Row with Handle",
@@ -2167,6 +3341,13 @@ const moves = [
       "Assume a wide stance with your hips back and your chest up. Your arms should be extended. This will be your starting position.",
       "Pull the weight to your upper abdomen by retracting the shoulder blades and flexing the elbows. Do not jerk the weight or cheat during the movement.",
       "After a brief pause, return to the starting position."
+    ],
+    [
+      "middle back"
+    ],
+    [
+      "biceps",
+      "lats"
     ]
   ],
   [
@@ -2178,7 +3359,11 @@ const moves = [
       "Perform the movement by flexing the elbow, pulling your lower arm towards your upper arm.",
       "Pause at the top of the movement, and then slowly return the weight to the starting position.",
       "Avoid returning the weight all the way to the stops until the set is complete to keep tension on the muscles being worked."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Alternate Incline Dumbbell Curl",
@@ -2190,6 +3375,12 @@ const moves = [
       "Slowly begin to bring the dumbbell back to starting position as your breathe in.",
       "Repeat the movement with the left hand. This equals one repetition.",
       "Continue alternating in this manner for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -2203,7 +3394,11 @@ const moves = [
       "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
       "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Palms-Up Dumbbell Wrist Curl Over A Bench",
@@ -2217,7 +3412,11 @@ const moves = [
       "Slowly lower your wrists back down to the starting position while inhaling. Make sure to inhale during this part of the exercise.",
       "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Smith Machine Incline Bench Press",
@@ -2229,6 +3428,13 @@ const moves = [
       "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the bar back in the rack."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2241,6 +3447,13 @@ const moves = [
       "Begin the movement by flexing the elbow, raising the upper arm with the elbow pointed out. Continue until your upper arm is parallel to the floor.",
       "After a brief pause, return the weight to the starting position.",
       "Repeat for the desired number of repetitions before engaging the hooks to rack the weight."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "biceps",
+      "traps"
     ]
   ],
   [
@@ -2252,6 +3465,13 @@ const moves = [
       "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
       "Using your triceps to bring your torso up again, lift yourself back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -2263,7 +3483,11 @@ const moves = [
       "Maintaining good posture, fully extend one leg, pausing at the top of the motion.",
       "Return to the starting position without letting the weight stop, keeping tension on the muscle.",
       "Repeat for the desired number of repetitions."
-    ]
+    ],
+    [
+      "quadriceps"
+    ],
+    []
   ],
   [
     "Seated Bent-Over Rear Delt Raise",
@@ -2276,7 +3500,11 @@ const moves = [
       "Keeping your torso forward and stationary, and the arms slightly bent at the elbows, lift the dumbbells straight to the side until both arms are parallel to the floor. Exhale as you lift the weights. (Note: avoid swinging the torso or bringing the arms back as opposed to the side.)",
       "After a one second contraction at the top, slowly lower the dumbbells back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "EZ-Bar Skullcrusher",
@@ -2287,6 +3515,12 @@ const moves = [
       "Keeping the upper arms stationary, lower the bar by allowing the elbows to flex. Inhale as you perform this portion of the movement. Pause once the bar is directly above the forehead.",
       "Lift the bar back to the starting position by extending the elbow and exhaling.",
       "Repeat."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -2299,7 +3533,11 @@ const moves = [
       "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
       "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Shoulder Stretch",
@@ -2307,7 +3545,11 @@ const moves = [
     "body only",
     [
       "Reach your left arm across your body and hold it straight."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Lying One-Arm Lateral Raise",
@@ -2319,7 +3561,11 @@ const moves = [
       "Now raise the arm with the dumbbell to the side until your elbow is at shoulder height and your arm is roughly parallel to the floor as you exhale. Tip: Maintain your arm perpendicular to the torso while keeping your arm extended throughout the movement. Also, keep the contraction at the top for a second.",
       "Slowly lower the dumbbell to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Bent-Arm Dumbbell Pullover",
@@ -2332,6 +3578,14 @@ const moves = [
       "While keeping your arms locked in the bent arm position, lower the weight slowly in an arc behind your head while breathing in until you feel a stretch on the chest.",
       "At that point, bring the dumbbell back to the starting position using the arc through which the weight was lowered and exhale as you perform this movement.",
       "Hold the weight on the initial position for a second and repeat the motion for the prescribed number of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "lats",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2344,6 +3598,12 @@ const moves = [
       "Slowly begin to bring the dumbbell back to the starting position as your breathe in. Tip: Remember to twist the palms back to the starting position (facing your thighs) as you come down.",
       "Repeat the movement with the left hand. This equals one repetition.",
       "Continue alternating in this manner for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -2354,7 +3614,11 @@ const moves = [
       "Begin by lying on your back on the ground. Your legs should be straight and your arms extended behind your head. This will be your starting position.",
       "To perform the movement, tuck the knees toward your chest, rotating your pelvis to lift your glutes from the floor. As you do so, flex the spine, bringing your arms back over your head to perform a simultaneous crunch motion.",
       "After a brief pause, return to the starting position."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Single-Arm Push-Up",
@@ -2365,6 +3629,13 @@ const moves = [
       "Maintain good posture, and place your free hand behind your back. This will be your starting position.",
       "Lower yourself by allowing the elbow to flex until you touch the ground.",
       "Descend slowly, and reverse direction be extending the arm to return to the starting position."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2376,7 +3647,11 @@ const moves = [
       "Place your right hand on your right hip to support the spine.",
       "Raise your left arm in a vertical line and place your left hand behind your head. Keep it there as you incline your torso to the right.",
       "Keep your weight evenly distributed between both legs (don't lean into your left hip). Switch sides."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Wide-Grip Decline Barbell Pullover",
@@ -2389,6 +3664,13 @@ const moves = [
       "Now bring the barbell up while exhaling until you are back at the starting position. Remember to keep full control of the barbell at all times.",
       "Repeat the movement for the prescribed amount of repetitions of your training program.",
       "When finished with your set, slowly lower the barbell back down until it is level with your head and release it."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2400,7 +3682,11 @@ const moves = [
       "Touch the soles of your feet together with your feet six to eight inches in front of your hips.",
       "Place one hand on the floor beside you and your other hand behind your head.",
       "Lift your elbow to the ceiling as you incline your torso to the other side. Hold for 10 to 20 seconds, then switch sides."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Spell Caster",
@@ -2411,6 +3697,13 @@ const moves = [
       "Begin the movement by pulling both of the dumbbells to one side next to your hip, rotating your torso.",
       "Keeping your arms straight and the dumbbells parallel to the ground, rotate your torso to swing the weights to your opposite side.",
       "Continue alternating, rotating from one side to the other until the set is complete."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "glutes",
+      "shoulders"
     ]
   ],
   [
@@ -2421,7 +3714,11 @@ const moves = [
       "Begin by lying on your back on the ground. Your legs should be straight and your arms at your side. This will be your starting position.",
       "To perform the movement, tuck the knees toward your chest by flexing the hips and knees. Following this, extend your legs directly above you so that they are perpendicular to the ground. Rotate and elevate your pelvis to raise your glutes from the floor.",
       "After a brief pause, return to the starting position."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Hamstring-SMR",
@@ -2431,7 +3728,11 @@ const moves = [
       "In a seated position, extend your legs over a foam roll so that it is position on the back of the upper legs. Place your hands to the side or behind you to help support your weight. This will be your starting position.",
       "Using your hands, lift your hips off of the floor and shift your weight on the foam roll to one leg. Relax the hamstrings of the leg you are stretching.",
       "Roll over the foam from below the hip to above the back of the knee, pausing at points of tension for 10-30 seconds. Repeat for the other leg."
-    ]
+    ],
+    [
+      "hamstrings"
+    ],
+    []
   ],
   [
     "Overhead Stretch",
@@ -2440,6 +3741,15 @@ const moves = [
     [
       "Standing straight up, lace your fingers together and open your palms to the ceiling. Keep your shoulders down as you extend your arms up.",
       "To create a full torso stretch, pull your tailbone down and stabilize your torso as you do this. Stretch the muscles on both the front and the back of the torso."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "chest",
+      "forearms",
+      "lats",
+      "triceps"
     ]
   ],
   [
@@ -2452,7 +3762,11 @@ const moves = [
       "Now raise the arms to the side until your elbows are at shoulder height and your arms are roughly parallel to the floor as you exhale. Tip: Maintain your arms perpendicular to the torso while keeping them extended throughout the movement. Also, keep the contraction at the top for a second.",
       "Slowly lower the dumbbells to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions and then switch to the other arm."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Leverage Decline Chest Press",
@@ -2462,6 +3776,13 @@ const moves = [
       "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
       "Press the handles forward by extending through the elbow.",
       "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2475,6 +3796,12 @@ const moves = [
       "As you breathe in, start to slowly lower the arms to the side while keeping the arms extended and while rotating the wrists until the palms of the hand are facing each other. Tip: At the end of the movement the arms will be by your side with the palms facing the ceiling.",
       "As you exhale start to bring the dumbbells back up to the starting position by reversing the motion and rotating the hands so that the pinky fingers are next to each other again. Tip: Keep in mind that the movement will only happen at the shoulder joint and at the wrist. There is no motion that happens at the elbow joint.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -2486,6 +3813,14 @@ const moves = [
       "Slowly raise your torso up by bending at the waist and lower back. Remember to exhale during this movement.",
       "Hold the contraction on your lower back for a second and lower your torso back down to the starting position while inhaling.",
       "Repeat for the recommended amount of repetitions prescribed in your program."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "glutes",
+      "hamstrings",
+      "middle back"
     ]
   ],
   [
@@ -2496,7 +3831,11 @@ const moves = [
       "Hold a barbell with both hands and your palms facing down; hands spaced about shoulder width. This will be your starting position.",
       "Alternating between each of your hands, perform the movement by extending the wrist as though you were rolling up a newspaper. Continue alternating back and forth until failure.",
       "Reverse the motion by flexing the wrist, rolling the opposite direction. Continue the alternating motion until failure."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Standing Palm-In One-Arm Dumbbell Press",
@@ -2510,6 +3849,12 @@ const moves = [
       "Feel the contraction for a second and then lift the weight back up towards the starting position while exhaling. Remember to hold on to the incline bench and keep your feet positioned to keep balance during the exercise.",
       "Repeat for the recommended amount of repetitions.",
       "Switch arms and repeat the exercise."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -2521,7 +3866,11 @@ const moves = [
       "To begin, pull the band behind your head, holding it with a pronated grip and your elbows up. This will be your starting position.",
       "To perform the movement, extend through the elbow to to straighten your arms, ensuring that you keep your upper arm in place.",
       "Pause, and then return to the starting position."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Kettlebell Arnold Press",
@@ -2531,6 +3880,12 @@ const moves = [
       "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you raise the kettlebell towards your shoulder. The palm should be facing inward.",
       "Looking straight ahead, press the kettlebell out and overhead, rotating your wrist so that your palm faces forward at the top of the motion.",
       "Return the kettlebell to the starting position, with the palm facing in."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -2543,6 +3898,13 @@ const moves = [
       "Keeping the knees stationary, lower the barbell to over the top of your feet by bending at the hips while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Inhale as you perform this movement.",
       "Start bringing your torso up straight again by extending your hips until you are back at the starting position. Exhale as you perform this movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -2555,6 +3917,13 @@ const moves = [
       "Position your feet back from the bar with arms and body straight. This will be your starting position.",
       "Keeping your body straight, lower your chest to the bar by bending the arms.",
       "Return to the starting position by extending the elbows, pressing yourself back up."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -2566,7 +3935,11 @@ const moves = [
       "Raise one knee while keeping your trunk steady and avoiding a swing.",
       "Immediately reverse the motion, returning that leg to the starting position. Simultaneously raise the opposite knee as high as possible.",
       "Continue alternating between legs until the set is complete."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Barbell Step Ups",
@@ -2577,6 +3950,14 @@ const moves = [
       "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
       "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
       "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -2587,6 +3968,14 @@ const moves = [
       "Set the bar to the proper height in a power rack. Kneel behind the bar; it may be beneficial to put a mat down to pad your knees. Slide under the bar, racking it across the back of your shoulders. Your shoulder blades should be retracted and the bar tight across your back. Unrack the weight.",
       "With your head looking forward, sit back with your butt until you touch your calves.",
       "Reverse the motion, returning the torso to an upright position."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "abdominals",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -2597,6 +3986,12 @@ const moves = [
       "Start off by lying on your right side and bend your right knee in front of you to stabilize the torso.",
       "Rest your head on your right hand or shoulder. Lift your left leg upward and hold it by the back of the knee (easier) or the foot (harder).",
       "Pull your left knee in toward your left shoulder and simultaneously press your foot or knee down to the floor. To intensify this stretch, straighten your left leg. Switch sides."
+    ],
+    [
+      "adductors"
+    ],
+    [
+      "hamstrings"
     ]
   ],
   [
@@ -2609,7 +4004,11 @@ const moves = [
       "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
       "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
       "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Front Two-Dumbbell Raise",
@@ -2620,7 +4019,11 @@ const moves = [
       "While maintaining the torso stationary (no swinging), lift the dumbbells to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arms are slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
       "As you inhale, lower the dumbbells back down slowly to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Pallof Press",
@@ -2633,6 +4036,14 @@ const moves = [
       "Press the cable away from your chest, fully extending both arms. You core should be tight and engaged.",
       "Hold the repetition for several seconds before returning to the starting position.",
       "At the conclusion of the set, repeat facing the other direction."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "chest",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2646,7 +4057,11 @@ const moves = [
       "While keeping your feet and head stationary, move your waist from side to side so that your oblique muscles feel the contraction. Only move from side to side as far as your waist will allow you to go. Stretching or moving too far can cause an injury to occur. Tip: Use a slow and controlled motion.",
       "Remember to breathe out while twisting your body to the side and in when moving back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Incline Push-Up Reverse Grip",
@@ -2658,6 +4073,14 @@ const moves = [
       "Position your feet back from the bar with arms and body straight. This will be your starting position.",
       "Keeping your body straight, lower your chest to the bar by bending the arms.",
       "Return to the starting position by extending the elbows, pressing yourself back up."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2667,6 +4090,13 @@ const moves = [
     [
       "Place one kettlebell between your legs and take a wider than shoulder width stance. Bend over by pushing your butt out and keeping your back flat.",
       "Pick up a kettlebell and pass it to your other hand between your legs. The receiving hand should reach from behind the legs. Go back and forth for several repetitions."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "hamstrings",
+      "shoulders"
     ]
   ],
   [
@@ -2681,7 +4111,11 @@ const moves = [
       "The arms should be elevated until they are level with the head.",
       "Feel the contraction and slowly lower the weights back down to the starting position while inhaling.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Narrow Stance Hack Squats",
@@ -2695,6 +4129,14 @@ const moves = [
       "Begin to slowly lower the unit by bending the knees as you maintain a straight posture with the head up (back on the pad at all times). Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement.",
       "Begin to raise the unit as you exhale by pushing the floor with mainly with the heels of your feet as you straighten the legs again and go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -2707,7 +4149,11 @@ const moves = [
       "While holding the upper arm stationary, curl the weights and start twisting the wrists once the dumbbells pass your thighs so that the palms of your hands face forward at the end of the movement. Make sure that you contract the biceps as you breathe out and make sure that only the forearms move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps.",
       "Slowly begin to bring the dumbbells back to the starting position as your breathe in and as you rotate the wrists back to a neutral grip.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Natural Glute Ham Raise",
@@ -2718,6 +4164,14 @@ const moves = [
       "This will be your starting position. Lower yourself under control until your knees are almost completely straight.",
       "Remaining in control, raise yourself back up to the starting position.",
       "If you are unable to complete a rep, use a band, a partner, or push off of a box to aid in completing a repetition."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -2730,7 +4184,11 @@ const moves = [
       "While keeping your back completely straight and the upper body stationary, pull your knees in towards your chest as you exhale, allowing the ball to roll forward under your ankles. Squeeze your abs and hold that position for a second.",
       "Now slowly straighten your legs, rolling the ball back to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Janda Sit-Up",
@@ -2741,7 +4199,11 @@ const moves = [
       "As you strongly tighten your glutes and hamstrings, fill your lungs with air and in a slow (three to six second count) ascent, slowly exhale. Tip: It is important to tighten the glutes and hamstrings as this will cause the hip flexors to be inactivated in a process called reciprocal inhibition, which basically means that opposite muscles to the contracted ones will relax.",
       "As you inhale, slowly go back in a controlled manner to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Cable Rope Rear-Delt Rows",
@@ -2754,6 +4216,13 @@ const moves = [
       "Pull the cable attachment towards your upper chest, just below the neck, as you keep your elbows up and out to the sides. Continue this motion as you exhale until the elbows travel slightly behind the back. Tip: Keep your upper arms horizontal, perpendicular to the torso and parallel to the floor throughout the motion.",
       "Go back to the initial position where the arms are extended and the shoulders are stretched forward. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "biceps",
+      "middle back"
     ]
   ],
   [
@@ -2766,6 +4235,12 @@ const moves = [
       "Keep your upper arm against your inner thigh and curl the dumbbell toward your shoulder without swinging your torso. Pause briefly at the top.",
       "Lower the dumbbell with control to the starting position.",
       "Repeat for the recommended amount of repetitions. Then repeat the movement with the left arm."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -2776,6 +4251,15 @@ const moves = [
       "Place a kettlebell between your feet. As you bend down to grab the kettlebell, push your butt back and keep your eyes looking forward.",
       "Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
       "Return the weight to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "glutes",
+      "lower back",
+      "shoulders",
+      "traps"
     ]
   ],
   [
@@ -2787,7 +4271,11 @@ const moves = [
       "As you breathe in, slowly lower the dumbbells until your upper arm is extended and the biceps is fully stretched.",
       "As you exhale, use the biceps to curl the weights up until your biceps is fully contracted and the dumbbells are at shoulder height.",
       "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
@@ -2800,7 +4288,11 @@ const moves = [
       "Keeping the upper arms stationary, use the triceps to lift the weight as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
       "After a second contraction at the top, slowly lower the dumbbells back to the starting position as you inhale.",
       "Repeat the movement for the prescribed amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Leg-Up Hamstring Stretch",
@@ -2810,7 +4302,11 @@ const moves = [
       "Lie flat on your back, bend one knee, and put that foot flat on the floor to stabilize your spine.",
       "Extend the other leg in the air. If you're tight, you wont be able to straighten it. That's okay. Extend the knee so that the sole of the lifted foot faces the ceiling (or as close as you can get it).",
       "Slowly straighten the legs as much as possible and then pull the leg toward your nose. Switch sides."
-    ]
+    ],
+    [
+      "hamstrings"
+    ],
+    []
   ],
   [
     "One Arm Dumbbell Preacher Curl",
@@ -2822,7 +4318,11 @@ const moves = [
       "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the dumbbell is at shoulder height. Again, remember that to ensure full contraction you need to bring that small finger higher than the thumb.",
       "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions.",
       "Switch arms and repeat the movement."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Barbell Guillotine Bench Press",
@@ -2834,6 +4334,13 @@ const moves = [
       "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the bar back in the rack."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -2847,6 +4354,13 @@ const moves = [
       "While keeping your arms straight, bring them across your chest in a semicircular motion to the front as you exhale and flex your pecs. Hold the contraction for a second.",
       "Slowly return to the starting position as you inhale.",
       "Perform for the recommended amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "biceps",
+      "shoulders"
     ]
   ],
   [
@@ -2860,6 +4374,12 @@ const moves = [
       "With a slight bend of your elbows (in order to prevent stress at the biceps tendon), lower your arms out at both sides in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms should remain stationary. The movement should only occur at the shoulder joint.",
       "Return your arms back to the starting position as you squeeze your chest muscles and exhale. Hold the contracted position for a second. Tip: Make sure to use the same arc of motion used to lower the weights.",
       "Repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -2874,7 +4394,11 @@ const moves = [
       "After your knee touches your elbow, lower your body until you have reached the starting position.",
       "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (upward) part of the exercise.",
       "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Cable Seated Lateral Raise",
@@ -2888,6 +4412,13 @@ const moves = [
       "While keeping the arms stationary, raise the upper arms to the sides until they are parallel to the floor and at shoulder height. Exhale during the execution of this movement and hold the contraction for a second.",
       "Slowly lower your arms to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions. Tip: Maintain upper arms perpendicular to torso and a fixed elbow position (10 degree to 30 degree angle) throughout exercise."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "middle back",
+      "traps"
     ]
   ],
   [
@@ -2899,7 +4430,11 @@ const moves = [
       "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
       "Slowly begin to bring the curl bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Overhead Cable Curl",
@@ -2912,7 +4447,11 @@ const moves = [
       "While exhaling, slowly squeeze the biceps on each side until your forearms and biceps touch.",
       "While inhaling, move your forearms back to the starting position. Note: Your entire body is stationary during this exercise except for the forearms.",
       "Repeat for the recommended amount of repetitions prescribed in your program."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Kneeling Cable Triceps Extension",
@@ -2926,7 +4465,11 @@ const moves = [
       "While keeping your upper arms close to your head at all times with the elbows in, press the bar out in a semicircular motion until the elbows are locked and your arms are parallel to the floor. Contract the triceps hard and keep this position for a second. Exhale as you perform this movement.",
       "Slowly return to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Underhand Cable Pulldowns",
@@ -2939,6 +4482,14 @@ const moves = [
       "As you breathe out, pull the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the fully contracted position and keep the elbows close to your body. The upper torso should remain stationary as your bring the bar to you and only the arms should move. The forearms should do no other work other than hold the bar.",
       "After a second on the contracted position, while breathing in, slowly bring the bar back to the starting position when your arms are fully extended and the lats are fully stretched.",
       "Repeat this motion for the prescribed amount of repetitions."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back",
+      "shoulders"
     ]
   ],
   [
@@ -2952,7 +4503,11 @@ const moves = [
       "Raise your toes up as high as possible as you exhale and you contract your calf muscle. Hold the contraction for a second.",
       "Slowly return to the starting position, stretching as far down as possible.",
       "Repeat for your prescribed number of repetitions and then repeat with the right leg."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Smith Machine Upright Row",
@@ -2964,6 +4519,14 @@ const moves = [
       "Use your side shoulders to lift the bar as you exhale. The bar should be close to the body as you move it up. Continue to lift it until it nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the bar, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
       "Lower the bar back down slowly to the starting position. Inhale as you perform this portion of the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "biceps",
+      "middle back",
+      "shoulders"
     ]
   ],
   [
@@ -2976,6 +4539,13 @@ const moves = [
       "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your triceps muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, lock the bar back in the rack."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -2993,7 +4563,11 @@ const moves = [
       "Repeat the same series of movements to failure.",
       "Once you reach failure, keep your abs tight and raise your torso into plank position so your back is elevated off the Bosu Ball.",
       "Lower your arms down to your side; keep them straight. Start doing alternating side bends; reach for your heels! This finishing movement will focus on your obliques."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Ball Leg Curl",
@@ -3005,6 +4579,13 @@ const moves = [
       "Raise your hips off of the ground, keeping your weight on the shoulder blades and your feet.",
       "Flex the knees, pulling the ball as close to you as you can, contracting the hamstrings.",
       "After a brief pause, return to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes"
     ]
   ],
   [
@@ -3017,6 +4598,12 @@ const moves = [
       "Slowly begin to lower the barbell until it is level with your chin while inhaling.",
       "Then lift the barbell back to the starting position using your shoulders while exhaling.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -3027,6 +4614,16 @@ const moves = [
       "Start in a relaxed position with one leg slightly forward. This will be your starting position.",
       "Skip by executing a step-hop pattern of right-right-step to left-left-step, and so on, alternating back and forth.",
       "Perform fast skips by maintaining close contact with the ground and reduce air time, moving as quickly as possible."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abductors",
+      "adductors",
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3038,6 +4635,12 @@ const moves = [
       "Continue to maintain a neutral grip throughout the entire exercise. Slowly lift the dumbbells up until your arms are fully extended.",
       "While inhaling lower the weights down until your arm is at a 90 degree angle again.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -3049,6 +4652,13 @@ const moves = [
       "Place your right hand onto the line, and thing bring your nose close to your left knee.",
       "Squat down as you lean forward, your head being lower than your hips and your weight loaded onto the left leg. This will be your starting position.",
       "Take your left hand up so that it is parallel to the ground, pointing behind you, and explode out when ready."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "quadriceps"
     ]
   ],
   [
@@ -3058,7 +4668,11 @@ const moves = [
     [
       "While lying on the floor, place a foam roll under your back and to one side, just behind your arm pit. This will be your starting position.",
       "Keep the arm of the side being stretched behind and to the side of you as you shift your weight onto your lats, keeping your upper body off of the ground. Hold for 10-30 seconds, and switch sides."
-    ]
+    ],
+    [
+      "lats"
+    ],
+    []
   ],
   [
     "Tricep Side Stretch",
@@ -3066,6 +4680,12 @@ const moves = [
     "body only",
     [
       "Bring right arm across your body and over your left shoulder, holding your elbow with your left hand, until you feel a stretch in your tricep. Then repeat for your other arm."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -3077,6 +4697,14 @@ const moves = [
       "Put your left hand under your left hipbone to pad your hip and pubic bone.",
       "Bend your right knee so you can hold the foot in your right hand.",
       "Lift the foot in the air and simultaneously lift your shoulders off the floor. This also stretches the right hip flexor and the chest and shoulders. Switch sides. If it doesn't bother your back, you can try it with both arms and legs at the same time."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abdominals",
+      "biceps",
+      "chest"
     ]
   ],
   [
@@ -3090,6 +4718,13 @@ const moves = [
       "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
       "Repeat for the recommended amount of repetitions.",
       "Switch arms and repeat the exercise."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -3103,7 +4738,11 @@ const moves = [
       "Keeping the knee straight, raise your right legs out to the side as far as you can.",
       "Return to the starting position and repeat for the desired rep count.",
       "Switch sides."
-    ]
+    ],
+    [
+      "adductors"
+    ],
+    []
   ],
   [
     "Standing Concentration Curl",
@@ -3114,6 +4753,12 @@ const moves = [
       "Flex the elbow to curl the weight, keeping the upper arm stationary. At the top of the repetition, flex the biceps and pause.",
       "Lower the dumbbell back to the starting position.",
       "Repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -3123,7 +4768,11 @@ const moves = [
     [
       "Lay on your side, supporting your weight on your forearm and on a foam roller placed on the outside of your lower leg. Your upper leg can either be on top of your lower leg, or you can cross it in front of you. This will be your starting position.",
       "Raise your hips off of the ground and begin to roll from below the knee to above the ankle on the side of your leg, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Romanian Deadlift",
@@ -3135,6 +4784,14 @@ const moves = [
       "Keeping your back and arms completely straight at all times, use your hips to lift the bar as you exhale. Tip: The movement should not be fast but steady and under control.",
       "Once you are standing completely straight up, lower the bar by pushing the hips back, only slightly bending the knees, unlike when squatting. Tip: Take a deep breath at the start of the movement and keep your chest up. Hold your breath as you lower and exhale as you complete the movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -3148,6 +4805,14 @@ const moves = [
       "As you breathe out, bring the bar down until it touches the back of your neck by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
       "After a second on the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
       "Repeat this motion for the prescribed amount of repetitions."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back",
+      "shoulders"
     ]
   ],
   [
@@ -3158,6 +4823,14 @@ const moves = [
       "Begin in an athletic stance with the knees bent, hips back, and back flat. Hold the medicine ball near your legs. This will be your starting position.",
       "While taking your first step draw the medicine ball into your chest.",
       "As you take the second step, explosively push the ball forward, immediately sprinting for 10 yards after the release. If you are really fast, you can catch your own pass!"
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3171,7 +4844,11 @@ const moves = [
       "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions.",
       "Switch arms while performing this exercise."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Good Morning off Pins",
@@ -3180,6 +4857,14 @@ const moves = [
     [
       "Begin with a bar on a rack at about the same height as your stomach. Bend over underneath the bar and rack the bar across the rear of your shoulders as you would a power squat, not on top of your shoulders. At the proper height, you should be near parallel to the floor when bent over. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Keep your back arched and your cervical spine in proper alignment.",
       "Begin the motion by extending through the hips with your glutes and hamstrings, and you are standing with the weight. Slowly lower the weight back to the pins returning to the starting position."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "abdominals",
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -3191,6 +4876,13 @@ const moves = [
       "Now, inhale and slowly lower yourself downward. Your torso should remain upright and your elbows should stay close to your body. This helps to better focus on tricep involvement. Lower yourself until there is a 90 degree angle formed between the upper arm and forearm.",
       "Then, exhale and push your torso back up using your triceps to bring your body back to the starting position.",
       "Repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -3201,6 +4893,16 @@ const moves = [
       "Stand with your feet shoulder width apart. This will be your starting position.",
       "Perform a rear lunge by stepping back with one foot and flexing the hips and front knee. As you do so, rotate your torso across the front leg.",
       "After a brief pause, return to the starting position and repeat on the other side, continuing in an alternating fashion."
+    ],
+    [
+      "lower back"
+    ],
+    [
+      "abdominals",
+      "abductors",
+      "glutes",
+      "hamstrings",
+      "quadriceps"
     ]
   ],
   [
@@ -3211,6 +4913,18 @@ const moves = [
       "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
       "Clean one kettlebell to your shoulder and hold on to the other kettlebell.",
       "With a fluid motion, lower the top kettlebell while driving the bottom kettlebell up."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "biceps",
+      "calves",
+      "forearms",
+      "glutes",
+      "lower back",
+      "quadriceps",
+      "traps"
     ]
   ],
   [
@@ -3222,6 +4936,12 @@ const moves = [
       "Stand directly in between the uprights. Grasp the cables and hold them at shoulder height, palms facing forward. This will be your starting position.",
       "Keeping your head and chest up, extend through the elbow to press the handles directly over head.",
       "After pausing at the top, return to the starting position and repeat."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -3234,7 +4954,11 @@ const moves = [
       "Lean forward and place your forearms on top of your upper thighs with your palms down. Tip: Make sure that the back of the wrists lay on top of your knees. This will be your starting position.",
       "Lower the bar as far as possible while inhaling and keeping a tight grip.",
       "Now curl bar up as high as possible while flexing the forearms and exhaling. Hold the contraction at the top for a second and Tip: Only the wrist should move."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Smith Machine Behind the Back Shrug",
@@ -3246,6 +4970,12 @@ const moves = [
       "Initiate the movement by shrugging your shoulders straight up. Do not flex the arms or wrist during the movement.",
       "After a brief pause return the weight to the starting position.",
       "Repeat for the desired number of repetitions before engaging the hooks to rack the weight."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -3258,6 +4988,13 @@ const moves = [
       "As you exhale, pull yourself up while crunching your knees up at the same time until your knees are at chest level. You will stop going up as soon as your nose is at the same level as the bar. Tip: When you get to this point you should also be finishing the crunch at the same time.",
       "Slowly start to inhale as you return to the starting position.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "abdominals"
+    ],
+    [
+      "biceps",
+      "lats"
     ]
   ],
   [
@@ -3269,6 +5006,16 @@ const moves = [
       "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wide for more emphasis on the back, glutes, adductors, and hamstrings. Keep your head facing forward.",
       "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips as much as possible. Ideally, your shins should be perpendicular to the ground. Lower bar position necessitates a greater torso lean to keep the bar over the heels. Continue until you break parallel, which is defined as the crease of the hip being in line with the top of the knee.",
       "Keeping the weight on your heels and pushing your feet and knees out, drive upward as you lead the movement with your head. Continue upward, maintaining tightness head to toe, until you have returned to the starting position."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "adductors",
+      "calves",
+      "glutes",
+      "hamstrings",
+      "lower back"
     ]
   ],
   [
@@ -3279,6 +5026,13 @@ const moves = [
       "Load an appropriate weight onto the pins and adjust the seat height so that the handles are at chest level. Grasp the handles with either a neutral or pronated grip. This will be your starting position.",
       "Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.",
       "Pause at the bottom of the motion, and then slowly return the handles to the starting position. For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked."
+    ],
+    [
+      "lats"
+    ],
+    [
+      "biceps",
+      "middle back"
     ]
   ],
   [
@@ -3290,7 +5044,11 @@ const moves = [
       "Grab the left pulley with your right hand and the right pulley with your left hand, crossing them in front of you. This will be your starting position.",
       "Initiate the movement by moving your arms back and outward, keeping your arms straight as you execute the movement.",
       "Pause at the end of the motion before returning the handles to the start position."
-    ]
+    ],
+    [
+      "shoulders"
+    ],
+    []
   ],
   [
     "Recumbent Bike",
@@ -3300,6 +5058,14 @@ const moves = [
       "To begin, seat yourself on the bike and adjust the seat to your height.",
       "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
       "Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3314,6 +5080,14 @@ const moves = [
       "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot mainly as you straighten your leg again and go back to the starting position.",
       "Repeat for the recommended amount of repetitions.",
       "Switch legs and repeat the movement."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3325,6 +5099,14 @@ const moves = [
       "To begin, allow the elbows to flex, lowering your chest to the floor as you inhale.",
       "Using your pectoral muscles, press your upper body back up to the starting position by extending the elbows. Exhale as you perform this step.",
       "After pausing at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "abdominals",
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3336,6 +5118,16 @@ const moves = [
       "Begin the first pull by pushing against the floor through the whole foot and extending your knees. Keep the bar close and maintain roughly the same back angle until it passes the knees.",
       "Next comes the second pull, the main source of acceleration for the pull. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward.",
       "Finish the leg and hip drive with your body extending approximately vertically rather than leaning back. Keep the bar close; a slight elbow bend near the top can help maintain that path."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes",
+      "lower back",
+      "quadriceps",
+      "traps"
     ]
   ],
   [
@@ -3349,7 +5141,11 @@ const moves = [
       "Using your biceps, pull your arms up as you exhale until your biceps touch your forearms. Tip: Remember to keep the elbows in and your upper arms stationary.",
       "After a 1 second contraction where you squeeze your biceps, slowly start to bring the weight back to the original position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Close-Grip EZ-Bar Curl with Band",
@@ -3361,6 +5157,12 @@ const moves = [
       "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -3374,7 +5176,11 @@ const moves = [
       "Raise your upper body slowly from the starting position while turning your torso to the left. Continue crunching up as you exhale until your right elbow touches your left knee. Hold this contracted position for a second. Tip: Focus on keeping your abs tight and keeping the movement slow and controlled.",
       "Lower your body back down slowly to the starting position as you inhale.",
       "After completing one set on the right for the recommended amount of repetitions, switch to your left side. Tip: Focus on really twisting your torso and feeling the contraction when you are in the up position."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Leg Lift",
@@ -3386,6 +5192,12 @@ const moves = [
       "Slowly bring the raised leg back to the floor as you breathe in.",
       "Repeat for the recommended amount of repetitions.",
       "Repeat the movement with the opposite leg."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings"
     ]
   ],
   [
@@ -3398,6 +5210,14 @@ const moves = [
       "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
       "As you jump, bring your feet together, and move them back to their initial positions as you land.",
       "Absorb the impact by reverting back to the starting position."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3408,7 +5228,11 @@ const moves = [
       "Place a band around both ankles and another around both knees. There should be enough tension that they are tight when your feet are shoulder width apart.",
       "To begin, take short steps forward alternating your left and right foot.",
       "After several steps, do just the opposite and walk backward to where you started."
-    ]
+    ],
+    [
+      "abductors"
+    ],
+    []
   ],
   [
     "Adductor",
@@ -3418,7 +5242,11 @@ const moves = [
       "Lie face down with one leg on a foam roll.",
       "Rotate the leg so that the foam roll contacts against your inner thigh. Shift as much weight onto the foam roll as can be tolerated.",
       "While trying to relax the muscles if the inner thigh, roll over the foam between your hip and knee, holding points of tension for 10-30 seconds. Repeat with the other leg."
-    ]
+    ],
+    [
+      "adductors"
+    ],
+    []
   ],
   [
     "Reverse Cable Curl",
@@ -3429,6 +5257,12 @@ const moves = [
       "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -3440,6 +5274,13 @@ const moves = [
       "Position the upper arm at a 90 degree angle with the shoulder blades together. This will be your starting position.",
       "Keeping the rest of the body stationary, extend through the elbows to press the handles forward, drawing them together in front of you.",
       "Pause at the top of the motion, and return to the starting position."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3452,6 +5293,14 @@ const moves = [
       "Rebound out of this position, extending through the hips, knees, and ankles to jump as high as possible. Swing your arms forward and up.",
       "Jump over the bench, landing with the knees bent, absorbing the impact through the legs.",
       "Turn around and face the opposite direction, then jump back over the bench."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3462,6 +5311,13 @@ const moves = [
       "Stand facing a box or bench of an appropriate height with your feet together. This will be your starting position.",
       "Begin the movement by stepping up, putting your left foot on the top of the bench. Extend through the hip and knee of your front leg to stand up on the box. As you stand on the box with your left leg, flex your right knee and hip, bringing your knee as high as you can.",
       "Reverse this motion to step down off the box, and then repeat the sequence on the opposite leg."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "hamstrings",
+      "quadriceps"
     ]
   ],
   [
@@ -3475,7 +5331,11 @@ const moves = [
       "While keeping your lower back pressed against the floor, slowly lift your torso. Remember to exhale while perform this part of the exercise.",
       "Slowly begin to lower your torso back down to the starting position while inhaling.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Cable Incline Triceps Extension",
@@ -3487,7 +5347,11 @@ const moves = [
       "Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.",
       "Slowly go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Single Dumbbell Raise",
@@ -3497,6 +5361,13 @@ const moves = [
       "With a wide stance, hold a dumbbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
       "Raise the weight until it is above shoulder level, keeping your arms extended. Your torso and hips should remain stationary throughout the movement.",
       "Return to the starting position and repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "forearms",
+      "traps"
     ]
   ],
   [
@@ -3509,6 +5380,17 @@ const moves = [
       "In an athletic stance, squat by flexing your hips and setting your hips back, keeping your arms flexed.",
       "Reverse the motion by powerfully extending through the hips, knees, and ankles, while also extending the elbows to straighten the arms. This movement should be done explosively, coming out of the squat to full extension as powerfully as possible.",
       "Return to the starting position."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "abdominals",
+      "calves",
+      "chest",
+      "hamstrings",
+      "quadriceps",
+      "triceps"
     ]
   ],
   [
@@ -3522,7 +5404,11 @@ const moves = [
       "While keeping your upper arms stationary and the elbows close to your body, curl the bar up slowly toward your chest as you breathe out and you squeeze the biceps.",
       "After a second squeeze at the top of the movement, slowly return to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Standing Leg Curl",
@@ -3534,7 +5420,11 @@ const moves = [
       "As you exhale, curl your right leg up as far as possible without lifting the upper leg from the pad. Once you hit the fully contracted position, hold it for a second.",
       "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions.",
       "Perform the same exercise now for the left leg."
-    ]
+    ],
+    [
+      "hamstrings"
+    ],
+    []
   ],
   [
     "One-Arm Kettlebell Swings",
@@ -3544,6 +5434,15 @@ const moves = [
       "Stand with feet about shoulder-width apart and place a kettlebell on the floor slightly ahead of you. Hinge at the hips, keep your back neutral, and grasp the handle with one hand.",
       "Hike the kettlebell back between your legs, then drive through your feet and extend your hips to send it forward. Keep the working arm long and let the bell rise to about chest height without lifting it with your shoulder.",
       "As the bell falls, hinge at the hips and guide it back between your legs. Repeat with control, then switch hands after the set."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes",
+      "lower back",
+      "shoulders"
     ]
   ],
   [
@@ -3556,6 +5455,12 @@ const moves = [
       "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "biceps"
+    ],
+    [
+      "forearms"
     ]
   ],
   [
@@ -3569,7 +5474,11 @@ const moves = [
       "Raise the balls of your feet as you breathe out by extending your toes as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position for a second before you start to go back down.",
       "Slowly go back down to the starting position as you breathe in by lowering the balls of your feet and toes.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "calves"
+    ],
+    []
   ],
   [
     "Squat with Plate Movers",
@@ -3584,6 +5493,16 @@ const moves = [
       "At the top of the movement, side step, bringing your feet together on the opposite side of the plate.",
       "Using your inside foot, push the weight plate, sliding it across the floor to where you were just standing.",
       "Place your inside foot on the weight plate, adopting a wide stance for the next repetition."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abductors",
+      "adductors",
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3597,6 +5516,12 @@ const moves = [
       "After a second pause, bring the bar back down to the starting position as you breathe in.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the bar back in the rack."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "chest"
     ]
   ],
   [
@@ -3609,6 +5534,12 @@ const moves = [
       "Lower the bar down to the collarbone slowly as you inhale.",
       "Lift the bar back up to the starting position as you exhale.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -3621,7 +5552,11 @@ const moves = [
       "While exhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the bench. At the end of this movement your knees will be touching your chest.",
       "Hold the contraction for a second and move your legs back to the starting position while inhaling.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Double Leg Butt Kick",
@@ -3632,6 +5567,16 @@ const moves = [
       "Quickly squat a short distance, flexing the hips and knees, and immediately extend to jump for maximum vertical height.",
       "As you go up, tuck your heels by flexing the knees, attempting to touch the buttocks.",
       "Finish the motion by landing with the knees only partially bent, using your legs to absorb the impact."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "abductors",
+      "adductors",
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3644,7 +5589,11 @@ const moves = [
       "Push the handles together slowly as you squeeze your chest in the middle. Breathe out during this part of the motion and hold the contraction for a second.",
       "Return back to the starting position slowly as you inhale until your chest muscles are fully stretched.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "chest"
+    ],
+    []
   ],
   [
     "Bench Press - Powerlifting",
@@ -3655,6 +5604,15 @@ const moves = [
       "However wide your grip, it should cover the ring on the bar. Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart.",
       "Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
       "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "forearms",
+      "lats",
+      "shoulders"
     ]
   ],
   [
@@ -3665,6 +5623,13 @@ const moves = [
       "Begin seated on the ground with a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise. Roll the bar so that it is directly above your hips, and lay down flat on the floor.",
       "Begin the movement by driving through with your heels, extending your hips vertically through the bar. Your weight should be supported by your upper back and the heels of your feet.",
       "Extend as far as possible, then reverse the motion to return to the starting position."
+    ],
+    [
+      "glutes"
+    ],
+    [
+      "calves",
+      "hamstrings"
     ]
   ],
   [
@@ -3677,6 +5642,12 @@ const moves = [
       "Keeping your upper arms close to your head and elbows in, perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
       "Go back to the starting position by using the triceps to raise the barbell. Breathe out as you perform this step.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -3686,6 +5657,14 @@ const moves = [
     [
       "Running or hiking on trails will get the blood pumping and heart beating almost immediately. Make sure you have good shoes. While you use the muscles in your calves and buttocks to pull yourself up a hill, the knees, joints and ankles absorb the bulk of the pounding coming back down. Take smaller steps as you walk downhill, keep your knees bent to reduce the impact and slow down to avoid falling.",
       "A 150 lb person can burn over 200 calories for 30 minutes walking uphill, compared to 175 on a flat surface. If running the trail, a 150 lb person can burn well over 500 calories in 30 minutes."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3700,7 +5679,11 @@ const moves = [
       "Slowly lower your wrists back down to the starting position while inhaling.",
       "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Knee Tuck Jump",
@@ -3710,6 +5693,16 @@ const moves = [
       "Begin in a comfortable standing position with your knees slightly bent. Hold your hands in front of you, palms down with your fingertips together at chest height. This will be your starting position.",
       "Rapidly dip down into a quarter squat and immediately explode upward. Drive the knees towards the chest, attempting to touch them to the palms of the hands.",
       "Jump as high as you can, raising your knees up, and then ensure a good land be re-extending your legs, absorbing impact through be allowing the knees to rebend."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "abductors",
+      "adductors",
+      "calves",
+      "glutes",
+      "quadriceps"
     ]
   ],
   [
@@ -3722,6 +5715,14 @@ const moves = [
       "Raise your right arm, elbow slightly bent, to the side until the arm is parallel to the floor and in line with your right ear. Breathe out as you perform this step.",
       "Slowly lower the weight back to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions and repeat the movement with the other arm."
+    ],
+    [
+      "shoulders"
+    ],
+    [
+      "lower back",
+      "middle back",
+      "traps"
     ]
   ],
   [
@@ -3733,7 +5734,11 @@ const moves = [
       "At the same time, begin to lift the legs up as you crunch your upper torso. Breathe out as you perform this movement. Tip: Be sure to use a slow and controlled motion. Concentrate on using your abs to move the weight while relaxing your legs and feet.",
       "After a second pause, slowly return to the starting position as you breathe in.",
       "Repeat the movement for the prescribed amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "Reverse Band Bench Press",
@@ -3744,6 +5749,16 @@ const moves = [
       "Lie on the bench, tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.",
       "Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
       "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "chest",
+      "forearms",
+      "lats",
+      "middle back",
+      "shoulders"
     ]
   ],
   [
@@ -3756,6 +5771,14 @@ const moves = [
       "As you lunge, pass the kettlebell under your front leg to your opposite hand.",
       "Pressing through the heel of your foot, return to the starting position.",
       "Repeat the movement for the recommended amount of repetitions, alternating legs."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "calves",
+      "glutes",
+      "quadriceps"
     ]
   ],
   [
@@ -3769,7 +5792,11 @@ const moves = [
       "As you breathe out, extend your lower arms until they are straight and vertical. The upper arms and elbows remain stationary throughout the movement. Only the forearms should move. Contract the triceps hard for a second.",
       "As you breathe in slowly return to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Body-Up",
@@ -3780,6 +5807,13 @@ const moves = [
       "Pressing your palms firmly into the ground, extend through the elbows to raise your body from the ground. Keep your torso rigid as you perform the movement.",
       "Slowly lower your forearms back to the ground by allowing the elbows to flex.",
       "Repeat."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "abdominals",
+      "forearms"
     ]
   ],
   [
@@ -3792,6 +5826,13 @@ const moves = [
       "Keeping the knees stationary, lower the barbell to over the top of your feet by bending at the waist while keeping your back straight. Keep moving forward as if you were going to pick something from the floor until you feel a stretch on the hamstrings. Exhale as you perform this movement",
       "Start bringing your torso up straight again as soon as you feel the hamstrings stretch by extending your hips and waist until you are back at the starting position. Inhale as you perform this movement.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "glutes",
+      "lower back"
     ]
   ],
   [
@@ -3802,7 +5843,11 @@ const moves = [
       "Secure a band to the base of a rack or the bench. Lay on the bench so that the band is lined up with your head.",
       "Take hold of the band, raising your elbows so that the upper arm is perpendicular to the floor. With the elbow flexed, the band should be above your head. This will be your starting position.",
       "Extend through the elbow to straighten your arm, keeping your upper arm in place. Pause at the top of the motion, and return to the starting position."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Machine Preacher Curls",
@@ -3814,7 +5859,11 @@ const moves = [
       "Now lift the handles as you exhale and you contract the biceps. At the top of the position make sure that you hold the contraction for a second. Tip: Only the forearms should move. The upper arms should remain stationary and on the pad at all times.",
       "Lower the handles slowly back to the starting position as you inhale.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Wide-Grip Standing Barbell Curl",
@@ -3826,7 +5875,11 @@ const moves = [
       "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
       "Slowly begin to bring the bar back to starting position as your breathe in.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Barbell Deadlift",
@@ -3838,6 +5891,19 @@ const moves = [
       "While holding the bar, start the lift by pushing with your legs while simultaneously getting your torso to the upright position as you breathe out. In the upright position, stick your chest out and contract the back by bringing the shoulder blades back. Think of how the soldiers in the military look when they are in standing in attention.",
       "Go back to the starting position by bending at the knees while simultaneously leaning the torso forward at the waist while keeping the back straight. When the weights on the bar touch the floor you are back at the starting position and ready to perform another repetition.",
       "Perform the amount of repetitions prescribed in the program."
+    ],
+    [
+      "glutes",
+      "hamstrings",
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "forearms",
+      "lats",
+      "lower back",
+      "middle back",
+      "traps"
     ]
   ],
   [
@@ -3850,7 +5916,11 @@ const moves = [
       "Slowly elevate the bar attachment up as you inhale so it is aligned with your chest. Only the forearms should move and the elbows/upper arms should be stationary by your side at all times.",
       "Then begin to lower the cable bar back down to the original staring position while exhaling and contracting the triceps hard.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Elbows Back",
@@ -3860,6 +5930,12 @@ const moves = [
       "Stand up straight.",
       "Place both hands on your lower back, fingers pointing downward and elbows out.",
       "Then gently pull your elbows back aiming to touch them together."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders"
     ]
   ],
   [
@@ -3873,6 +5949,16 @@ const moves = [
       "Upon full extension, rebend the hips and knees to lower your receiving position.",
       "Allow the arms to flex at this point, rotating the elbows around the bar to receive it on your shoulders.",
       "Extend through the hips and knees to come to a standing position with the bar racked on your shoulders to complete the movement."
+    ],
+    [
+      "hamstrings"
+    ],
+    [
+      "glutes",
+      "lower back",
+      "quadriceps",
+      "shoulders",
+      "traps"
     ]
   ],
   [
@@ -3885,6 +5971,14 @@ const moves = [
       "Move one foot forward about 12 inches in front of the bar. Extend the other leg out in front of you, holding it off the ground. Look forward at all times and maintain a neutral or slightly arched spine. This will be your starting position.",
       "Maintaining good posture, lower yourself by flexing the knee and hip, going down as far as flexibility allows.",
       "Pause briefly at the bottom and then return to the starting position by driving through the heel of your foot, extending the knee and hip."
+    ],
+    [
+      "quadriceps"
+    ],
+    [
+      "calves",
+      "glutes",
+      "hamstrings"
     ]
   ],
   [
@@ -3897,7 +5991,11 @@ const moves = [
       "As you inhale, lower the bar in a semi-circular motion by bending at the elbows and while keeping the upper arm stationary and elbows in. Keep lowering the bar until it lightly touches your chin.",
       "As you exhale bring the bar back up to the starting position by pushing the bar up in a semi-circular motion. Contract the triceps hard at the top of the movement for a second. Tip: Again, only the forearms should move. The upper arms should remain stationary at all times.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "triceps"
+    ],
+    []
   ],
   [
     "Butt-Ups",
@@ -3909,7 +6007,11 @@ const moves = [
       "Raise your glutes toward the ceiling, squeezing your abs tightly to close the distance between your ribcage and hips. The end result will be that you'll end up in a high bridge position. Exhale as you perform this portion of the movement.",
       "Lower back down slowly to your starting position as you breathe in. Tip: Don't let your back sag downwards.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "abdominals"
+    ],
+    []
   ],
   [
     "One-Arm Kettlebell Floor Press",
@@ -3919,6 +6021,12 @@ const moves = [
       "Lie on the floor holding a kettlebell with one hand, with your upper arm supported by the floor. The palm should be facing in.",
       "Press the kettlebell straight up toward the ceiling, rotating your wrist.",
       "Lower the kettlebell back to the starting position and repeat."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "triceps"
     ]
   ],
   [
@@ -3931,6 +6039,13 @@ const moves = [
       "Begin the movement by flexing your arms, lowering the bar to your chest.",
       "Pause briefly, and then extend your arms to push the weight back to the starting position.",
       "After completing the desired number of repetitions, rotate the bar to rack the weight."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3940,6 +6055,13 @@ const moves = [
     [
       "Lie on the floor and position a kettlebell for one arm to press. The kettlebell should be held by the handle. The leg on the same side that you are pressing should be bent, with the knee crossing over the midline of the body.",
       "Press the kettlebell by extending the elbow and adducting the arm, pressing it above your body. Return to the starting position."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3954,7 +6076,11 @@ const moves = [
       "Slowly begin to lift the barbell upwards and exhale. Hold the contracted position for a second as you squeeze the biceps.",
       "Slowly begin to bring the barbell back to the starting position as your breathe in. .",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "biceps"
+    ],
+    []
   ],
   [
     "Hammer Grip Incline DB Bench Press",
@@ -3968,6 +6094,13 @@ const moves = [
       "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
       "Repeat the movement for the prescribed amount of repetitions.",
       "When you are done, place the dumbbells back in your thighs and then on the floor. This is the safest manner to dispose of the dumbbells."
+    ],
+    [
+      "chest"
+    ],
+    [
+      "shoulders",
+      "triceps"
     ]
   ],
   [
@@ -3979,6 +6112,14 @@ const moves = [
       "Lower your body, allowing the elbows to flex while you inhale. Keep your body straight, not allowing your hips to rise or sag.",
       "Press yourself back up to the starting position by extending the elbows. Breathe out as you perform this step.",
       "After a pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    ],
+    [
+      "triceps"
+    ],
+    [
+      "abdominals",
+      "chest",
+      "shoulders"
     ]
   ],
   [
@@ -3992,7 +6133,11 @@ const moves = [
       "As you breathe out, externally rotate your forearm so that the dumbbell is lifted forward as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is parallel to the floor. At this point you will hold the contraction for a second.",
       "As you breathe in, slowly go back to the starting position.",
       "Repeat for the recommended amount of repetitions."
-    ]
+    ],
+    [
+      "forearms"
+    ],
+    []
   ],
   [
     "Barbell Shrug Behind The Back",
@@ -4003,6 +6148,13 @@ const moves = [
       "Raise your shoulders up as far as you can go as you breathe out and hold the contraction for a second. Tip: Refrain from trying to lift the barbell by using your biceps. The arms should remain stretched out at all times.",
       "Slowly return to the starting position as you breathe in.",
       "Repeat for the recommended amount of repetitions."
+    ],
+    [
+      "traps"
+    ],
+    [
+      "forearms",
+      "middle back"
     ]
   ]
 ];

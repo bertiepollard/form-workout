@@ -1,6 +1,7 @@
 // Side-view positions: head, shoulder, hip, knee, ankle, elbow and hand.
 function figure(id, phase) {
-  if (id === 0 || id === 1) return `<svg class="figure" role="img" aria-label="${moves[id][0]} position ${phase+1}" viewBox="0 0 768 512" style="background:white;overflow:hidden"><image href="anatomy.png" width="1536" height="1024" x="${-768*phase}" y="${-512*id}"/></svg>`;
+  if (id === 0 || id === 1)
+    return `<svg class="figure" role="img" aria-label="${moves[id][0]} position ${phase + 1}" viewBox="0 0 768 512" style="background:white;overflow:hidden"><image href="anatomy.png" width="1536" height="1024" x="${-768 * phase}" y="${-512 * id}"/></svg>`;
   const down = phase === 1;
   let pose,
     bench = "",

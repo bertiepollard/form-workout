@@ -512,3 +512,17 @@ html {
 .dark #kit[open] summary {
   background: #1d2621;
 }
+.muscleSummary {
+  margin-top: 16px;
+}
+.muscleSummary b {
+  display: block;
+  color: #18211c;
+  font-size: 14px;
+}
+.dark .muscleSummary b {
+  color: #f5f6f2;
+}
+.muscleSummary p + p {
+  margin-top: 9px;
+}
