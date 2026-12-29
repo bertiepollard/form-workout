@@ -19,3 +19,8 @@ For updates increment the cache version in sw.js and keep its file list current.
 Choose Light or Dark and an optional rest interval in the top-right preferences menu. Checking a set starts the timer. History charts the last ten sessions for each exercise and converts weights to your preferred unit. No sample history is added.
 
 For 694 image files use GitHub Desktop instead of browser upload. Create a new repository, copy all extracted contents into the repository folder, commit to main and publish the repository. Import it into Vercel with the Other preset.
+
+## Exercise library
+catalog.js contains a snapshot of 451 non-custom templates returned by Hevy exercise search. The connector does not expose a full count. Titles, tracking types, muscle groups and thumbnail links come from the search results. Linked thumbnails load from Hevy's image host and may be unavailable offline. Labels for equipment and some muscle details are supplemented by FORM. No account credentials or personal Hevy templates are included.
+
+Keep the order of catalog.js stable and append future additions. Internal indices 0–349 are reserved for older logs, routines and demonstrations. Custom exercises are stored in the local profile starting at ID 10000. No changes are sent to Hevy.

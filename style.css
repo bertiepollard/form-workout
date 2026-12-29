@@ -526,3 +526,47 @@ html {
 .muscleSummary p + p {
   margin-top: 9px;
 }
+.multi {
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid #86968d;
+  border-radius: 12px;
+  max-height: 225px;
+  overflow: auto;
+}
+.multi label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  min-height: 42px;
+  text-transform: capitalize;
+}
+.multi input {
+  width: 20px;
+  height: 20px;
+}
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  font: inherit;
+  padding: 10px;
+}
+.placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.5;
+  border-radius: 12px;
+  background: #eaf2e5;
+  color: #274334;
+  margin-bottom: 12px;
+  text-transform: capitalize;
+}
+.demo .placeholder {
+  height: 100%;
+}
+.tile img,
+.demo img {
+  filter: none;
+  background: white;
+}

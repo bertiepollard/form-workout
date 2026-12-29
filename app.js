@@ -226,22 +226,262 @@ function showKit() {
     document.querySelectorAll("#kit input:checked").length +
     ")";
 }
+// Keep IDs 0–349 reserved for existing logs, plans and active sessions.
+// Catalog rows are append-only. Custom IDs start at 10000.
+const active = [],
+  firstCustom = 10000;
+state.custom ??= [];
+const byName = new Map();
+const legacyMedia = new Map();
+const match = {
+  "Bench Press (Dumbbell)": 0,
+  "Squat (Bodyweight)": 1,
+  "Bent Over Row (Dumbbell)": 2,
+  "Push Up": 3,
+  "Dead Bug": 4,
+  "Bicep Curl (Dumbbell)": 5,
+  "Squat (Dumbbell)": 6,
+  "Lunge (Dumbbell)": 7,
+  "Glute Bridge": 8,
+  "Walking Lunge": 9,
+  "Hammer Curl (Dumbbell)": 10,
+  "Chest Fly (Dumbbell)": 11,
+  Crunch: 12,
+  "Incline Push Ups": 13,
+  "Mountain Climber": 14,
+  "Jumping Jack": 15,
+  "High Knees": 16,
+  "Bench Press (Barbell)": 31,
+  "Leg Press (Machine)": 30,
+  "Band Pullaparts": 51,
+  "Bicep Curl (Barbell)": 311,
+  "Deadlift (Barbell)": 335,
+  "Romanian Deadlift (Barbell)": 274,
+  "Squat (Barbell)": 103,
+  "Kettlebell Goblet Squat": 168,
+  "Bench Press (Smith Machine)": 109,
+  "Incline Bench Press (Dumbbell)": 72,
+  "Leg Extension (Machine)": 33,
+  "Seated Cable Row - V Grip (Cable)": 32,
+};
+function equipmentFor(title, type) {
+  const special = {
+    "Ab Wheel": "Ab wheel",
+    "Walking Lunge (Sandbag)": "Sandbag",
+    "Ball Slams": "Medicine ball",
+    "Farmers Walk": "Dumbbells",
+    "Bench Dip": "Flat bench",
+    "Box Jump": "Box",
+    "Decline Push Up": "Flat bench",
+    "Sled Pull": "Sled",
+    "Sled Push": "Sled",
+    "Step Up": "Box",
+    "Wall Sit": "Wall",
+    "Jump Rope": "Jump rope",
+    "Lateral Box Jump": "Box",
+    "Wall Ball": "Medicine ball",
+    "Ring Pull Up": "Rings",
+    "Ring Push Up": "Rings",
+  };
+  const base =
+    special[title] ||
+    (/Smith Machine/i.test(title)
+      ? "Smith machine"
+      : /Cable/i.test(title)
+        ? "Cable machine"
+        : {
+            none: null,
+            plate: "Weight plate",
+            resistance_band: "Resistance bands",
+            suspension: "Suspension straps",
+            machine: "Machine",
+            kettlebell: "Kettlebell",
+          }[type] || names[type]);
+  let items = [base];
+  if (
+    /Pull Up|Chin Up|Hanging|Dead Hang/i.test(title) &&
+    !/Ring|Assisted/.test(title)
+  )
+    items.push("Pull-up bar");
+  if (/Incline/i.test(title) && !/machine|push up/i.test(title))
+    items.push("Incline bench");
+  else if (/Decline/i.test(title) && !/machine|push up/i.test(title))
+    items.push("Decline bench");
+  else if (
+    /Bench Press|Hip Thrust|Bulgarian Split Squat|Incline Push Ups/.test(
+      title,
+    ) &&
+    !title.includes("(Machine)")
+  )
+    items.push("Flat bench");
+  if (/Dip/.test(title) && !base) items.push("Dip bars");
+  if (/Ring /.test(title)) items.push("Rings");
+  return [...new Set(items.filter(Boolean))];
+}
+function register(row, id, kit) {
+  const [title, , type] = row;
+  const source = match[title];
+  moves[id] = row;
+  requirements[id] = kit ?? equipmentFor(title, type);
+  if (id < firstCustom && source !== undefined) {
+    legacyMedia.set(id, source);
+    requirements[id] = requirements[source];
+    row[3] = moves[source][3];
+    if (source < 2) {
+      row[4] = moves[source][4];
+      row[5] = moves[source][5];
+    }
+  }
+  active.push(id);
+  byName.set(title, id);
+}
+catalog.forEach((row, n) => register(row, 350 + n));
+state.custom.forEach(({ row, kit }, n) => register(row, firstCustom + n, kit));
+const muscleChoices = [...new Set(catalog.map((r) => r[1]))].sort();
+const kitChoices = [
+  ...new Set([...choices, ...active.flatMap((i) => requirements[i])]),
+].sort();
+let mine = false;
+function createExercise() {
+  popup(
+    "Create exercise",
+    `<form id="newMove">
+ <label>Exercise name<input id="customName" required maxlength=70 placeholder="e.g. Pause squat"></label>
+ <label>Dominant muscle${select("primary", muscleChoices, "quadriceps")}</label>
+ <details class="multi"><summary>Helping muscles (optional)</summary>${checks(muscleChoices, "helpers")}</details>
+ <details class="multi"><summary>Equipment · leave blank for none</summary>${checks(kitChoices, "tools")}</details>
+ <label>Track${select("track", ["Weight and reps", "Reps", "Duration", "Distance and duration", "Weight and duration"], "Weight and reps")}</label>
+ <label>Instructions (optional)<textarea id="notes" maxlength=800 rows=3></textarea></label>
+ <p>Saved in FORM on this device only.</p><button class="lime full">Save exercise</button></form>`,
+  );
+  $("#newMove").onsubmit = (event) => {
+    event.preventDefault();
+    const title = $("#customName").value.trim();
+    if (
+      !title ||
+      active.some((i) => moves[i][0].toLowerCase() === title.toLowerCase())
+    )
+      return alert("Enter a unique exercise name.");
+    const form = new FormData(event.target),
+      primary = $("#primary").value,
+      kit = form.getAll("tools");
+    const row = [
+      title,
+      primary,
+      kit.join(" ") || "none",
+      $("#notes").value.trim().split("\n").filter(Boolean),
+      [primary],
+      form.getAll("helpers").filter((m) => m !== primary),
+      [
+        "weight_reps",
+        "reps_only",
+        "duration",
+        "distance_duration",
+        "weight_duration",
+      ][$("#track").selectedIndex],
+    ];
+    register(row, firstCustom + state.custom.length, kit);
+    state.custom.push({ row, kit });
+    save();
+    query = "";
+    muscle = "All muscles";
+    equipment = "All equipment";
+    mine = true;
+    modal.close();
+    go(1);
+  };
+}
+function checks(items, name) {
+  return items
+    .map(
+      (item) =>
+        `<label><input type="checkbox" name="${name}" value="${item}">${item}</label>`,
+    )
+    .join("");
+}
+function fields(i, unit) {
+  return (
+    {
+      duration: ["Seconds", ""],
+      weight_duration: ["Seconds", unit],
+      distance_duration: ["Seconds", "km"],
+      steps_duration: ["Seconds", "Steps"],
+      floors_duration: ["Seconds", "Floors"],
+      short_distance_weight: ["Metres", unit],
+      reps_only: ["Reps", ""],
+      bodyweight_assisted: ["Reps", "Assist " + unit],
+    }[moves[i][6]] || ["Reps", unit]
+  );
+}
+function media(i) {
+  const src = legacyMedia.get(i) ?? i;
+  if (src < 2 || i < 350) return figure(src, 1) || art(src, 1);
+  const url = moves[i][7];
+  return url
+    ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'placeholder',textContent:'${moves[i][1]}'}))">`
+    : `<span class=placeholder>${icon("dumbbell")}</span>`;
+}
 function pool() {
-  const base = [1, 3, 8, 4, 9, 12, 26, 27];
-  if (state.goal === "Mobility")
-    return [18, 19, 21, 22, 23, 20, 104, 107, 214, 106, 211].filter(available);
-  if (state.goal === "Endurance") return [15, 16, 14, 17, 1, 9];
-  const candidates = [
-    0, 6, 51, 168, 70, 13, 85, 311, 120, 32, 2, 117, 139, 5, 7, 10, 24, 121, 63,
-    141, 320, 62, 226, 72, 106, 211, 279, 342, 240, 157, 31,
+  const base = [
+    "Squat (Bodyweight)",
+    "Push Up",
+    "Glute Bridge",
+    "Dead Bug",
+    "Walking Lunge",
+    "Crunch",
+    "Bird Dog",
+    "Plank",
   ];
-  const ids =
-    state.gear === "Gym"
-      ? [30, 0, 32, 4, 5, 8, 33, 34, 1, 3, 2, 6]
-      : [...candidates.filter(available), ...base];
-  return state.goal === "Strength"
-    ? ids
-    : [...new Set([ids[0], ids[1], 4, 8, 15, 18, ...ids])];
+  const weighted = [
+    "Bench Press (Dumbbell)",
+    "Squat (Dumbbell)",
+    "Band Pullaparts",
+    "Kettlebell Goblet Squat",
+    "Bent Over Row (Dumbbell)",
+    "Bicep Curl (Dumbbell)",
+    "Bent Over Row (Band)",
+    "Lunge (Dumbbell)",
+    "Bicep Curl (Barbell)",
+  ];
+  const gym = [
+    "Leg Press (Machine)",
+    "Bench Press (Dumbbell)",
+    "Seated Cable Row - V Grip (Cable)",
+    "Dead Bug",
+    "Bicep Curl (Dumbbell)",
+    "Glute Bridge",
+  ];
+  const plan =
+    state.goal === "Mobility"
+      ? ["Stretching", "Bird Dog", "Dead Bug", "Glute Bridge"]
+      : state.goal === "Endurance"
+        ? [
+            "Jumping Jack",
+            "High Knees",
+            "Mountain Climber",
+            "Running",
+            "Walking Lunge",
+          ]
+        : state.gear === "Gym"
+          ? gym
+          : weighted;
+  const ids = [
+    ...new Set(
+      [...plan, ...base]
+        .map((n) => byName.get(n))
+        .filter((i) => i !== undefined && available(i)),
+    ),
+  ];
+  if (state.goal === "General fitness")
+    return [
+      ...new Set([
+        ...ids.slice(0, 2),
+        byName.get("Dead Bug"),
+        byName.get("Glute Bridge"),
+        ...ids,
+      ]),
+    ];
+  return ids;
 }
 function suggestion() {
   let ids = pool(),
@@ -303,7 +543,7 @@ function home() {
    .join(
      "",
    )}</div><progress max="7" value="${new Set(logs.map((l) => dateKey(new Date(l.time)))).size}"></progress><b>${logs.length} workout${logs.length == 1 ? "" : "s"} completed</b><p>${logs.reduce((n, l) => n + l.items.reduce((t, x) => t + x.sets.length, 0), 0)} sets logged</p></article></div>
- <div class="row heading"><h2>Exercise library</h2>${btn("View all " + icon("arrow-right"), "go(1)", "link")}</div>${cards(state.gear === "Gym" ? [0, 1, 2] : suggestion().slice(0, 3))}`;
+ <div class="row heading"><h2>Exercise library</h2>${btn("View all " + icon("arrow-right"), "go(1)", "link")}</div>${cards(state.gear === "Gym" ? ["Bench Press (Dumbbell)", "Squat (Bodyweight)", "Bent Over Row (Dumbbell)"].map((n) => byName.get(n)) : suggestion().slice(0, 3))}`;
 }
 function cards(ids) {
   return (
@@ -311,11 +551,11 @@ function cards(ids) {
     ids
       .map((i) =>
         btn(
-          (figure(i, 1) || art(i, 1)) +
+          media(i) +
             "<span class=plus>" +
             icon("plus") +
             "</span>" +
-            moves[i][0] +
+            esc(moves[i][0]) +
             "<small>" +
             moves[i][1] +
             " · " +
@@ -338,8 +578,17 @@ function muscleSummary(i) {
   return `<div class="muscleSummary"><p><b>Dominant muscles</b>${list(mainMuscles)}</p>${helpers.length ? `<p><b>Helping muscles</b>${list(helpers)}</p>` : ""}</div>`;
 }
 function preview(i, phase = 0, photo = false) {
-  const diagram = figure(i, phase);
-  const visual = (!photo && diagram) || art(i, phase);
+  const src = legacyMedia.get(i) ?? i;
+  const [f1, f2] = fields(i, state.unit);
+  if (src >= 350) {
+    const [name, , , steps] = moves[i];
+    return popup(
+      esc(name),
+      `<p>Equipment · ${needed([i])}</p>${moves[i][7] ? '<div class="demo">' + media(i) + "</div>" : ""}${muscleSummary(i)}<p>Track · ${[f1, f2].filter(Boolean).join(" + ")}</p>${btn("+ Add to workout", "add(" + i + ")", "lime full")}${steps.map((s) => "<p>" + esc(s) + "</p>").join("")}`,
+    );
+  }
+  const diagram = src < 2 || i < 350 ? figure(src, phase) : media(i);
+  const visual = (!photo && diagram) || art(src, phase);
   const controls = [0, 1]
     .map((n) =>
       btn(
@@ -359,7 +608,7 @@ function preview(i, phase = 0, photo = false) {
   let [name, m, e, steps] = moves[i];
   popup(
     name,
-    `<p><b>Equipment</b> · ${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${muscleSummary(i)}${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
+    `<p><b>Equipment</b> · ${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${src >= 2 && i >= 350 && !photo ? "" : controls}${toggle}</div>${muscleSummary(i)}${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
       .filter((s) => !s.includes("calories"))
       .map((s) => "<li>" + esc(s) + "</li>")
       .join("")}</ol>`,
@@ -371,8 +620,8 @@ function filter() {
       .toLowerCase()
       .replace(/[^a-z0-9]/g, "")
       .replace(/s$/, "");
-  let ids = moves
-    .map((_, i) => i)
+  let ids = active
+    .filter((i) => !mine || i >= firstCustom)
     .filter(
       (i) =>
         (equipment === "All equipment" ||
@@ -382,9 +631,14 @@ function filter() {
               ? !requirements[i].length
               : requirements[i].includes(equipment))) &&
         (muscle == "All muscles" || moves[i][1] == muscle) &&
-        [...moves[i].slice(0, 3), ...requirements[i]].some((v) =>
-          norm(v).includes(norm(query)),
-        ),
+        query
+          .trim()
+          .split(/\s+/)
+          .every((term) =>
+            norm(
+              [...moves[i].slice(0, 3), ...requirements[i]].join(" "),
+            ).includes(norm(term)),
+          ),
     );
   $("#results").innerHTML = ids.length
     ? "<p>" + ids.length + " exercises</p>" + cards(ids)
@@ -392,7 +646,7 @@ function filter() {
   paint();
 }
 function library() {
-  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set(moves.map((x) => x[1]).sort())], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...new Set(requirements.flat().sort())], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
+  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair>${btn("+ Create exercise", "createExercise()", "lime")}${btn(mine ? "All exercises" : "My exercises (" + state.custom.length + ")", "mine=!mine;query='';muscle='All muscles';equipment='All equipment';render()")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...muscleChoices], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...kitChoices], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
 }
 function makeItem(id) {
   return { id, sets: [{ reps: "", weight: "", done: false }] };
@@ -443,15 +697,15 @@ function workout() {
       "</section>"
     );
   return `<div class=row><h1>Workout</h1>${btn("Discard", "if(confirm('Discard your workout?')){state.work=null;save();go(0)}")}</div>
- <label>Workout name<input maxlength=60 value="${esc(w.name)}" oninput="state.work.name=this.value;save()"></label><p>Enter reps and tap ✓ for each completed set. Weight is optional.</p>
+ <label>Workout name<input maxlength=60 value="${esc(w.name)}" oninput="state.work.name=this.value;save()"></label><p>Enter the values shown and tap ✓ for each completed set.</p>
  ${w.items
    .map(
      (
        x,
        i,
-     ) => `<section><div class=row>${btn(moves[x.id][0], "preview(" + x.id + ")", "link")}${btn(icon("trash-2"), "removeItem(" + i + ")", "icon")}</div><p>Equipment · ${needed([x.id])}</p>
- <div class=set><small>Set</small><small>Reps</small><small>${w.unit}</small></div>
- ${x.sets.map((s, j) => `<div class=set>${j + 1}${["reps", "weight"].map((k) => `<input aria-label="${k}" type=number min=0 step="${k == "reps" ? 1 : "any"}" inputmode="${k == "reps" ? "numeric" : "decimal"}" value="${s[k]}" oninput="edit(${i},${j},'${k}',this)">`).join("")}${btn("✓", `check(${i},${j})`, s.done ? "done" : "")}</div>`).join("")}
+     ) => `<section><div class=row>${btn(esc(moves[x.id][0]), "preview(" + x.id + ")", "link")}${btn(icon("trash-2"), "removeItem(" + i + ")", "icon")}</div><p>Equipment · ${needed([x.id])}</p>
+ <div class=set><small>Set</small><small>${fields(x.id, w.unit)[0]}</small><small>${fields(x.id, w.unit)[1]}</small></div>
+ ${x.sets.map((s, j) => `<div class=set>${j + 1}${["reps", "weight"].map((k) => (k === "weight" && !fields(x.id, w.unit)[1] ? "<span></span>" : `<input aria-label="${fields(x.id, w.unit)[k === "reps" ? 0 : 1]}" type=number min=0 step="any" inputmode="decimal" value="${s[k]}" oninput="edit(${i},${j},'${k}',this)">`)).join("")}${btn("✓", `check(${i},${j})`, s.done ? "done" : "")}</div>`).join("")}
  ${btn("+ Add set", `state.work.items[${i}].sets.push(makeItem(0).sets[0]);save();render()`, "full")}</section>`,
    )
    .join("")}
@@ -473,8 +727,18 @@ function edit(i, j, k, input) {
 }
 function check(i, j) {
   let s = state.work.items[i].sets[j];
-  if (!(s.reps > 0 && Number.isInteger(+s.reps) && s.weight >= 0))
-    return alert("Enter a positive whole rep count and a nonnegative weight.");
+  const [first, second] = fields(state.work.items[i].id, state.work.unit);
+  if (
+    !(
+      s.reps > 0 &&
+      (first !== "Reps" || Number.isInteger(+s.reps)) &&
+      s.weight >= 0 &&
+      (!["km", "Steps", "Floors"].includes(second) || s.weight > 0)
+    )
+  )
+    return alert(
+      "Check your " + first.toLowerCase() + " and any additional values.",
+    );
   s.done = !s.done;
   state.until =
     s.done && parseInt(state.rest)
@@ -541,7 +805,7 @@ function routines() {
     state.plans
       .map(
         (p, i) =>
-          `<section><h2>${esc(p.name)}</h2><p>${p.freq} from ${p.date} ${due(p, new Date()) ? "· Scheduled today" : ""}</p><p>${p.ids.map((id) => moves[id][0]).join(" · ")}</p><div class=pair>${btn("Start workout", "startPlan(" + i + ")", "lime")}${btn("Delete", `if(confirm('Delete routine?')){state.plans.splice(${i},1);save();render()}`)}</div></section>`,
+          `<section><h2>${esc(p.name)}</h2><p>${p.freq} from ${p.date} ${due(p, new Date()) ? "· Scheduled today" : ""}</p><p>${p.ids.map((id) => esc(moves[id][0])).join(" · ")}</p><div class=pair>${btn("Start workout", "startPlan(" + i + ")", "lime")}${btn("Delete", `if(confirm('Delete routine?')){state.plans.splice(${i},1);save();render()}`)}</div></section>`,
       )
       .join("")
   );
@@ -554,7 +818,7 @@ function historyView() {
       ? state.logs
           .map(
             (l) =>
-              `<section><details><summary>${esc(l.name)} · ${new Date(l.time).toLocaleString()}</summary>${l.items.map((x) => `<p><b>${moves[x.id][0]}</b><br>${x.sets.map((s) => s.reps + " reps" + (s.weight ? " × " + s.weight + " " + l.unit : "")).join(" · ")}</p>`).join("")}</details></section>`,
+              `<section><details><summary>${esc(l.name)} · ${new Date(l.time).toLocaleString()}</summary>${l.items.map((x) => `<p><b>${esc(moves[x.id][0])}</b><br>${x.sets.map((s) => s.reps + " " + fields(x.id, l.unit)[0].toLowerCase() + (s.weight ? " · " + s.weight + " " + fields(x.id, l.unit)[1] : "")).join(" · ")}</p>`).join("")}</details></section>`,
           )
           .join("")
       : "<section>Finish a workout to see your sets here.</section>")
@@ -605,14 +869,18 @@ let chartId;
 function progressPanel() {
   const ids = [...new Set(state.logs.flatMap((l) => l.items.map((x) => x.id)))];
   if (!ids.length)
-    return "<section><h2>Strength progress</h2><p>Log an exercise in two sessions to see how your weight and reps change.</p></section>";
+    return "<section><h2>Exercise progress</h2><p>Log an exercise in two sessions to see how your weight and reps change.</p></section>";
   if (!ids.includes(chartId)) chartId = ids[0];
   const points = [];
   for (const l of [...state.logs].reverse()) {
     const sets = l.items.filter((x) => x.id === chartId).flatMap((x) => x.sets);
     if (!sets.length) continue;
     const factor =
-      l.unit === state.unit ? 1 : l.unit === "lb" ? 0.45359237 : 1 / 0.45359237;
+      !fields(chartId, l.unit)[1].includes(l.unit) || l.unit === state.unit
+        ? 1
+        : l.unit === "lb"
+          ? 0.45359237
+          : 1 / 0.45359237;
     points.push({
       date: new Date(l.time).toLocaleDateString(undefined, {
         month: "short",
@@ -639,9 +907,9 @@ function progressPanel() {
   ${xy.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="4" fill="#80ad38"/><text x="${x}" y="${y - 10}">${fmt(vals[i])}</text>`).join("")}
   <text x="24" y="134">${recent[0].date}</text><text x="336" y="134">${vals.length > 1 ? recent.at(-1).date : ""}</text></svg></div>`;
   }
-  return `<section><h2>Strength progress</h2><label>Exercise<select onchange="chartId=Number(this.value);render()">${ids.map((i) => `<option value="${i}" ${i === chartId ? "selected" : ""}>${esc(moves[i][0])}</option>`).join("")}</select></label>
+  return `<section><h2>Exercise progress</h2><label>Exercise<select onchange="chartId=Number(this.value);render()">${ids.map((i) => `<option value="${i}" ${i === chartId ? "selected" : ""}>${esc(moves[i][0])}</option>`).join("")}</select></label>
  <p>Last ${recent.length} sessions · Best values per session, possibly from different sets. Blank weights count as zero.</p>
- <div class="graphs">${recent.some((p) => p.weight) ? graph("weight", "Heaviest set (" + state.unit + ")") : ""}${graph("reps", "Most reps in one set")}</div></section>`;
+ <div class="graphs">${recent.some((p) => p.weight) ? graph("weight", "Highest " + fields(chartId, state.unit)[1]) : ""}${graph("reps", "Most " + fields(chartId, state.unit)[0].toLowerCase() + " in one set")}</div></section>`;
 }
 render();
 if (!state.goal) {
