@@ -471,3 +471,44 @@ html {
   padding: 12px 2px;
   font-size: 13px;
 }
+#kit {
+  margin-top: 12px;
+  border: 1px solid #89968a;
+  border-radius: 12px;
+  padding: 12px;
+}
+#kit label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  min-height: 43px;
+}
+#kit input {
+  width: 21px;
+  height: 21px;
+  accent-color: #559628;
+}
+#kit summary {
+  padding: 3px;
+}
+#kit[open] summary {
+  margin-bottom: 8px;
+}
+#gearHint {
+  font-size: 13px;
+}
+#kit[open] {
+  max-height: min(36dvh, 300px);
+  overflow: auto;
+  padding-top: 0;
+}
+#kit[open] summary {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 12px 2px;
+}
+.dark #kit[open] summary {
+  background: #1d2621;
+}

@@ -64,12 +64,19 @@ function personal() {
  <label>Appearance${select("theme", ["Light", "Dark"], state.theme)}</label>
  <label>Rest after each set${select("rest", ["Off", "30 seconds", "60 seconds", "90 seconds", "120 seconds", "180 seconds"], state.rest)}</label>
  <label>Goal${select("goal", goals, state.goal)}</label>
- <label>Training location${select("gear", ["Gym", "Home · bodyweight", "Home · dumbbells"], state.gear)}</label>
+ <label>Training location${select("gear", locations, state.gear, "showKit()")}</label>
+ <p id=gearHint></p>
+ <details id=kit onchange="showKit()"><summary>My equipment</summary>${choices.map((k) => `<label><input type=checkbox value="${k}" ${state.kit.includes(k) ? "checked" : ""}>${k}</label>`).join("")}</details>
  <label>Weight unit for new workouts${select("unit", ["kg", "lb"], state.unit)}</label>
  ${btn("Save preferences", "prefs()", "full lime")}`,
   );
+  showKit();
 }
 function prefs() {
+  state.kit = Array.from(
+    document.querySelectorAll("#kit input:checked"),
+    (x) => x.value,
+  );
   for (let k of ["goal", "gear", "unit", "theme", "rest"])
     state[k] = $("#" + k).value;
   save();
@@ -95,20 +102,146 @@ async function copyPrompt(b) {
     b.textContent = "Select the text above to copy";
   }
 }
+const locations = ["Gym", "Home", "Bodyweight", "Home · limited equipment"];
+if (state.gear === "Home · dumbbells") {
+  state.gear = locations[3];
+  state.kit = ["Dumbbells"];
+}
+if (state.gear === "Home · bodyweight") state.gear = "Bodyweight";
+state.kit ??= [];
+const names = {
+  dumbbell: "Dumbbells",
+  barbell: "Barbell + plates",
+  kettlebells: "Kettlebell",
+  bands: "Resistance bands",
+  cable: "Cable machine",
+  "foam roll": "Foam roller",
+  "e-z curl bar": "EZ curl bar",
+  "medicine ball": "Medicine ball",
+  "exercise ball": "Exercise ball",
+};
+const extras = {
+  "Flat bench": [
+    0, 11, 13, 31, 38, 44, 52, 53, 55, 58, 65, 68, 76, 78, 79, 81, 86, 90, 97,
+    100, 105, 109, 111, 114, 115, 126, 133, 149, 154, 160, 161, 163, 177, 190,
+    195, 198, 200, 201, 204, 205, 216, 225, 227, 233, 234, 238, 243, 246, 249,
+    253, 256, 258, 260, 263, 283, 290, 302, 303, 315, 319, 323, 327, 340, 347,
+    348,
+  ],
+  "Incline bench": [
+    45, 72, 93, 134, 136, 146, 179, 183, 193, 196, 218, 236, 251, 277, 305, 314,
+    346,
+  ],
+  "Decline bench": [88, 210, 295, 316, 343],
+  "Preacher bench": [245, 248, 345],
+  "Squat rack": [
+    31, 40, 57, 80, 82, 86, 96, 103, 112, 114, 154, 160, 164, 179, 194, 228,
+    249, 278, 315, 319, 327,
+  ],
+  "Resistance bands": [57, 294, 298, 327],
+  "Pull-up bar": [120, 226, 285],
+  "Dip bars": [279],
+  Wall: [106, 122],
+  Chair: [127, 211],
+  Box: [57, 75, 131, 164],
+  "Ankle strap": [43, 67],
+  "Rope attachment": [116, 118, 242, 293],
+  "BOSU ball": [261],
+  "Band anchor": [59, 222, 250, 271, 332],
+  "Weight plate": [219, 313],
+  "Training partner": [42, 77, 87, 170, 239, 241],
+  Board: [114],
+  "Landmine attachment": [191, 307],
+  "Fixed low bar": [181],
+  Dumbbells: [347],
+  "Smith machine": [314],
+};
+const requirements = moves.map(([title, , type], i) => {
+  const primary =
+    type === "machine"
+      ? /Smith/.test(title)
+        ? "Smith machine"
+        : title.replace(/Machine /, "") + " machine"
+      : names[type];
+  const items = [
+    primary,
+    ...Object.keys(extras).filter((k) => extras[k].includes(i)),
+  ];
+  if (i === 127) return ["Chair"];
+  if (i === 314) return ["Smith machine", "Incline bench"];
+  if ([48, 63, 73, 95, 113, 128, 173, 186, 281].includes(i))
+    items[0] = "Two kettlebells";
+  return [...new Set(items.filter(Boolean))];
+});
+const choices = [
+  "Dumbbells",
+  "Flat bench",
+  "Resistance bands",
+  "Kettlebell",
+  "Two kettlebells",
+  "Pull-up bar",
+  "Exercise ball",
+  "Foam roller",
+  "Medicine ball",
+  "Barbell + plates",
+  "EZ curl bar",
+  "Incline bench",
+  "Squat rack",
+  "Wall",
+  "Chair",
+  "Dip bars",
+  "Cable machine",
+  "Ankle strap",
+  "Band anchor",
+  "Weight plate",
+];
+function needed(ids) {
+  return (
+    [...new Set(ids.flatMap((i) => requirements[i]))].join(" · ") ||
+    "No equipment"
+  );
+}
+function available(i) {
+  return (
+    state.gear === "Gym" ||
+    requirements[i].every((k) =>
+      state.gear === locations[3]
+        ? state.kit.includes(k) ||
+          (k === "Kettlebell" && state.kit.includes("Two kettlebells"))
+        : state.gear === "Home" && ["Wall", "Chair"].includes(k),
+    )
+  );
+}
+function showKit() {
+  const gear = $("#gear").value;
+  $("#kit").hidden = gear !== locations[3];
+  $("#gearHint").textContent =
+    {
+      Gym: "Assumes a fully equipped gym.",
+      Bodyweight: "No equipment needed.",
+      Home: "Floor space, a wall and a sturdy chair.",
+    }[gear] || "Select everything you have. Leave blank for bodyweight only.";
+  $("#kit summary").textContent =
+    "My equipment (" +
+    document.querySelectorAll("#kit input:checked").length +
+    ")";
+}
 function pool() {
-  let ids =
-    state.gear == "Gym"
+  const base = [1, 3, 8, 4, 9, 12, 26, 27];
+  if (state.goal === "Mobility")
+    return [18, 19, 21, 22, 23, 20, 104, 107, 214, 106, 211].filter(available);
+  if (state.goal === "Endurance") return [15, 16, 14, 17, 1, 9];
+  const candidates = [
+    0, 6, 51, 168, 70, 13, 85, 311, 120, 32, 2, 117, 139, 5, 7, 10, 24, 121, 63,
+    141, 320, 62, 226, 72, 106, 211, 279, 342, 240, 157, 31,
+  ];
+  const ids =
+    state.gear === "Gym"
       ? [30, 0, 32, 4, 5, 8, 33, 34, 1, 3, 2, 6]
-      : state.gear.includes("dumbbells")
-        ? [6, 2, 24, 4, 5, 7, 8, 3]
-        : [1, 3, 8, 4, 9, 12, 26, 27];
-  if (state.goal == "Mobility") return [18, 19, 21, 22, 23, 20];
-  if (state.goal == "Endurance") return [15, 16, 14, 17, 1, 9];
-  return state.goal == "Strength"
+      : [...candidates.filter(available), ...base];
+  return state.goal === "Strength"
     ? ids
-    : [ids[0], ids[1], 4, 8, 15, 18, ...ids].filter(
-        (v, i, a) => a.indexOf(v) == i,
-      );
+    : [...new Set([ids[0], ids[1], 4, 8, 15, 18, ...ids])];
 }
 function suggestion() {
   let ids = pool(),
@@ -157,7 +290,7 @@ function home() {
       "Full body essentials";
   let ids = w ? w.items.map((x) => x.id) : routine?.ids || suggestion();
   return `<div class=row><div><h1>Today</h1><p>${now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}</p></div>${btn(icon("plus") + (w ? " Workout" : " New workout"), "go(2)", "black")}</div>
- <div class=grid><article class=hero><div class=tag>${w ? "In progress" : routine ? "Scheduled today" : "Suggested workout"}</div><h2>${esc(title)}</h2><p>${ids.length} exercises · ${w ? "Active session" : routine ? routine.freq : state.gear}</p>
+ <div class=grid><article class=hero><div class=tag>${w ? "In progress" : routine ? "Scheduled today" : "Suggested workout"}</div><h2>${esc(title)}</h2><p>${ids.length} exercises · ${w ? "Active session" : routine ? routine.freq : state.gear}<br>Equipment · ${needed(ids)}</p>
  ${btn(icon("play") + (w ? "Resume workout" : "Start workout"), w ? "go(2)" : routine ? "startPlan(" + p + ")" : "startSuggested()", "lime")}</article>
  <article><div class=row><h2>This week</h2>${icon("calendar-days")}</div><div class=week>${[
    ..."MTWTFSS",
@@ -170,7 +303,7 @@ function home() {
    .join(
      "",
    )}</div><progress max="7" value="${new Set(logs.map((l) => dateKey(new Date(l.time)))).size}"></progress><b>${logs.length} workout${logs.length == 1 ? "" : "s"} completed</b><p>${logs.reduce((n, l) => n + l.items.reduce((t, x) => t + x.sets.length, 0), 0)} sets logged</p></article></div>
- <div class="row heading"><h2>Exercise library</h2>${btn("View all " + icon("arrow-right"), "go(1)", "link")}</div>${cards([0, 1, 2])}`;
+ <div class="row heading"><h2>Exercise library</h2>${btn("View all " + icon("arrow-right"), "go(1)", "link")}</div>${cards(state.gear === "Gym" ? [0, 1, 2] : suggestion().slice(0, 3))}`;
 }
 function cards(ids) {
   return (
@@ -186,7 +319,7 @@ function cards(ids) {
             "<small>" +
             moves[i][1] +
             " · " +
-            moves[i][2] +
+            needed([i]) +
             "</small>",
           "preview(" + i + ")",
           "tile",
@@ -218,7 +351,7 @@ function preview(i, phase = 0, photo = false) {
   let [name, m, e, steps] = moves[i];
   popup(
     name,
-    `<p>${m} · ${e}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
+    `<p>${m}</p><p><b>Equipment needed</b><br>${needed([i])}</p><div class="demo ${photo || !diagram ? "photo" : ""}">${visual}</div><div class=steps>${controls}${toggle}</div>${btn("+ Add to workout", "add(" + i + ")", "lime full")}<ol>${steps
       .filter((s) => !s.includes("calories"))
       .map((s) => "<li>" + esc(s) + "</li>")
       .join("")}</ol>`,
@@ -234,9 +367,16 @@ function filter() {
     .map((_, i) => i)
     .filter(
       (i) =>
-        (equipment === "All equipment" || moves[i][2] === equipment) &&
+        (equipment === "All equipment" ||
+          (equipment === "My setup"
+            ? available(i)
+            : equipment === "No equipment"
+              ? !requirements[i].length
+              : requirements[i].includes(equipment))) &&
         (muscle == "All muscles" || moves[i][1] == muscle) &&
-        moves[i].slice(0, 3).some((v) => norm(v).includes(norm(query))),
+        [...moves[i].slice(0, 3), ...requirements[i]].some((v) =>
+          norm(v).includes(norm(query)),
+        ),
     );
   $("#results").innerHTML = ids.length
     ? "<p>" + ids.length + " exercises</p>" + cards(ids)
@@ -244,7 +384,7 @@ function filter() {
   paint();
 }
 function library() {
-  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set(moves.map((x) => x[1]).sort())], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", ...new Set(moves.map((x) => x[2]).sort())], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
+  return `<div class=row><h1>Exercises</h1>${btn("Workout (" + (state.work?.items.length || 0) + ")", "go(2)", "black")}</div><div class=pair><input type=search placeholder="Search exercises" aria-label="Search exercises" value="${esc(query)}" oninput="query=this.value;filter()">${select("muscle", ["All muscles", ...new Set(moves.map((x) => x[1]).sort())], muscle, "muscle=this.value;filter()")}</div><label>Equipment${select("equipment", ["All equipment", "My setup", "No equipment", ...new Set(requirements.flat().sort())], equipment, "equipment=this.value;filter()")}</label><div id=results></div>`;
 }
 function makeItem(id) {
   return { id, sets: [{ reps: "", weight: "", done: false }] };
@@ -301,7 +441,7 @@ function workout() {
      (
        x,
        i,
-     ) => `<section><div class=row>${btn(moves[x.id][0], "preview(" + x.id + ")", "link")}${btn(icon("trash-2"), "removeItem(" + i + ")", "icon")}</div>
+     ) => `<section><div class=row>${btn(moves[x.id][0], "preview(" + x.id + ")", "link")}${btn(icon("trash-2"), "removeItem(" + i + ")", "icon")}</div><p>Equipment · ${needed([x.id])}</p>
  <div class=set><small>Set</small><small>Reps</small><small>${w.unit}</small></div>
  ${x.sets.map((s, j) => `<div class=set>${j + 1}${["reps", "weight"].map((k) => `<input aria-label="${k}" type=number min=0 step="${k == "reps" ? 1 : "any"}" inputmode="${k == "reps" ? "numeric" : "decimal"}" value="${s[k]}" oninput="edit(${i},${j},'${k}',this)">`).join("")}${btn("✓", `check(${i},${j})`, s.done ? "done" : "")}</div>`).join("")}
  ${btn("+ Add set", `state.work.items[${i}].sets.push(makeItem(0).sets[0]);save();render()`, "full")}</section>`,
@@ -426,7 +566,7 @@ function render() {
       btn(icon(icons[i]) + t, "go(" + i + ")", i == tab ? "active" : ""),
     )
     .join("");
-  $("#profile").innerHTML = icon("settings") + "Settings";
+
   main.innerHTML = [home, library, workout, routines, historyView][tab]();
   if (tab == 1) filter();
   paint();

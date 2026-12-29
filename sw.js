@@ -1,4 +1,4 @@
-const version = "form-offline-6";
+const version = "form-offline-7";
 const files = [
   "index.html",
   "style.css",
@@ -17,7 +17,12 @@ for (let i = 0; i < 350; i++) {
     files.push("moves/" + i + "-0.jpg", "moves/" + i + "-1.jpg");
 }
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(version).then((cache) => cache.addAll(files)));
+  event.waitUntil(
+    caches
+      .open(version)
+      .then((cache) => cache.addAll(files))
+      .then(() => self.skipWaiting()),
+  );
 });
 self.addEventListener("activate", (event) => {
   event.waitUntil(
