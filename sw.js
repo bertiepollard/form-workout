@@ -1,9 +1,10 @@
-const version = "form-offline-7";
+const version = "form-offline-8";
 const files = [
   "index.html",
   "style.css",
   "app.js",
   "figures.js",
+  "anatomy.png",
   "data.js",
   "icons.js",
   "gym.jpg",
