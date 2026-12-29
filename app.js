@@ -35,6 +35,8 @@ moves[8][0] = "Glute Bridge";
 moves[3][0] = "Push-Up";
 for (const m of moves) if (m[2] == "body only") m[2] = "Bodyweight";
 function art(i, j = 0) {
+  // Match the photo order to the corresponding diagram positions.
+  if ([0, 31, 75, 109, 160, 224, 260, 274, 319].includes(i)) j = 1 - j;
   if (i < 15 || i > 17)
     return `<img loading="lazy" src="moves/${i}-${j}.jpg" alt="${moves[i][0]} position ${j + 1}">`;
   const poses = [

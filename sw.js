@@ -1,4 +1,4 @@
-const version = "form-offline-5";
+const version = "form-offline-6";
 const files = [
   "index.html",
   "style.css",
