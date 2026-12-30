@@ -1,8 +1,9 @@
-const version = "form-offline-12";
+const version = "form-offline-13";
 const files = [
   "index.html",
   "style.css",
   "app.js",
+  "membership.js",
   "clips.js",
   "sports.png",
   "data.js",
@@ -36,6 +37,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
+  if (url.pathname.startsWith("/api/")) return;
   if (url.origin !== location.origin) return;
   if (url.pathname === new URL(self.registration.scope).pathname)
     url.pathname += "index.html";

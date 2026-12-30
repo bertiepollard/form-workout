@@ -27,3 +27,8 @@ Keep the order of catalog.js stable and append future additions. Internal indice
 
 ## Demonstrations
 The video filter uses a list of 244 remote MP4 links matched to the exercise template IDs in clips.js. Media loads from a third-party host on demand. The browser needs internet access for these illustrations and videos. If playback fails, the preview returns to the still illustration. Climbing and snowboarding use original artwork. Existing local history and routines retain their original identifiers.
+
+## FORM account beta
+The production account endpoint uses Neon Auth email OTP and the production-only FORM_DATABASE_URL. Signed-in Plus trials run for 14 days, once per verified account. There is no payment collection or renewal. Free creation limits are enforced in the local UI. The server checks membership for backup writes. Existing cloud snapshots remain accessible after expiry.
+
+Workout data belongs to the browser, including after logout. Use a separate browser profile on a shared device. Upload is explicit and restore replaces local history, routines and custom exercises. The snapshot excludes active sessions, preferences and equipment. Use the canonical deployment origin for authentication. The local static server supports guest mode only.

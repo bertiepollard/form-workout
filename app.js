@@ -45,7 +45,14 @@ function popup(title, html) {
 function personal() {
   popup(
     "Settings",
-    `<p>Choose your focus for suggested workouts. Your profile and logs stay in this browser.</p>
+    (state.goal
+      ? btn(
+          icon("user") + " Account & plans · " + (hasPlus() ? "Plus" : "Free"),
+          "membership()",
+          "full black",
+        )
+      : "") +
+      `<p>Choose your focus for suggested workouts. Your profile and logs stay in this browser.</p>
  <label>Appearance${select("theme", ["Light", "Dark"], state.theme)}</label>
  <label>Rest after each set${select("rest", ["Off", "30 seconds", "60 seconds", "90 seconds", "120 seconds", "180 seconds"], state.rest)}</label>
  <label>Goal${select("goal", goals, state.goal)}</label>
@@ -331,6 +338,7 @@ const kitChoices = [
 let mine = false,
   videosOnly = false;
 function createExercise() {
+  if (atLimit("custom")) return;
   const options = muscleChoices.filter((m) => m !== "other");
 
   popup(
@@ -829,6 +837,7 @@ function finish() {
   go(4);
 }
 function schedule() {
+  if (atLimit("plans")) return;
   let d = new Date();
   d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
   popup(
@@ -837,6 +846,7 @@ function schedule() {
   );
 }
 function savePlan() {
+  if (atLimit("plans")) return;
   let name = $("#name").value.trim(),
     date = $("#date").value,
     id = Date.now();
@@ -874,6 +884,7 @@ function historyView() {
   return (
     "<h1>History</h1>" +
     progressPanel() +
+    insights() +
     (state.logs.length
       ? state.logs
           .map(
@@ -979,3 +990,4 @@ if (!state.goal) {
   personal();
   modal.querySelector("button").remove();
 }
+refreshAccount();

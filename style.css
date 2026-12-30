@@ -623,3 +623,42 @@ textarea {
   border-top: 6px solid transparent;
   border-bottom: 6px solid transparent;
 }
+.memberBlock,
+.offer {
+  border-radius: 18px;
+  padding: 18px;
+  margin: 14px 0;
+  border: 1px solid #858c844d;
+}
+.memberBlock {
+  background: #1d2a24;
+  color: white;
+}
+.memberBlock h2 {
+  color: #bef857;
+  margin-top: 8px;
+}
+.memberBlock p,
+.memberBlock small {
+  color: #e9ede9;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.offer .pair div {
+  font-size: 21px;
+  font-weight: bold;
+}
+.offer small {
+  text-transform: none;
+  font-size: 12px;
+}
+.offer button:disabled,
+button:disabled {
+  opacity: 0.55;
+}
+#accountMessage:not(:empty) {
+  padding: 12px;
+  background: #fff3cd;
+  color: #513900;
+  border-radius: 10px;
+}
