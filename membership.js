@@ -43,7 +43,7 @@ function membership(reason = "") {
  ${!member ? btn("Sign in or create account", "loginForm()", "full black") : ""}
  <p>Signing in keeps local workouts on this browser. Signing out leaves them accessible on this device.</p>
  <div class="offer"><h2>FORM Plus</h2>
- <p>Unlimited custom exercises and routines, advanced statistics and manual cloud backup.</p>
+ <p>Unlimited custom exercises and routines, a personalised planner, advanced statistics and manual cloud backup.</p>
  <div class="pair"><div>£3.99<small>per month</small></div><div>£29.99<small>per year · save 37%</small></div></div>
  <p>Proposed pricing · Payments are off.</p>
  ${plus ? "" : member?.trial_started ? "<p>Your trial has ended. Your saved items remain usable.</p>" : btn(member ? "Start 14-day free trial" : "Sign in to try Plus", member ? "memberAction('trial',this)" : "loginForm()", "lime full") + "<p>No card required. The trial ends automatically.</p>"}</div>
@@ -190,4 +190,93 @@ function insights() {
        `<small>${esc(name)} · ${count} sets</small><progress max="${sets}" value="${count}"></progress>`,
    )
    .join("")}</section>`;
+}
+
+// Recommend exercises by similarity to previously completed sessions.
+function planner() {
+  if (!hasPlus())
+    return membership("The personalised planner is included with Plus.");
+  popup(
+    "Workout planner",
+    `<p>${esc(state.goal)} · ${esc(state.gear)}</p>
+ <p>Uses your last 12 sessions on this device. Choose a focus and review the suggested movements before starting.</p>
+ <label>Focus${select("focusArea", ["Full body", "Upper body", "Lower body", "Core"], "Full body", "recommend()")}</label>
+ <label>Session length (approx.)${select("lengthChoice", ["15 minutes", "25 minutes", "40 minutes"], "25 minutes", "recommend()")}</label>
+ <div id="suggestions"></div>`,
+  );
+  recommend();
+}
+function recommend() {
+  const recent = state.logs.slice(0, 12);
+  const features = (id) =>
+    new Set([moves[id][1], ...moves[id][5], ...requirements[id]]);
+  const similar = (a, b) =>
+    [...a].filter((x) => b.has(x)).length / new Set([...a, ...b]).size;
+  const examples = recent.flatMap((l, k) =>
+    l.items.map((x) => ({ id: x.id, f: features(x.id), weight: 1 / (k + 1) })),
+  );
+  const area = $("#focusArea").value;
+  const target = [3, 5, 7][$("#lengthChoice").selectedIndex];
+  const extras = [
+    "Side Plank",
+    "Reverse Lunge",
+    "Kneeling Push Up",
+    "Wall Sit",
+    "Single Leg Glute Bridge",
+    "Incline Push Ups",
+    "Lateral Lunge",
+    "Reverse Crunch",
+    "Plank Pushup",
+    "Bicycle Crunch",
+    "Dumbbell Step Up",
+    "Bent Over Row (Band)",
+    "Bent Over Row (Dumbbell)",
+    "Band Pullaparts",
+    "Bench Press (Dumbbell)",
+    "Bicep Curl (Dumbbell)",
+    "Squat (Dumbbell)",
+  ];
+  const options = [
+    ...new Set([...pool(), ...extras.map((n) => byName.get(n))]),
+  ].filter((i) => i !== undefined && available(i));
+  const groups = {
+    Core: ["abdominals", "lower back"],
+    "Upper body": [
+      "chest",
+      "triceps",
+      "biceps",
+      "lats",
+      "shoulders",
+      "upper back",
+    ],
+    "Lower body": ["glutes", "quadriceps", "hamstrings", "calves"],
+  };
+  const scores = new Map(
+    options.map((i, index) => {
+      const f = features(i);
+      const nearest = examples
+        .map((e) => e.weight * similar(f, e.f))
+        .sort((a, b) => b - a)
+        .slice(0, 3);
+      const score =
+        nearest.reduce((a, b) => a + b, 0) / 3 +
+        (groups[area]?.includes(moves[i][1]) ? 3 : 0) +
+        (index < 4 ? 0.65 : 0);
+      return [i, score];
+    }),
+  );
+  const ids = [];
+  while (ids.length < target && options.length) {
+    const score = (i) =>
+      scores.get(i) -
+      ids.filter((j) => moves[j][1] === moves[i][1]).length * 0.85;
+    options.sort((i, j) => score(j) - score(i));
+    ids.push(options.shift());
+  }
+  $("#suggestions").innerHTML =
+    `<ol>${ids.map((i) => "<li>" + esc(moves[i][0]) + "</li>").join("")}</ol><p>Equipment · ${needed(ids)}</p><button id="usePlan" class="full lime">Start workout</button>`;
+  $("#usePlan").onclick = () => {
+    modal.close();
+    start(area + " · " + state.goal, ids);
+  };
 }

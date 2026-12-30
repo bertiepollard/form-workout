@@ -761,6 +761,7 @@ function workout() {
       "<h1>Workout</h1><section><h2>Build your workout</h2><p>Preview an exercise to add it to your session.</p>" +
       btn("Browse exercises", "go(1)", "full lime") +
       btn("Use suggested workout", "startSuggested()", "full") +
+      btn("Personalised planner · Plus", "planner()", "full") +
       btn("Get a prompt to copy into ChatGPT", "promptPlan()", "full link") +
       "</section>"
     );
